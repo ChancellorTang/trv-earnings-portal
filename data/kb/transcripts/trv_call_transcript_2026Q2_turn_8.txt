@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 2
+Turn: 8 of 61
+Speaker: Mike Zaremski
+Role: Analyst
+Firm: BMO
+
+---
+
+Hi, good morning, and thanks for taking my question. First one is just on the competitive dynamics in Business Insurance, maybe specifically on the Select account sandbox. Maybe you can kind of talk about why pricing appears to be bucking the downwards trend line that the medium and larger accounts are experiencing. Is this you think more Traveler specific due to things you're doing? Or do you think it's reflective of the broader environment?

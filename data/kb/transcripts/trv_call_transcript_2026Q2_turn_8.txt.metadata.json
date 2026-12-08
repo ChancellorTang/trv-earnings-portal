@@ -1,0 +1,43 @@
+{
+ "metadataAttributes": {
+  "doc_type": "call_transcript_turn",
+  "year": 2026,
+  "quarter": 2,
+  "quarter_label": "2026Q2",
+  "turn": 8,
+  "turn_count": 61,
+  "speaker": "Mike Zaremski",
+  "speaker_type": "analyst",
+  "role": "Analyst",
+  "firm": "BMO",
+  "section": "Q&A",
+  "url": "https://s26.q4cdn.com/410417801/files/doc_financials/2026/q2/2Q26-Transcript.pdf",
+  "words": 74,
+  "tag_threshold": 0.7,
+  "tags": [
+   "Business Insurance",
+   "Pricing & underwriting"
+  ],
+  "tag_count": 2,
+  "score_business_insurance": 0.907,
+  "score_pricing_underwriting": 0.736,
+  "score_earnings_results": 0.678,
+  "score_investments": 0.559,
+  "score_personal_insurance": 0.535,
+  "score_travelers_institute_policy": 0.371,
+  "score_products_distribution": 0.35,
+  "score_debt_ratings": 0.294,
+  "score_catastrophe_weather": 0.253,
+  "score_dividends_capital": 0.236,
+  "score_reserves": 0.195,
+  "score_events_calls": 0.183,
+  "score_m_a_international": 0.179,
+  "score_bond_specialty": 0.165,
+  "score_legal_regulatory": 0.151,
+  "score_technology_ai": 0.147,
+  "score_community_philanthropy": 0.135,
+  "score_leadership_governance": 0.134,
+  "score_awards_recognition": 0.09,
+  "score_statutory_filings": 0.087
+ }
+}

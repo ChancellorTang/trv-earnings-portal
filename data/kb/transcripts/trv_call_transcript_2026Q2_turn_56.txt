@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 2
+Turn: 56 of 61
+Speaker: Meyer Shields
+Role: Analyst
+Firm: Travelers
+
+---
+
+So let me try and rephrase. Like when – so you talked about how it's a fool's errand to lower pricing to gain share, and I understand that conceptually, but my impression or presumption is that you won't necessarily invite the same level of competitiveness because business that's very profitable for Travelers is not going to be anywhere near as profitable for companies with higher expenses and less capable loss control which would, I think call for maybe a little bit more aggressive pricing. So wondering what I'm not thinking of there.

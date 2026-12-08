@@ -1,0 +1,40 @@
+{
+ "metadataAttributes": {
+  "doc_type": "press_release",
+  "doc_id": "pr-3883",
+  "title": "Travelers Institute Announces Fall 2025 Wednesdays with Woodward® Webinar Schedule",
+  "date": "2025-09-04",
+  "year": 2025,
+  "url": "https://investor.travelers.com/newsroom/press-releases/news-details/2025/Travelers-Institute-Announces-Fall-2025-Wednesdays-with-Woodward-Webinar-Schedule/default.aspx",
+  "words": 588,
+  "tag_threshold": 0.7,
+  "tag_method": "laya:convaiinnovations/laya",
+  "tags": [
+   "Events & calls",
+   "Travelers Institute & policy",
+   "Business Insurance",
+   "Personal Insurance"
+  ],
+  "tag_count": 4,
+  "score_events_calls": 0.868,
+  "score_travelers_institute_policy": 0.792,
+  "score_business_insurance": 0.756,
+  "score_personal_insurance": 0.749,
+  "score_legal_regulatory": 0.645,
+  "score_leadership_governance": 0.621,
+  "score_technology_ai": 0.596,
+  "score_community_philanthropy": 0.503,
+  "score_catastrophe_weather": 0.298,
+  "score_pricing_underwriting": 0.284,
+  "score_statutory_filings": 0.271,
+  "score_bond_specialty": 0.266,
+  "score_products_distribution": 0.259,
+  "score_earnings_results": 0.256,
+  "score_m_a_international": 0.256,
+  "score_dividends_capital": 0.241,
+  "score_investments": 0.233,
+  "score_reserves": 0.224,
+  "score_debt_ratings": 0.209,
+  "score_awards_recognition": 0.136
+ }
+}

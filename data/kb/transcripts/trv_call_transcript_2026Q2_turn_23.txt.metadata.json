@@ -1,0 +1,42 @@
+{
+ "metadataAttributes": {
+  "doc_type": "call_transcript_turn",
+  "year": 2026,
+  "quarter": 2,
+  "quarter_label": "2026Q2",
+  "turn": 23,
+  "turn_count": 61,
+  "speaker": "Katie Sakys",
+  "speaker_type": "management",
+  "role": "Analyst",
+  "firm": "Travelers",
+  "section": "Q&A",
+  "url": "https://s26.q4cdn.com/410417801/files/doc_financials/2026/q2/2Q26-Transcript.pdf",
+  "words": 64,
+  "tag_threshold": 0.7,
+  "tags": [
+   "Pricing & underwriting"
+  ],
+  "tag_count": 1,
+  "score_pricing_underwriting": 0.819,
+  "score_business_insurance": 0.617,
+  "score_earnings_results": 0.453,
+  "score_catastrophe_weather": 0.321,
+  "score_investments": 0.222,
+  "score_products_distribution": 0.213,
+  "score_debt_ratings": 0.195,
+  "score_reserves": 0.19,
+  "score_m_a_international": 0.186,
+  "score_dividends_capital": 0.181,
+  "score_technology_ai": 0.142,
+  "score_legal_regulatory": 0.139,
+  "score_travelers_institute_policy": 0.13,
+  "score_bond_specialty": 0.126,
+  "score_leadership_governance": 0.123,
+  "score_personal_insurance": 0.118,
+  "score_events_calls": 0.112,
+  "score_community_philanthropy": 0.065,
+  "score_awards_recognition": 0.047,
+  "score_statutory_filings": 0.033
+ }
+}

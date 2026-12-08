@@ -1,0 +1,42 @@
+{
+ "metadataAttributes": {
+  "doc_type": "call_transcript_turn",
+  "year": 2026,
+  "quarter": 3,
+  "quarter_label": "2026Q3",
+  "turn": 18,
+  "turn_count": 71,
+  "speaker": "Gregory Peters",
+  "speaker_type": "management",
+  "role": "Analyst",
+  "firm": "Travelers",
+  "section": "Q&A",
+  "url": "https://s26.q4cdn.com/410417801/files/content_files/3Q26-Transcript.pdf",
+  "words": 98,
+  "tag_threshold": 0.7,
+  "tags": [
+   "Products & distribution"
+  ],
+  "tag_count": 1,
+  "score_products_distribution": 0.848,
+  "score_technology_ai": 0.662,
+  "score_earnings_results": 0.597,
+  "score_business_insurance": 0.379,
+  "score_pricing_underwriting": 0.256,
+  "score_catastrophe_weather": 0.244,
+  "score_community_philanthropy": 0.209,
+  "score_leadership_governance": 0.208,
+  "score_travelers_institute_policy": 0.2,
+  "score_events_calls": 0.197,
+  "score_dividends_capital": 0.193,
+  "score_investments": 0.183,
+  "score_legal_regulatory": 0.164,
+  "score_personal_insurance": 0.157,
+  "score_m_a_international": 0.127,
+  "score_debt_ratings": 0.114,
+  "score_reserves": 0.099,
+  "score_bond_specialty": 0.094,
+  "score_awards_recognition": 0.08,
+  "score_statutory_filings": 0.05
+ }
+}

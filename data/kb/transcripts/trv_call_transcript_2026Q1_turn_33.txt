@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 1
+Turn: 33 of 67
+Speaker: Josh Shanker
+Role: Analyst
+Firm: Travelers
+
+---
+
+And on Personal lines, is there a difference in the complexion of a business that's churning out of your portfolio versus business that you're winning currently?

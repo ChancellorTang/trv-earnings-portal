@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 4
+Turn: 24 of 43
+Speaker: Michael Zaremski
+Role: Analyst
+Firm: Travelers
+
+---
+
+Okay. Got it. That's helpful. Switching gears for my follow-up to Commercial Lines. I think we can tease it out based on the comments in the prepared remarks. So maybe you could just tell us in Casualty, Commercial, maybe non-Workers' Comp, what was the change in pricing kind of sequentially? Or what's the trend line looking there? Thanks.

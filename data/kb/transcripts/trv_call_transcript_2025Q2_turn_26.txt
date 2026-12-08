@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 2
+Turn: 26 of 61
+Speaker: Meyer Shields
+Role: Analyst
+Firm: Travelers
+
+---
+
+So I'm not sure what the because of it would be. But in the past, you had like very sudden and abrupt rate increases when the market got hard and then it would totally soften and the problem was that it softened for too many years at a moderate level. And I'm wondering whether for the lines of business that are seeing softening now, whether it's emerging faster than it had in the past. I have no good suggestion in terms of why that would be happening. I'm just wondering if it's happening.

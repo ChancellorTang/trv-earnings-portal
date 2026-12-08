@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 3
+Turn: 63 of 68
+Speaker: Alex Scott
+Role: Analyst
+Firm: Travelers
+
+---
+
+Got it. Okay. That's helpful. Over Personal Lines, I mean, the appetite, but you've been pretty clear on – and that should help on the growth front. Is there anything from just a marketing spend kind of standpoint and thinking through the expense ratio we should be aware of as you think through ramping up growth?

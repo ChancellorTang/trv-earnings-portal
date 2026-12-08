@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 3
+Turn: 11 of 68
+Speaker: Alan Schnitzer
+Role: Chairman and Chief Executive Officer
+Firm: Travelers
+
+---
+
+Yes. So Greg, I'll tell you, we are very bullish on AI, and we're leaning into it. We're spending more than $1.5 billion a year on technology. A lot of that is focused on AI – we expect significant benefits from it. I think we've got a long track record, as I said in my prepared remarks, of identifying the right strategic initiatives and then driving value from them. We're not going to tell you what our plan is for the expense ratio beyond next year. But I'll also tell you that more than our focus is on the expense ratio, it's on creating operating leverage, and that's what gives us the flexibility to deploy those gains however want to deploy them. So maybe it will be efficiency, maybe there'll be productivity, but we are very bullish about the opportunity for the investments that we have underway. We're very bullish about the data we have to fuel the AI and think that it will make a big difference in the years to come.

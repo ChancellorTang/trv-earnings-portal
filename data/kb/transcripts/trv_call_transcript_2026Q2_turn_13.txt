@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 2
+Turn: 13 of 61
+Speaker: Gregory Peters
+Role: Analyst
+Firm: Raymond James
+
+---
+
+Well, good morning everyone. So for the first question, I'm going to step back and just ask about the ROE – the 24.2% ROE on a trailing 12-month basis versus your mid-teens target over time. Alan, I'm just curious, as we look across the enterprise, do you think you could consider relaxing some of your underwriting standards at price – get more aggressive on pricing to grow faster, considering your over – your returns are far in excess of what your target is longer term? And I guess related to that is, when do we get back to that destination of the mid-teens core ROE over time?

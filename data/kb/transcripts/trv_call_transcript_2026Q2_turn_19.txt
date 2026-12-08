@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 2
+Turn: 19 of 61
+Speaker: Paul Newsome
+Role: Analyst
+Firm: Travelers
+
+---
+
+Any difference and thoughts on the M&A environment which to be part of that capital management?

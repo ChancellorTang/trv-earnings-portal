@@ -1,0 +1,40 @@
+{
+ "metadataAttributes": {
+  "doc_type": "press_release",
+  "doc_id": "pr-3784",
+  "title": "Travelers Announces 2025 Personal Insurance Agent of the Year Award Honorees",
+  "date": "2025-03-31",
+  "year": 2025,
+  "url": "https://investor.travelers.com/newsroom/press-releases/news-details/2025/Travelers-Announces-2025-Personal-Insurance-Agent-of-the-Year-Award-Honorees/default.aspx",
+  "words": 270,
+  "tag_threshold": 0.7,
+  "tag_method": "laya:convaiinnovations/laya",
+  "tags": [
+   "Personal Insurance",
+   "Awards & recognition",
+   "Business Insurance",
+   "Statutory filings"
+  ],
+  "tag_count": 4,
+  "score_personal_insurance": 0.903,
+  "score_awards_recognition": 0.88,
+  "score_business_insurance": 0.843,
+  "score_statutory_filings": 0.745,
+  "score_products_distribution": 0.636,
+  "score_travelers_institute_policy": 0.576,
+  "score_legal_regulatory": 0.571,
+  "score_earnings_results": 0.56,
+  "score_leadership_governance": 0.557,
+  "score_events_calls": 0.46,
+  "score_investments": 0.357,
+  "score_community_philanthropy": 0.236,
+  "score_pricing_underwriting": 0.23,
+  "score_catastrophe_weather": 0.175,
+  "score_dividends_capital": 0.148,
+  "score_bond_specialty": 0.135,
+  "score_m_a_international": 0.128,
+  "score_reserves": 0.127,
+  "score_debt_ratings": 0.126,
+  "score_technology_ai": 0.117
+ }
+}

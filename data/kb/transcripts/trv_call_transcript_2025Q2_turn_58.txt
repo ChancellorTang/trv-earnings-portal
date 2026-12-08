@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 2
+Turn: 58 of 61
+Speaker: Vikram Gandhi
+Role: Analyst
+Firm: Travelers
+
+---
+
+Okay, thank you. And my follow-up is related to the investment book. So, in terms of the ratings mix for the investment portfolio, I see a notable downward movement from the AAA bucket to AA. I'm assuming that would have been driven by the Moody's action on the U.S. Could you confirm if that was indeed the case? And what does that do to your capital model and the capital requirements on your internal model?

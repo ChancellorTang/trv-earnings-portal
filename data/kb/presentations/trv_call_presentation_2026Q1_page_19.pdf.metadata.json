@@ -1,0 +1,42 @@
+{
+ "metadataAttributes": {
+  "doc_type": "call_presentation_page",
+  "year": 2026,
+  "quarter": 1,
+  "quarter_label": "2026Q1",
+  "page": 19,
+  "page_count": 22,
+  "slide_title": "2025 TRAVELERS CANADA PREMIUMS DIVESTED",
+  "url": "https://s26.q4cdn.com/410417801/files/doc_financials/2026/q1/1Q26-Webcast-FINAL.pdf",
+  "slide_part": "appendix",
+  "tag_threshold": 0.7,
+  "tags": [
+   "Dividends & capital",
+   "Debt & ratings",
+   "Pricing & underwriting",
+   "Products & distribution",
+   "Earnings & results"
+  ],
+  "tag_count": 5,
+  "score_dividends_capital": 0.844,
+  "score_debt_ratings": 0.797,
+  "score_pricing_underwriting": 0.776,
+  "score_products_distribution": 0.768,
+  "score_earnings_results": 0.765,
+  "score_personal_insurance": 0.699,
+  "score_reserves": 0.686,
+  "score_business_insurance": 0.638,
+  "score_statutory_filings": 0.617,
+  "score_bond_specialty": 0.567,
+  "score_investments": 0.474,
+  "score_m_a_international": 0.428,
+  "score_legal_regulatory": 0.415,
+  "score_travelers_institute_policy": 0.35,
+  "score_events_calls": 0.346,
+  "score_catastrophe_weather": 0.267,
+  "score_leadership_governance": 0.207,
+  "score_community_philanthropy": 0.187,
+  "score_technology_ai": 0.135,
+  "score_awards_recognition": 0.113
+ }
+}

@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 3
+Turn: 19 of 68
+Speaker: Mike Zaremski
+Role: Analyst
+Firm: BMO
+
+---
+
+Hi, great. My first question is on the loss cost trend line. I know it's not easy painting a broad brush, but if we look at kind of your reserve release trend line, the loss ratio trend line, you're also adding IBNR. But a lot of good things going on. Curious if your view on loss cost inflation has changed at all or directionally? Is it – I feel like you've only raised it over recent years, over long periods of time. Is it flattening out? Thanks.

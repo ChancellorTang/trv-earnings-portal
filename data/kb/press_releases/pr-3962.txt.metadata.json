@@ -1,0 +1,42 @@
+{
+ "metadataAttributes": {
+  "doc_type": "press_release",
+  "doc_id": "pr-3962",
+  "title": "Travelers Schedules Conference Call to Review Third Quarter 2026 Results",
+  "date": "2026-09-14",
+  "year": 2026,
+  "url": "https://investor.travelers.com/newsroom/press-releases/news-details/2026/Travelers-Schedules-Conference-Call-to-Review-Third-Quarter-2026-Results/default.aspx",
+  "words": 173,
+  "tag_threshold": 0.7,
+  "tag_method": "laya:convaiinnovations/laya",
+  "tags": [
+   "Investments",
+   "Business Insurance",
+   "Personal Insurance",
+   "Earnings & results",
+   "Events & calls",
+   "Statutory filings"
+  ],
+  "tag_count": 6,
+  "score_investments": 0.932,
+  "score_business_insurance": 0.915,
+  "score_personal_insurance": 0.897,
+  "score_earnings_results": 0.875,
+  "score_events_calls": 0.869,
+  "score_statutory_filings": 0.863,
+  "score_reserves": 0.597,
+  "score_debt_ratings": 0.58,
+  "score_products_distribution": 0.551,
+  "score_legal_regulatory": 0.473,
+  "score_dividends_capital": 0.326,
+  "score_leadership_governance": 0.269,
+  "score_catastrophe_weather": 0.213,
+  "score_travelers_institute_policy": 0.211,
+  "score_m_a_international": 0.186,
+  "score_bond_specialty": 0.178,
+  "score_pricing_underwriting": 0.164,
+  "score_community_philanthropy": 0.115,
+  "score_technology_ai": 0.079,
+  "score_awards_recognition": 0.049
+ }
+}

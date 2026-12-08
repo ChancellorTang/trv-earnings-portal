@@ -1,0 +1,38 @@
+{
+ "metadataAttributes": {
+  "doc_type": "call_presentation_page",
+  "year": 2026,
+  "quarter": 3,
+  "quarter_label": "2026Q3",
+  "page": 1,
+  "page_count": 22,
+  "slide_title": "THIRD QUARTER 2026 RESULTS",
+  "url": "https://s26.q4cdn.com/410417801/files/content_files/3Q26-Webcast-FINAL.pdf",
+  "slide_part": "body",
+  "tag_threshold": 0.7,
+  "tags": [
+   "Earnings & results"
+  ],
+  "tag_count": 1,
+  "score_earnings_results": 0.841,
+  "score_products_distribution": 0.354,
+  "score_debt_ratings": 0.317,
+  "score_community_philanthropy": 0.306,
+  "score_catastrophe_weather": 0.295,
+  "score_business_insurance": 0.293,
+  "score_personal_insurance": 0.242,
+  "score_m_a_international": 0.235,
+  "score_pricing_underwriting": 0.23,
+  "score_events_calls": 0.23,
+  "score_travelers_institute_policy": 0.226,
+  "score_dividends_capital": 0.223,
+  "score_technology_ai": 0.212,
+  "score_leadership_governance": 0.208,
+  "score_investments": 0.194,
+  "score_legal_regulatory": 0.194,
+  "score_reserves": 0.151,
+  "score_awards_recognition": 0.127,
+  "score_bond_specialty": 0.123,
+  "score_statutory_filings": 0.092
+ }
+}

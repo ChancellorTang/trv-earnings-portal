@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 3
+Turn: 32 of 71
+Speaker: Josh Shanker
+Role: Analyst
+Firm: Bank of America
+
+---
+
+Yes, thank you very much for taking my question. The margins are fantastic, and I'm sure that you'd like to get every piece of business that fits your underwriting appetite, but the growth across a lot of lines is flattish or not moving very much. As you innovate with all these opportunities in technology and artificial intelligence, and you're able to save money, to what extent is the goal to pass those savings on to the customers to make your value proposition more attractive than your competitors in terms of price actions? Do you see an opportunity for you to outgrow your competitors by cutting costs with no impact on your margins?

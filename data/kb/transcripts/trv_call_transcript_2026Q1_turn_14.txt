@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 1
+Turn: 14 of 67
+Speaker: David Motemaden
+Role: Analyst
+Firm: Evercore
+
+---
+
+Hi, thanks, good morning. I had a question just on the RRC within the Select business. I was a little surprised that – at the deceleration there. I was hoping you could unpack that a little bit and sort of what lines were driving that deceleration?

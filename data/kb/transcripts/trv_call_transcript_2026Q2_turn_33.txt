@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 2
+Turn: 33 of 61
+Speaker: David Motemaden
+Role: Analyst
+Firm: Evercore
+
+---
+
+Hi, thanks, good morning. Dan, in a prior question, you had mentioned – on Business Insurance, you had mentioned a little bit of an improved view of the loss environment overall. I was wondering if you could elaborate on that and maybe just talk about if you've changed the loss cost trend assumption?

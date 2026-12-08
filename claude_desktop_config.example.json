@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "trv-earnings-calls": {
+      "command": "/FULL/PATH/TO/uv",
+      "args": ["--directory", "/FULL/PATH/TO/trv-earnings-portal", "run", "trv-earnings-calls"]
+    },
+    "trv-press-releases": {
+      "command": "/FULL/PATH/TO/uv",
+      "args": ["--directory", "/FULL/PATH/TO/trv-earnings-portal", "run", "trv-press-releases"]
+    },
+    "trv-citation-viewer": {
+      "command": "/FULL/PATH/TO/uv",
+      "args": ["--directory", "/FULL/PATH/TO/trv-earnings-portal", "run", "trv-citation-viewer"]
+    }
+  }
+}

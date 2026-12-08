@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 1
+Turn: 65 of 67
+Speaker: Jeff Klenk
+Role: Executive Vice President and President of Bond & Specialty Insurance
+Firm: Travelers
+
+---
+
+Yes. Thanks for the question, Pablo. It's Jeff. So absolutely, it is an underwriting consideration. We're thinking about artificial intelligence and with some of the more recent announcements in the last few days about the strength of the LLM models and what that could mean. It's not just on the negative side. It's also got the potential to be on the positive side from an investment in resilience and capability to actually address the threat. And so, we're heavily invested. We've continued to invest in our risk control capabilities to address the cyber risk issue. And I think that, ultimately, we're going to have to make sure we're staying on top of in partnership with broader government entities, as we already are. And I think the investments we've made in our cyber risk control team for the benefit of our customers, the really good news for them is that as this technology continues to expand and change, we're going to be even in a better position to help them identify and remediate vulnerabilities as they come about. Thanks for the question.

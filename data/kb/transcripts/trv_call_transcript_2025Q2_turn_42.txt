@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 2
+Turn: 42 of 61
+Speaker: Ryan Tunis
+Role: Analyst
+Firm: Cantor Fitzgerald
+
+---
+
+Hi, thanks, good morning. I guess just first question, just trying to think about where your business might be impacted by the macro, I guess, in Business Insurance, there's like a small tick down in exposure. Is it kind of safe to say that that tells the whole story? Or is there something else you'd point to underneath it that might say something else?

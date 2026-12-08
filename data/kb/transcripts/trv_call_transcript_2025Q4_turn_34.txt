@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 4
+Turn: 34 of 43
+Speaker: Alex Scott
+Role: Analyst
+Firm: Barclays
+
+---
+
+Hi, thanks for taking the question. First one is on just capital deployment, maybe a little bit of a followup of the question earlier. How are you viewing the prospects for M&A relative to organic growth at this point? I mean the profitability seems really attractive, but the growth is obviously a bit lower. So I'm just trying to gauge if the organic growth isn't quite as attractive to you. Could M&A be a way that you go?

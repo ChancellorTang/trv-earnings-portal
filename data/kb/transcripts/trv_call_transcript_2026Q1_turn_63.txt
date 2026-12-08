@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 1
+Turn: 63 of 67
+Speaker: Dan Frey
+Role: Executive Vice President and Chief Financial Officer
+Firm: Travelers
+
+---
+
+I think the way we think about it, Pablo, is just think about combined ratio in general. So there's a little bit of a mix difference between the way Canada performed relative to the other lines but not so significant that we think we would call it out and tell you need to adjust the run rate loss ratio. So you asked the same question you asked about whether it's acquisition cost or G&A or loss ratio or claims and claim adjustment expense sort of up and down the income statement, we don't think it's going to significantly change the profile of the profitability related to those dollars.

@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 1
+Turn: 18 of 78
+Speaker: Gregory Peters
+Role: Analyst
+Firm: Travelers
+
+---
+
+Got it, thanks for the answers

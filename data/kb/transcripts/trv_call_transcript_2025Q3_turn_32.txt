@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 3
+Turn: 32 of 68
+Speaker: Tracy Benguigui
+Role: Analyst
+Firm: Travelers
+
+---
+
+Got it. And a follow-up on Dan's comment about elevated level of capital liquidity, driven by your earnings that's well in excess of your investment needed to support growth. As you know, capital is a big focus for me. I've really not seen so much excess capital for the entire sector. So is it fair to assume that your excess capital position surpasses the buyback targets you shared – and could we expect concurrent deployment of capital in the technology side and/or M&A?

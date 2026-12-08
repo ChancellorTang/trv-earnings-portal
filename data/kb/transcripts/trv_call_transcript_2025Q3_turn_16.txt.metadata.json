@@ -1,0 +1,42 @@
+{
+ "metadataAttributes": {
+  "doc_type": "call_transcript_turn",
+  "year": 2025,
+  "quarter": 3,
+  "quarter_label": "2025Q3",
+  "turn": 16,
+  "turn_count": 68,
+  "speaker": "David Motemaden",
+  "speaker_type": "analyst",
+  "role": "Analyst",
+  "firm": "Evercore",
+  "section": "Q&A",
+  "url": "https://s26.q4cdn.com/410417801/files/doc_financials/2025/q3/3Q25-TRV-Transcript.pdf",
+  "words": 80,
+  "tag_threshold": 0.7,
+  "tags": [
+   "Business Insurance"
+  ],
+  "tag_count": 1,
+  "score_business_insurance": 0.925,
+  "score_pricing_underwriting": 0.571,
+  "score_earnings_results": 0.256,
+  "score_personal_insurance": 0.236,
+  "score_products_distribution": 0.196,
+  "score_travelers_institute_policy": 0.189,
+  "score_debt_ratings": 0.137,
+  "score_dividends_capital": 0.135,
+  "score_investments": 0.132,
+  "score_catastrophe_weather": 0.131,
+  "score_legal_regulatory": 0.122,
+  "score_technology_ai": 0.095,
+  "score_bond_specialty": 0.091,
+  "score_events_calls": 0.091,
+  "score_m_a_international": 0.078,
+  "score_reserves": 0.077,
+  "score_leadership_governance": 0.059,
+  "score_statutory_filings": 0.059,
+  "score_awards_recognition": 0.033,
+  "score_community_philanthropy": 0.025
+ }
+}

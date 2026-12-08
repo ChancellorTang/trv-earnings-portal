@@ -1,0 +1,42 @@
+{
+ "metadataAttributes": {
+  "doc_type": "call_transcript_turn",
+  "year": 2025,
+  "quarter": 3,
+  "quarter_label": "2025Q3",
+  "turn": 59,
+  "turn_count": 68,
+  "speaker": "Dan Frey",
+  "speaker_type": "management",
+  "role": "Executive Vice President and Chief Financial Officer",
+  "firm": "Travelers",
+  "section": "Q&A",
+  "url": "https://s26.q4cdn.com/410417801/files/doc_financials/2025/q3/3Q25-TRV-Transcript.pdf",
+  "words": 18,
+  "tag_threshold": 0.7,
+  "tags": [
+   "Earnings & results"
+  ],
+  "tag_count": 1,
+  "score_earnings_results": 0.77,
+  "score_pricing_underwriting": 0.505,
+  "score_personal_insurance": 0.189,
+  "score_products_distribution": 0.179,
+  "score_community_philanthropy": 0.159,
+  "score_business_insurance": 0.15,
+  "score_travelers_institute_policy": 0.128,
+  "score_events_calls": 0.127,
+  "score_leadership_governance": 0.116,
+  "score_legal_regulatory": 0.11,
+  "score_technology_ai": 0.099,
+  "score_statutory_filings": 0.08,
+  "score_awards_recognition": 0.079,
+  "score_debt_ratings": 0.071,
+  "score_catastrophe_weather": 0.064,
+  "score_m_a_international": 0.056,
+  "score_investments": 0.054,
+  "score_bond_specialty": 0.054,
+  "score_dividends_capital": 0.048,
+  "score_reserves": 0.034
+ }
+}

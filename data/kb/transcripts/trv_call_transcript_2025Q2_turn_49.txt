@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 2
+Turn: 49 of 61
+Speaker: Alan Schnitzer
+Role: Chairman and Chief Executive Officer
+Firm: Travelers
+
+---
+
+We really haven't seen any – nor would we expect any significant or even meaningful impact from Medicaid at all. Typically, Workers Comp claims tend to come from people that are employed and aren't on Medicaid, so that wouldn't be an issue. And even if you had somebody who was both employed and on Medicaid, they almost always default to Workers Comp anyway because it's a better health care alternative for them. So there's really nothing in OBB or in the Medicaid world generally that we think is impacting Workers Comp.

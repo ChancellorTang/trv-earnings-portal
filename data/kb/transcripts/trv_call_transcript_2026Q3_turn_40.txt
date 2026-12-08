@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 3
+Turn: 40 of 71
+Speaker: Mike Zaremski
+Role: Analyst
+Firm: Travelers
+
+---
+
+Got it. Thanks Alan. And my follow-up, just going back to a lot of the good color you've given on, kind of, Travelers innovation on the claims front and underwriting front. And I think, Alan, you talked specifically about expecting to bend the loss curve I believe, in Casualty. If I juxtapose that with IBNR levels currently in the long-tail Casualty line, specifically Commercial Auto and Commercial Casualty, non-Comp. Is it fair to say that the current IBNR are, kind of, higher than the company's long-term targets? And if you do bend the loss curve trend, the IBNR levels would kind of mean revert over many years, lower? Thanks.

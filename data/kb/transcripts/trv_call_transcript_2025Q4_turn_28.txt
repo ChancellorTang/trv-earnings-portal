@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 4
+Turn: 28 of 43
+Speaker: Katie Sakys
+Role: Analyst
+Firm: Travelers
+
+---
+
+And then as a follow-up, I think last year in the fourth quarter, the Business Insurance underlying loss results included some additional IBNR for Casualty lines. I guess with the net favorable reserve development results this year, that probably seems to be holding in fairly well. But could you give us any additional color there? And let us know if there was any similar additions to IBNR this quarter?

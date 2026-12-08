@@ -1,0 +1,38 @@
+{
+ "metadataAttributes": {
+  "doc_type": "call_presentation_page",
+  "year": 2025,
+  "quarter": 4,
+  "quarter_label": "2025Q4",
+  "page": 1,
+  "page_count": 27,
+  "slide_title": "FOURTH QUARTER 2025 RESULTS",
+  "url": "https://s26.q4cdn.com/410417801/files/doc_financials/2025/q4/4Q25-Webcast-FINAL.pdf",
+  "slide_part": "body",
+  "tag_threshold": 0.7,
+  "tags": [
+   "Earnings & results"
+  ],
+  "tag_count": 1,
+  "score_earnings_results": 0.828,
+  "score_products_distribution": 0.277,
+  "score_catastrophe_weather": 0.274,
+  "score_personal_insurance": 0.227,
+  "score_business_insurance": 0.223,
+  "score_pricing_underwriting": 0.21,
+  "score_debt_ratings": 0.205,
+  "score_m_a_international": 0.193,
+  "score_dividends_capital": 0.186,
+  "score_events_calls": 0.179,
+  "score_investments": 0.17,
+  "score_technology_ai": 0.17,
+  "score_legal_regulatory": 0.161,
+  "score_leadership_governance": 0.159,
+  "score_community_philanthropy": 0.154,
+  "score_travelers_institute_policy": 0.15,
+  "score_reserves": 0.133,
+  "score_bond_specialty": 0.11,
+  "score_statutory_filings": 0.091,
+  "score_awards_recognition": 0.084
+ }
+}

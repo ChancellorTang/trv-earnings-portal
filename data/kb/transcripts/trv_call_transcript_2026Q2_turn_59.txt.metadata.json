@@ -1,0 +1,42 @@
+{
+ "metadataAttributes": {
+  "doc_type": "call_transcript_turn",
+  "year": 2026,
+  "quarter": 2,
+  "quarter_label": "2026Q2",
+  "turn": 59,
+  "turn_count": 61,
+  "speaker": "Jeff Klenk",
+  "speaker_type": "management",
+  "role": "Executive Vice President and President of Bond & Specialty Insurance",
+  "firm": "Travelers",
+  "section": "Q&A",
+  "url": "https://s26.q4cdn.com/410417801/files/doc_financials/2026/q2/2Q26-Transcript.pdf",
+  "words": 160,
+  "tag_threshold": 0.7,
+  "tags": [
+   "Earnings & results"
+  ],
+  "tag_count": 1,
+  "score_earnings_results": 0.757,
+  "score_bond_specialty": 0.67,
+  "score_debt_ratings": 0.542,
+  "score_investments": 0.4,
+  "score_pricing_underwriting": 0.256,
+  "score_business_insurance": 0.237,
+  "score_leadership_governance": 0.183,
+  "score_dividends_capital": 0.158,
+  "score_products_distribution": 0.146,
+  "score_travelers_institute_policy": 0.143,
+  "score_catastrophe_weather": 0.134,
+  "score_legal_regulatory": 0.133,
+  "score_statutory_filings": 0.127,
+  "score_m_a_international": 0.126,
+  "score_events_calls": 0.116,
+  "score_personal_insurance": 0.105,
+  "score_reserves": 0.093,
+  "score_community_philanthropy": 0.079,
+  "score_technology_ai": 0.071,
+  "score_awards_recognition": 0.055
+ }
+}

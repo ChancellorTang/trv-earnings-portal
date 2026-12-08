@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 3
+Turn: 10 of 68
+Speaker: Gregory Peters
+Role: Analyst
+Firm: Travelers
+
+---
+
+Okay. The other – I seem to ask this like every other quarter on the technology front, but you keep bringing it up – you talked about the digital initiatives you have going on in Business Insurance. Talk about some of the stuff going on in Personal Insurance. I think one of your peers came out earlier in the third quarter and talked about the potential of artificial intelligence to deliver human resource savings and headcount reductions over time, maybe up to 20%. I'm just curious if we can just go back to – I know you've got a best use case on technology and AI, but go back to how you're thinking about this in a three- to five-year period in terms of what it might mean to your expense ratio?

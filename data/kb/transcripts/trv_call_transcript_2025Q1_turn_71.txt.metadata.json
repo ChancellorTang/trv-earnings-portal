@@ -1,0 +1,42 @@
+{
+ "metadataAttributes": {
+  "doc_type": "call_transcript_turn",
+  "year": 2025,
+  "quarter": 1,
+  "quarter_label": "2025Q1",
+  "turn": 71,
+  "turn_count": 78,
+  "speaker": "Alan Schnitzer",
+  "speaker_type": "management",
+  "role": "Chairman and Chief Executive Officer",
+  "firm": "Travelers",
+  "section": "Q&A",
+  "url": "https://s26.q4cdn.com/410417801/files/doc_financials/2025/q1/1Q25-Transcript.pdf",
+  "words": 92,
+  "tag_threshold": 0.7,
+  "tags": [
+   "Investments"
+  ],
+  "tag_count": 1,
+  "score_investments": 0.813,
+  "score_earnings_results": 0.696,
+  "score_m_a_international": 0.637,
+  "score_catastrophe_weather": 0.531,
+  "score_pricing_underwriting": 0.529,
+  "score_debt_ratings": 0.495,
+  "score_reserves": 0.46,
+  "score_leadership_governance": 0.426,
+  "score_dividends_capital": 0.414,
+  "score_community_philanthropy": 0.329,
+  "score_legal_regulatory": 0.296,
+  "score_business_insurance": 0.229,
+  "score_travelers_institute_policy": 0.212,
+  "score_products_distribution": 0.201,
+  "score_statutory_filings": 0.188,
+  "score_technology_ai": 0.178,
+  "score_personal_insurance": 0.175,
+  "score_events_calls": 0.149,
+  "score_awards_recognition": 0.148,
+  "score_bond_specialty": 0.11
+ }
+}

@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 3
+Turn: 66 of 68
+Speaker: Ryan Tunis
+Role: Analyst
+Firm: Cantor Fitzgerald
+
+---
+
+Hi, thanks, good morning. I just had a question, just one on Business Insurance, just on incurred losses. But I do think in National Property we don't trend losses like we do – or Property for that matter. We don't trend losses like we do with other stuff, but certainly are still attritional losses on that line. I guess I'm just curious if those attritional losses have run better or worse or in line with your expectations so far this year?

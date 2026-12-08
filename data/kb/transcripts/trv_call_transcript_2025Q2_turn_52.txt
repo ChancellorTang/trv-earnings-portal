@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 2
+Turn: 52 of 61
+Speaker: Cave Montazeri
+Role: Analyst
+Firm: Deutsche Bank
+
+---
+
+Thank you. My first question is on the elevated amount of share repurchases in the quarter. Was that mainly linked to market volatility in April and the proceeds that you had from Canada? Or should we think of that level as being kind of a new baseline going forward?

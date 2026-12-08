@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 1
+Turn: 74 of 78
+Speaker: Mark Hughes
+Role: Analyst
+Firm: Truist
+
+---
+
+Yes, thank you very much. The change in reinsurance, is it possible to break that out by the line of business? Was that all in GL?

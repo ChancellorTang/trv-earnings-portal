@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 4
+Turn: 32 of 43
+Speaker: Meyer Shields
+Role: Analyst
+Firm: Travelers
+
+---
+
+Okay. Perfect. Thanks. And just a question for Michael. When you look forward to 2026 and beyond, are you comfortable growing the more CAT prone state policy counts in line with the overall book? Or are we still constraining growth?

@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 2
+Turn: 44 of 61
+Speaker: Ryan Tunis
+Role: Analyst
+Firm: Travelers
+
+---
+
+Okay. And then I guess just one for Dan. On the sale of the Canada business, should we think about that as having any type of pro forma impact on the combined expense ratio, the underlying loss, I guess, any of those figures?

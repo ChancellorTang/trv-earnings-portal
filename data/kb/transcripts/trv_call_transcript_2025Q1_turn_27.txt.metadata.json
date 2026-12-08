@@ -1,0 +1,43 @@
+{
+ "metadataAttributes": {
+  "doc_type": "call_transcript_turn",
+  "year": 2025,
+  "quarter": 1,
+  "quarter_label": "2025Q1",
+  "turn": 27,
+  "turn_count": 78,
+  "speaker": "Meyer Shields",
+  "speaker_type": "management",
+  "role": "Analyst",
+  "firm": "Travelers",
+  "section": "Q&A",
+  "url": "https://s26.q4cdn.com/410417801/files/doc_financials/2025/q1/1Q25-Transcript.pdf",
+  "words": 86,
+  "tag_threshold": 0.7,
+  "tags": [
+   "Business Insurance",
+   "Reserves"
+  ],
+  "tag_count": 2,
+  "score_business_insurance": 0.727,
+  "score_reserves": 0.716,
+  "score_pricing_underwriting": 0.636,
+  "score_earnings_results": 0.515,
+  "score_personal_insurance": 0.465,
+  "score_travelers_institute_policy": 0.321,
+  "score_catastrophe_weather": 0.313,
+  "score_investments": 0.288,
+  "score_products_distribution": 0.227,
+  "score_debt_ratings": 0.216,
+  "score_legal_regulatory": 0.172,
+  "score_statutory_filings": 0.171,
+  "score_dividends_capital": 0.17,
+  "score_bond_specialty": 0.151,
+  "score_community_philanthropy": 0.106,
+  "score_leadership_governance": 0.084,
+  "score_events_calls": 0.077,
+  "score_m_a_international": 0.074,
+  "score_technology_ai": 0.067,
+  "score_awards_recognition": 0.008
+ }
+}

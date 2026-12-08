@@ -1,0 +1,40 @@
+{
+ "metadataAttributes": {
+  "doc_type": "call_presentation_page",
+  "year": 2025,
+  "quarter": 1,
+  "quarter_label": "2025Q1",
+  "page": 19,
+  "page_count": 22,
+  "slide_title": "Investment Income reliable contributor to results",
+  "url": "https://s26.q4cdn.com/410417801/files/doc_financials/2025/q1/1Q25-Webcast-FINAL.pdf",
+  "slide_part": "appendix",
+  "tag_threshold": 0.7,
+  "tags": [
+   "Investments",
+   "Earnings & results",
+   "Pricing & underwriting"
+  ],
+  "tag_count": 3,
+  "score_investments": 0.934,
+  "score_earnings_results": 0.86,
+  "score_pricing_underwriting": 0.762,
+  "score_products_distribution": 0.438,
+  "score_debt_ratings": 0.691,
+  "score_statutory_filings": 0.653,
+  "score_events_calls": 0.369,
+  "score_reserves": 0.501,
+  "score_business_insurance": 0.319,
+  "score_travelers_institute_policy": 0.29,
+  "score_dividends_capital": 0.289,
+  "score_awards_recognition": 0.667,
+  "score_leadership_governance": 0.239,
+  "score_bond_specialty": 0.238,
+  "score_legal_regulatory": 0.318,
+  "score_catastrophe_weather": 0.199,
+  "score_community_philanthropy": 0.192,
+  "score_personal_insurance": 0.196,
+  "score_m_a_international": 0.196,
+  "score_technology_ai": 0.165
+ }
+}

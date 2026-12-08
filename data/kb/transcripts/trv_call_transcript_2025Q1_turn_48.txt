@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 1
+Turn: 48 of 78
+Speaker: Michael Zaremski
+Role: Analyst
+Firm: BMO Capital Markets
+
+---
+
+Yes, thanks, good morning. First question on Home Insurance. Just wanted to unpack more. And Michael, I appreciate your comments in the prepared remarks, but unpack kind of the reacceleration we've seen in pricing. Do you feel this is more Travelers-specific as you continue to kind of reshape your geographic footprint? Or is this more, kind of, an industry-wide you feel in terms of reacting to what you said was also higher replacement costs and what we can see as persistently higher catastrophe levels? And just also curious, does your pricing power, does that include changes in deductibles or terms and conditions? Thanks.

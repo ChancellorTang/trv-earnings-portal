@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 1
+Turn: 54 of 67
+Speaker: Elyse Greenspan
+Role: Analyst
+Firm: Travelers
+
+---
+
+Thanks. And then my follow-up on Personal lines, as we start to think about gas prices being elevated, just given what's going on overseas and I guess the offset could be potential – that there's potentially supply chain issues, right, which would impact severity gas prices, obviously potentially helpful to frequency. Can you guys just – just hoping to get some color just on the outlook on – just for margins within Personal lines given some of the things going on in the market right now?

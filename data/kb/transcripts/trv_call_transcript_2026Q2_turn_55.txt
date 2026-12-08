@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 2
+Turn: 55 of 61
+Speaker: Alan Schnitzer
+Role: Chairman and Chief Executive Officer
+Firm: Travelers
+
+---
+
+I'm not sure I understand the question, Meyer?

@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 3
+Turn: 58 of 68
+Speaker: Josh Shanker
+Role: Analyst
+Firm: Travelers
+
+---
+
+And can you confidently say and I'll leave it at this, that retention has improved from where it was a year ago? Or it's still not certain?

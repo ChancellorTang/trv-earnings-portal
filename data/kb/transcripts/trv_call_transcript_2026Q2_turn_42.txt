@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 2
+Turn: 42 of 61
+Speaker: Pablo Singzon
+Role: Analyst
+Firm: JPMorgan
+
+---
+
+The first question I have is for Michael. As you pivot to growth in Personal lines, can you talk about your approach to treating off or, I guess balancing margins versus unit growth rate? And I guess sort of simplify the question right, at what combined ratio would you be comfortable running the book, recognizing that it's producing margins that are really good today right? And that your book is more balanced between Personal Auto and Homeowners, compared to the broader market.

@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 3
+Turn: 55 of 68
+Speaker: Dan Frey
+Role: Executive Vice President and Chief Financial Officer
+Firm: Travelers
+
+---
+
+Josh, it's Dan. So retention is a way that we try to give you color relative to what's the change in net written premium. So a couple of things we know definitively. We know definitively at any point in time how many policies are enforced. We give you that number. We know definitively at any point in time how much premium made it into the ledger, we give you that number. Production statistics like retention, renewal premium change, new business are all in the disclosure. Say they're all subject to actuarial estimate of what do we think the ultimate retention is going to be. Because you could start on day one of a policy and look like you'd retained all of them, but we know that there's in some period, of those, they're going to cancel early in the term and either go somewhere else or drop their insurance. So it's very challenging to do, I think what you're trying to do at a very specific level and go – A plus B equals C. The production statistics are really color around what's happening with the top line. And I'm sorry, I can't give you a more helpful answer than that.

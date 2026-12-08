@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 1
+Turn: 36 of 78
+Speaker: Alex Scott
+Role: Analyst
+Firm: Travelers
+
+---
+
+Yes, that's all helpful, thank you.

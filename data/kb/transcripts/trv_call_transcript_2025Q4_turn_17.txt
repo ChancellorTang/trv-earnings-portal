@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 4
+Turn: 17 of 43
+Speaker: David Motemaden
+Role: Analyst
+Firm: Evercore
+
+---
+
+Thanks, good morning. Dan, just had a follow-up just on the capital return. So hear you loud and clear on the $1.8 billion that's expected in the first quarter. But just given what sounds like a change in terms of the – just how you guys are managing the debt load and what looks like $1 billion of excess at the holding company now before the Canada proceeds and pretty healthy statutory capital levels. Any sort of thought in terms of how we can think about the buybacks throughout the rest of this year, outside of 1Q into ‘27, just given the current growth environment?

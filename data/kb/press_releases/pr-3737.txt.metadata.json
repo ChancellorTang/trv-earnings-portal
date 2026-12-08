@@ -1,0 +1,42 @@
+{
+ "metadataAttributes": {
+  "doc_type": "press_release",
+  "doc_id": "pr-3737",
+  "title": "Travelers Commits $1 Million to California Wildfire Relief and Recovery Efforts",
+  "date": "2025-01-17",
+  "year": 2025,
+  "url": "https://investor.travelers.com/newsroom/press-releases/news-details/2025/Travelers-Commits-1-Million-to-California-Wildfire-Relief-and-Recovery-Efforts/default.aspx",
+  "words": 282,
+  "tag_threshold": 0.7,
+  "tag_method": "laya:convaiinnovations/laya",
+  "tags": [
+   "Business Insurance",
+   "Catastrophe & weather",
+   "Statutory filings",
+   "Investments",
+   "Legal & regulatory",
+   "Personal Insurance"
+  ],
+  "tag_count": 6,
+  "score_business_insurance": 0.915,
+  "score_catastrophe_weather": 0.883,
+  "score_statutory_filings": 0.882,
+  "score_investments": 0.845,
+  "score_legal_regulatory": 0.792,
+  "score_personal_insurance": 0.735,
+  "score_technology_ai": 0.695,
+  "score_community_philanthropy": 0.677,
+  "score_travelers_institute_policy": 0.632,
+  "score_leadership_governance": 0.621,
+  "score_dividends_capital": 0.51,
+  "score_events_calls": 0.479,
+  "score_products_distribution": 0.467,
+  "score_debt_ratings": 0.462,
+  "score_earnings_results": 0.455,
+  "score_reserves": 0.239,
+  "score_pricing_underwriting": 0.197,
+  "score_bond_specialty": 0.154,
+  "score_awards_recognition": 0.119,
+  "score_m_a_international": 0.096
+ }
+}

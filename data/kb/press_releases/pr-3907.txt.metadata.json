@@ -1,0 +1,38 @@
+{
+ "metadataAttributes": {
+  "doc_type": "press_release",
+  "doc_id": "pr-3907",
+  "title": "Travelers Injury Impact Report Highlights Longer Recovery Times Amid Declining Injury Rates",
+  "date": "2026-05-04",
+  "year": 2026,
+  "url": "https://investor.travelers.com/newsroom/press-releases/news-details/2026/Travelers-Injury-Impact-Report-Highlights-Longer-Recovery-Times-Amid-Declining-Injury-Rates/default.aspx",
+  "words": 677,
+  "tag_threshold": 0.7,
+  "tag_method": "laya:convaiinnovations/laya",
+  "tags": [
+   "Personal Insurance",
+   "Business Insurance"
+  ],
+  "tag_count": 2,
+  "score_personal_insurance": 0.831,
+  "score_business_insurance": 0.821,
+  "score_statutory_filings": 0.682,
+  "score_earnings_results": 0.666,
+  "score_legal_regulatory": 0.633,
+  "score_leadership_governance": 0.527,
+  "score_travelers_institute_policy": 0.396,
+  "score_pricing_underwriting": 0.388,
+  "score_technology_ai": 0.37,
+  "score_community_philanthropy": 0.349,
+  "score_products_distribution": 0.321,
+  "score_catastrophe_weather": 0.315,
+  "score_bond_specialty": 0.273,
+  "score_investments": 0.25,
+  "score_events_calls": 0.204,
+  "score_reserves": 0.191,
+  "score_dividends_capital": 0.187,
+  "score_m_a_international": 0.171,
+  "score_debt_ratings": 0.157,
+  "score_awards_recognition": 0.144
+ }
+}

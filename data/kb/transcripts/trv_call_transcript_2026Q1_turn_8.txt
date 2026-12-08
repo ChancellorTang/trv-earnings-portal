@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 1
+Turn: 8 of 67
+Speaker: Gregory Peters
+Role: Analyst
+Firm: Raymond James
+
+---
+
+Good morning, everyone. So for my first question, Alan, you've talked about your investment in technology every year for years now. And I'm curious how it is affecting the culture of the company. And I'm thinking about this from two perspectives. First of all, a number of your peers have talked about the potential for headcount reduction. And then at the SBU or line of business level, there are risks, I suppose, of deploying new technology, both on growth and margin and maybe sometimes that might outweigh the benefits. So some perspective on those two points would be helpful.

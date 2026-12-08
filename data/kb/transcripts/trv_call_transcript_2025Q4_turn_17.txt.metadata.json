@@ -1,0 +1,42 @@
+{
+ "metadataAttributes": {
+  "doc_type": "call_transcript_turn",
+  "year": 2025,
+  "quarter": 4,
+  "quarter_label": "2025Q4",
+  "turn": 17,
+  "turn_count": 43,
+  "speaker": "David Motemaden",
+  "speaker_type": "analyst",
+  "role": "Analyst",
+  "firm": "Evercore",
+  "section": "Q&A",
+  "url": "https://s26.q4cdn.com/410417801/files/doc_financials/2025/q4/4Q25-TRV-Transcript.pdf",
+  "words": 105,
+  "tag_threshold": 0.7,
+  "tags": [
+   "Dividends & capital"
+  ],
+  "tag_count": 1,
+  "score_dividends_capital": 0.794,
+  "score_earnings_results": 0.607,
+  "score_statutory_filings": 0.548,
+  "score_debt_ratings": 0.524,
+  "score_reserves": 0.451,
+  "score_investments": 0.332,
+  "score_pricing_underwriting": 0.325,
+  "score_technology_ai": 0.248,
+  "score_catastrophe_weather": 0.181,
+  "score_leadership_governance": 0.175,
+  "score_products_distribution": 0.166,
+  "score_travelers_institute_policy": 0.147,
+  "score_m_a_international": 0.145,
+  "score_events_calls": 0.121,
+  "score_legal_regulatory": 0.117,
+  "score_community_philanthropy": 0.113,
+  "score_bond_specialty": 0.103,
+  "score_business_insurance": 0.091,
+  "score_personal_insurance": 0.051,
+  "score_awards_recognition": 0.036
+ }
+}

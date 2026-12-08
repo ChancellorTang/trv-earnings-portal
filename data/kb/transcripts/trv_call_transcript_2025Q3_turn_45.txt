@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 3
+Turn: 45 of 68
+Speaker: Elyse Greenspan
+Role: Analyst
+Firm: Travelers
+
+---
+
+Okay. Then I guess – my second question would be, I guess maybe shifting to Personal Auto. Have you guys seen any impact of tariffs at all in the quarter, whether it was September relative to July and August. And how are you guys currently thinking about a potential impact of tariffs on the margins in that business?

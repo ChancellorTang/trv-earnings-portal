@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 2
+Turn: 52 of 61
+Speaker: Elyse Greenspan
+Role: Analyst
+Firm: Travelers
+
+---
+
+Okay. Thanks. Then my second question, going back to the capital discussion. I know at times you guys have kind of balanced capital return relative to capital needed for growth as premium growth, right, is slowing relative to some of the more recent years, should we think about repurchases and dividends combined constituting a greater percentage of operating earnings from here?

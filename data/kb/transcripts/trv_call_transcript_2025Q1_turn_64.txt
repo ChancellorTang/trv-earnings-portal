@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 1
+Turn: 64 of 78
+Speaker: Cave Montazeri
+Role: Analyst
+Firm: Travelers
+
+---
+
+Thank you. And my follow-up is on the reserve releases in Workers Comp. Could you guys give us an update on what you're seeing in terms of medical claims inflation versus your own assumptions?

@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 1
+Turn: 17 of 67
+Speaker: David Motemaden
+Role: Analyst
+Firm: Travelers
+
+---
+
+Got it, thank you. And then maybe just for my follow-up. I thought the underlying loss ratio in BI that was definitely better than I was looking for. Could you just talk through the moving pieces there? I think last year, you had talked about increasing IBNR on Liability lines. You saw maybe an update there. And then, also, you guys had talked about some light non-cat Property losses, I think in the first couple of quarters last year, and there were some questions if that is durable or not. So I was wondering if you have any updated thoughts there that you might be reflecting in loss picks?

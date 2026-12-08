@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 1
+Turn: 31 of 78
+Speaker: Alex Scott
+Role: Analyst
+Firm: Barclays
+
+---
+
+Hi, good morning. First one I have for you is on the International insurance business. I noticed your net premium written continues to be up more significantly year-over-year. I'm just interested in where you're seeing the growth opportunities there?

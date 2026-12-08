@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 1
+Turn: 40 of 67
+Speaker: Yaron Kinar
+Role: Analyst
+Firm: Mizuho
+
+---
+
+Thank you, good morning, everybody. I had two questions on Business Insurance. The first one, it seems like renewal pricing change is below loss trend for the first time in a while, at least based on the last longterm loss trend that the company provided a few years ago. And assuming that persists, how does that change the company's approach to writing and retaining business? As an example, I think the last time we saw RPC in this range retention rates were a bit lower than where they are today.

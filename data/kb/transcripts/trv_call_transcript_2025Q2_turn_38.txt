@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 2
+Turn: 38 of 61
+Speaker: Wes Carmichael
+Role: Analyst
+Firm: Autonomous Research
+
+---
+
+Hi, good morning. Just wanted to come back to Business Insurance and in particular, Middle Market. Pretty strong premium growth there at 10% in the quarter. It seems like renewal rate change is pretty stable. But I just want to get any additional color on if you think you can sustain that type of premium growth rate in Middle Market? Or maybe what's driving the relatively stronger growth there in your view?

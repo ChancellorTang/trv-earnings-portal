@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 2
+Turn: 24 of 61
+Speaker: Meyer Shields
+Role: Analyst
+Firm: Travelers
+
+---
+
+Okay. Excellent. And then, I guess, Alan, and on the commercial side, is there any sense that when lines of business soften in sort of the current cycle, and I know it's very line of business specific, do you think it seems to be softening faster than we've seen after past hard markets? I know right now, we're focused on Property and D&O a couple of years ago, but I'm wondering whether there's a theme there of this sort of rapid softening that we hadn't seen.

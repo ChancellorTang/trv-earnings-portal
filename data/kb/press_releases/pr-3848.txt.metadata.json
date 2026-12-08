@@ -1,0 +1,42 @@
+{
+ "metadataAttributes": {
+  "doc_type": "press_release",
+  "doc_id": "pr-3848",
+  "title": "Travelers Completes Sale of Canadian Personal Insurance Business and Majority of Its Canadian Commercial Insurance Business to Definity",
+  "date": "2026-01-02",
+  "year": 2026,
+  "url": "https://investor.travelers.com/newsroom/press-releases/news-details/2026/Travelers-Completes-Sale-of-Canadian-Personal-Insurance-Business-and-Majority-of-Its-Canadian-Commercial-Insurance-Business-to-Definity/default.aspx",
+  "words": 351,
+  "tag_threshold": 0.7,
+  "tag_method": "laya:convaiinnovations/laya",
+  "tags": [
+   "Business Insurance",
+   "Investments",
+   "Statutory filings",
+   "M&A & international",
+   "Earnings & results",
+   "Debt & ratings"
+  ],
+  "tag_count": 6,
+  "score_business_insurance": 0.857,
+  "score_investments": 0.842,
+  "score_statutory_filings": 0.805,
+  "score_m_a_international": 0.789,
+  "score_earnings_results": 0.766,
+  "score_debt_ratings": 0.704,
+  "score_legal_regulatory": 0.651,
+  "score_events_calls": 0.586,
+  "score_personal_insurance": 0.541,
+  "score_travelers_institute_policy": 0.513,
+  "score_dividends_capital": 0.506,
+  "score_leadership_governance": 0.483,
+  "score_pricing_underwriting": 0.475,
+  "score_products_distribution": 0.46,
+  "score_reserves": 0.416,
+  "score_catastrophe_weather": 0.343,
+  "score_bond_specialty": 0.186,
+  "score_awards_recognition": 0.181,
+  "score_technology_ai": 0.137,
+  "score_community_philanthropy": 0.13
+ }
+}

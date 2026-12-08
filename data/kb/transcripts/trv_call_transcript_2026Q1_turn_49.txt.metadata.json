@@ -1,0 +1,42 @@
+{
+ "metadataAttributes": {
+  "doc_type": "call_transcript_turn",
+  "year": 2026,
+  "quarter": 1,
+  "quarter_label": "2026Q1",
+  "turn": 49,
+  "turn_count": 67,
+  "speaker": "Tracy Benguigui",
+  "speaker_type": "management",
+  "role": "Analyst",
+  "firm": "Travelers",
+  "section": "Q&A",
+  "url": "https://s26.q4cdn.com/410417801/files/doc_financials/2026/q1/1Q26-TRV-Transcript-1.pdf",
+  "words": 28,
+  "tag_threshold": 0.7,
+  "tags": [
+   "Reserves"
+  ],
+  "tag_count": 1,
+  "score_reserves": 0.803,
+  "score_pricing_underwriting": 0.567,
+  "score_personal_insurance": 0.533,
+  "score_business_insurance": 0.461,
+  "score_catastrophe_weather": 0.361,
+  "score_earnings_results": 0.272,
+  "score_dividends_capital": 0.269,
+  "score_products_distribution": 0.252,
+  "score_travelers_institute_policy": 0.237,
+  "score_debt_ratings": 0.216,
+  "score_investments": 0.185,
+  "score_legal_regulatory": 0.149,
+  "score_leadership_governance": 0.142,
+  "score_bond_specialty": 0.127,
+  "score_events_calls": 0.127,
+  "score_m_a_international": 0.122,
+  "score_technology_ai": 0.109,
+  "score_community_philanthropy": 0.098,
+  "score_statutory_filings": 0.079,
+  "score_awards_recognition": 0.035
+ }
+}

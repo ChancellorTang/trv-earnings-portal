@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 4
+Turn: 38 of 43
+Speaker: Brian Meredith
+Role: Analyst
+Firm: UBS
+
+---
+
+First one for Michael. I'm just curious, Michael, the Personal Auto insurance space is getting increasingly more competitive, some new entrants in the agency space. Maybe you could talk a little bit about those competitive dynamics. And what is going to enable Travelers to actually maybe recoup some of the market share you've lost over the last couple of years in Personal Auto, given the competitive dynamics in that market?

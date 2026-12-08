@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 3
+Turn: 35 of 68
+Speaker: Robert Cox
+Role: Analyst
+Firm: Goldman Sachs
+
+---
+
+Hi, thanks, good morning. I just wanted to go back to the removal of the growth restrictions. It looks like a couple of parts of the business, CMP within Select and then also in Homeowners – can you give us a sense of how much business is being unlocked for growth here? And if easing those restrictions can result in a noticeable uplift in growth?

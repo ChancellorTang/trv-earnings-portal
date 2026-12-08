@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 3
+Turn: 43 of 71
+Speaker: Elyse Greenspan
+Role: Analyst
+Firm: Wells Fargo
+
+---
+
+Hi, thanks, good morning. My first question is on the expense ratio guide. I think you guys said, right, a little under 29% this year, and then guided to the same level next year. Understanding why this year is a little higher than expected on variable comp. But as we think about the next year, or some improvements around AI maybe being offset by other things, that you expect '27 to be more or less stable with where you're now expecting '26?

@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 3
+Turn: 45 of 71
+Speaker: Elyse Greenspan
+Role: Analyst
+Firm: Travelers
+
+---
+
+Thanks. And then my second question is on the Business Insurance underlying loss ratio. That went up by about 50 basis points from last Q3. You guys didn't call it anything in the prepared remarks, so maybe there was nothing that significant, but was there a non-cat weather or anything else you would describe as the drivers of the year-over-year change there?

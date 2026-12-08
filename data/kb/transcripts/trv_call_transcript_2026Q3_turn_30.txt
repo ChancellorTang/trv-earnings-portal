@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 3
+Turn: 30 of 71
+Speaker: Katie Sakys
+Role: Analyst
+Firm: Travelers
+
+---
+
+That's fair. Thank you.

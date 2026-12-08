@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 3
+Turn: 67 of 68
+Speaker: Dan Frey
+Role: Executive Vice President and Chief Financial Officer
+Firm: Travelers
+
+---
+
+Ryan, it's Dan. I think the quarterly results are really strong. The weather was generally leaning towards favorable including in Business Insurance. If you're wondering about whether it's so significant that we would say, you know, this isn't really a clean jump-off point for Business Insurance and you make some big adjustment, we would say no, sort of inside of the normal realm of variability from quarter-to-quarter, but leaning towards the favorable.

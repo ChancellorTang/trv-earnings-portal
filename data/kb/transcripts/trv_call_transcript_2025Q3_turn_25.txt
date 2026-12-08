@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 3
+Turn: 25 of 68
+Speaker: Meyer Shields
+Role: Analyst
+Firm: KBW
+
+---
+
+Great, thanks, good morning. I don't know if this is a question for Alan or Greg. But is there any way of disentangling the – how much of the Property premium decline in BI is from non-renewed business as opposed to accepting lower rates because you still had adequacy?

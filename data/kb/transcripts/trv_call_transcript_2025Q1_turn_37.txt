@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 1
+Turn: 37 of 78
+Speaker: Wes Carmichael
+Role: Analyst
+Firm: Autonomous Research
+
+---
+
+Hi, good morning. My first question on Business Insurance with the $74 million of favorable development. You called out Workers Comp as a primary driver, but could you share any color on the gross development from Comp and if there are any netting offsets to that?

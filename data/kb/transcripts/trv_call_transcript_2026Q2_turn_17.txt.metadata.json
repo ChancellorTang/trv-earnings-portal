@@ -1,0 +1,42 @@
+{
+ "metadataAttributes": {
+  "doc_type": "call_transcript_turn",
+  "year": 2026,
+  "quarter": 2,
+  "quarter_label": "2026Q2",
+  "turn": 17,
+  "turn_count": 61,
+  "speaker": "Paul Newsome",
+  "speaker_type": "analyst",
+  "role": "Analyst",
+  "firm": "Piper Sandler",
+  "section": "Q&A",
+  "url": "https://s26.q4cdn.com/410417801/files/doc_financials/2026/q2/2Q26-Transcript.pdf",
+  "words": 66,
+  "tag_threshold": 0.7,
+  "tags": [
+   "Earnings & results"
+  ],
+  "tag_count": 1,
+  "score_earnings_results": 0.774,
+  "score_dividends_capital": 0.576,
+  "score_investments": 0.484,
+  "score_reserves": 0.48,
+  "score_pricing_underwriting": 0.426,
+  "score_debt_ratings": 0.297,
+  "score_products_distribution": 0.266,
+  "score_technology_ai": 0.245,
+  "score_travelers_institute_policy": 0.202,
+  "score_community_philanthropy": 0.19,
+  "score_business_insurance": 0.18,
+  "score_catastrophe_weather": 0.163,
+  "score_bond_specialty": 0.145,
+  "score_leadership_governance": 0.13,
+  "score_legal_regulatory": 0.129,
+  "score_events_calls": 0.115,
+  "score_statutory_filings": 0.115,
+  "score_personal_insurance": 0.112,
+  "score_m_a_international": 0.094,
+  "score_awards_recognition": 0.063
+ }
+}

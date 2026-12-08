@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 1
+Turn: 71 of 78
+Speaker: Alan Schnitzer
+Role: Chairman and Chief Executive Officer
+Firm: Travelers
+
+---
+
+Yes. Bob, I think your premise is right. I'm not going to quantify how much is in which bucket. I will say that anytime we're investing in a capability, we analyze whether there's a proprietary benefit to us developing it and owning it. And when there is a proprietary benefit, we do that. When there's not a proprietary benefit, we're happy to source it from third parties. So I do think the trend you're describing probably is a fair one, and we'll continue to drive the favorable mix of our investment spending.

@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 1
+Turn: 37 of 67
+Speaker: Josh Shanker
+Role: Analyst
+Firm: Travelers
+
+---
+
+So can we say that you're churning the business you're losing with some intentionality, that's a business you don't want any more?

@@ -1,0 +1,43 @@
+{
+ "metadataAttributes": {
+  "doc_type": "call_transcript_turn",
+  "year": 2026,
+  "quarter": 1,
+  "quarter_label": "2026Q1",
+  "turn": 64,
+  "turn_count": 67,
+  "speaker": "Pablo Singzon",
+  "speaker_type": "management",
+  "role": "Analyst",
+  "firm": "Travelers",
+  "section": "Q&A",
+  "url": "https://s26.q4cdn.com/410417801/files/doc_financials/2026/q1/1Q26-TRV-Transcript-1.pdf",
+  "words": 57,
+  "tag_threshold": 0.7,
+  "tags": [
+   "Bond & Specialty",
+   "Technology & AI"
+  ],
+  "tag_count": 2,
+  "score_bond_specialty": 0.771,
+  "score_technology_ai": 0.74,
+  "score_catastrophe_weather": 0.625,
+  "score_debt_ratings": 0.623,
+  "score_earnings_results": 0.558,
+  "score_legal_regulatory": 0.522,
+  "score_business_insurance": 0.409,
+  "score_investments": 0.404,
+  "score_travelers_institute_policy": 0.403,
+  "score_products_distribution": 0.382,
+  "score_pricing_underwriting": 0.353,
+  "score_events_calls": 0.332,
+  "score_reserves": 0.319,
+  "score_dividends_capital": 0.293,
+  "score_leadership_governance": 0.289,
+  "score_personal_insurance": 0.253,
+  "score_community_philanthropy": 0.232,
+  "score_m_a_international": 0.208,
+  "score_statutory_filings": 0.149,
+  "score_awards_recognition": 0.132
+ }
+}

@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 2
+Turn: 54 of 61
+Speaker: Meyer Shields
+Role: Analyst
+Firm: KBW
+
+---
+
+Thanks. Alan, if I can go back to the comments you made on trading some excess margin for growth. I guess the question is, that I would assume that in the fragmented Small or Middle Market, that there are companies that simply can't keep up with their pricing because of their scale and analytical advantages. Am I missing something there?

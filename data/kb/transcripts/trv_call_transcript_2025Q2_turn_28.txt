@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 2
+Turn: 28 of 61
+Speaker: Meyer Shields
+Role: Analyst
+Firm: Travelers
+
+---
+
+Okay, perfect, that's very helpful. Appreciate it.

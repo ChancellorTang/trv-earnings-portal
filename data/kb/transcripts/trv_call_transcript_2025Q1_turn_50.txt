@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 1
+Turn: 50 of 78
+Speaker: Michael Zaremski
+Role: Analyst
+Firm: Travelers
+
+---
+
+Got it. And my follow-up is kind of switching gears to social inflation. When we look at statutory data on an industry-wide basis, which I appreciate is a bit backward looking, it appears that social inflation levels are rising. Would you agree with that viewpoint? Or are you all seeing that maybe the trend line has stabilized? And obviously, we appreciate that Travelers has been very proactive and taking more conservative views on your reserves and et cetera. But just curious on an industry-wide basis, if you – if Travelers has a view whether kind of social inflation continues to kind of gear a bit higher? Thanks.

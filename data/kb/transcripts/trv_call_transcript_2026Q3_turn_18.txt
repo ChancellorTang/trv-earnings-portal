@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 3
+Turn: 18 of 71
+Speaker: Gregory Peters
+Role: Analyst
+Firm: Travelers
+
+---
+
+Okay. I guess then a pivot, this year – this quarter's new development was the rollout of Muse. And obviously, there's other tech initiatives that are spooking the market with their potential to disrupt distribution. Maybe it's mostly focused in Personal lines, but there is some crossover into the Small and Middle Market Commercial area, too. So maybe you could just step back and provide us some perspective on your value of your current agency distribution model? And maybe also give some nuggets on how you are working with these new initiatives to help get to your objectives.

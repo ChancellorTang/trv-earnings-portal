@@ -1,0 +1,43 @@
+{
+ "metadataAttributes": {
+  "doc_type": "press_release",
+  "doc_id": "pr-3877",
+  "title": "Travelers Recognized for Military-Friendly Culture",
+  "date": "2025-11-24",
+  "year": 2025,
+  "url": "https://investor.travelers.com/newsroom/press-releases/news-details/2025/Travelers-Recognized-for-Military-Friendly-Culture/default.aspx",
+  "words": 441,
+  "tag_threshold": 0.7,
+  "tag_method": "laya:convaiinnovations/laya",
+  "tags": [
+   "Community & philanthropy",
+   "Business Insurance",
+   "Travelers Institute & policy",
+   "Awards & recognition",
+   "Investments",
+   "Technology & AI",
+   "Personal Insurance"
+  ],
+  "tag_count": 7,
+  "score_community_philanthropy": 0.916,
+  "score_business_insurance": 0.875,
+  "score_travelers_institute_policy": 0.865,
+  "score_awards_recognition": 0.861,
+  "score_investments": 0.833,
+  "score_technology_ai": 0.807,
+  "score_personal_insurance": 0.755,
+  "score_leadership_governance": 0.628,
+  "score_statutory_filings": 0.594,
+  "score_products_distribution": 0.426,
+  "score_earnings_results": 0.406,
+  "score_legal_regulatory": 0.402,
+  "score_dividends_capital": 0.352,
+  "score_events_calls": 0.352,
+  "score_pricing_underwriting": 0.305,
+  "score_debt_ratings": 0.242,
+  "score_reserves": 0.241,
+  "score_catastrophe_weather": 0.227,
+  "score_m_a_international": 0.178,
+  "score_bond_specialty": 0.169
+ }
+}

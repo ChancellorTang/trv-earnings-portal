@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 3
+Turn: 21 of 68
+Speaker: Alan Schnitzer
+Role: Chairman and Chief Executive Officer
+Firm: Travelers
+
+---
+
+And Mike, there was nothing in the quarter that particularly surprised us when it comes to loss activity.

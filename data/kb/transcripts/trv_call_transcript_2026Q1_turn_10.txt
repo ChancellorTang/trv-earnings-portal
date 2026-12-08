@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 1
+Turn: 10 of 67
+Speaker: Gregory Peters
+Role: Analyst
+Firm: Travelers
+
+---
+
+Okay. I guess related to just – I'm looking at the Personal lines results, again, Michael, just balancing profitability with possibly adjusted pricing to drive new business and growth. Just curious about how you're looking at that equation.

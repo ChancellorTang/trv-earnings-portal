@@ -1,0 +1,41 @@
+{
+ "metadataAttributes": {
+  "doc_type": "press_release",
+  "doc_id": "pr-3906",
+  "title": "Travelers Urges Homeowners to Protect Against Contractor Fraud as Storm Season Approaches",
+  "date": "2026-05-14",
+  "year": 2026,
+  "url": "https://investor.travelers.com/newsroom/press-releases/news-details/2026/Travelers-Urges-Homeowners-to-Protect-Against-Contractor-Fraud-as-Storm-Season-Approaches/default.aspx",
+  "words": 468,
+  "tag_threshold": 0.7,
+  "tag_method": "laya:convaiinnovations/laya",
+  "tags": [
+   "Business Insurance",
+   "Personal Insurance",
+   "Travelers Institute & policy",
+   "Legal & regulatory",
+   "Catastrophe & weather"
+  ],
+  "tag_count": 5,
+  "score_business_insurance": 0.884,
+  "score_personal_insurance": 0.864,
+  "score_travelers_institute_policy": 0.809,
+  "score_legal_regulatory": 0.799,
+  "score_catastrophe_weather": 0.789,
+  "score_products_distribution": 0.609,
+  "score_leadership_governance": 0.606,
+  "score_technology_ai": 0.591,
+  "score_statutory_filings": 0.545,
+  "score_events_calls": 0.536,
+  "score_pricing_underwriting": 0.447,
+  "score_investments": 0.411,
+  "score_earnings_results": 0.387,
+  "score_debt_ratings": 0.263,
+  "score_community_philanthropy": 0.26,
+  "score_bond_specialty": 0.221,
+  "score_awards_recognition": 0.217,
+  "score_m_a_international": 0.199,
+  "score_dividends_capital": 0.174,
+  "score_reserves": 0.134
+ }
+}

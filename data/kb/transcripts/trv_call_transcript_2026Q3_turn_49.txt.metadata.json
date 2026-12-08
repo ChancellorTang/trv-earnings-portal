@@ -1,0 +1,42 @@
+{
+ "metadataAttributes": {
+  "doc_type": "call_transcript_turn",
+  "year": 2026,
+  "quarter": 3,
+  "quarter_label": "2026Q3",
+  "turn": 49,
+  "turn_count": 71,
+  "speaker": "Alan Schnitzer",
+  "speaker_type": "management",
+  "role": "Chairman and Chief Executive Officer",
+  "firm": "Travelers",
+  "section": "Q&A",
+  "url": "https://s26.q4cdn.com/410417801/files/content_files/3Q26-Transcript.pdf",
+  "words": 80,
+  "tag_threshold": 0.7,
+  "tags": [
+   "Investments"
+  ],
+  "tag_count": 1,
+  "score_investments": 0.824,
+  "score_earnings_results": 0.657,
+  "score_dividends_capital": 0.439,
+  "score_pricing_underwriting": 0.376,
+  "score_business_insurance": 0.361,
+  "score_debt_ratings": 0.327,
+  "score_products_distribution": 0.302,
+  "score_personal_insurance": 0.239,
+  "score_catastrophe_weather": 0.226,
+  "score_travelers_institute_policy": 0.208,
+  "score_reserves": 0.183,
+  "score_community_philanthropy": 0.163,
+  "score_bond_specialty": 0.159,
+  "score_technology_ai": 0.146,
+  "score_legal_regulatory": 0.142,
+  "score_statutory_filings": 0.13,
+  "score_leadership_governance": 0.129,
+  "score_events_calls": 0.127,
+  "score_m_a_international": 0.124,
+  "score_awards_recognition": 0.116
+ }
+}

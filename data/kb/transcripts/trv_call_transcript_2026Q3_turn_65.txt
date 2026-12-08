@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 3
+Turn: 65 of 71
+Speaker: Matthew Heimermann
+Role: Analyst
+Firm: Travelers
+
+---
+
+I appreciate that. If I could sneak one last in, mindful of time. Is just – is it fair to say then when you think about creating benchmarks for measuring the performance of your claims organization and how you organize it, that's an internal effort rather than relying on third parties to shape practices and targets, et cetera?

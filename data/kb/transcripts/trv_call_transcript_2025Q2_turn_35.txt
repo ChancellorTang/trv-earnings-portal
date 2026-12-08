@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 2
+Turn: 35 of 61
+Speaker: Alex Scott
+Role: Analyst
+Firm: Travelers
+
+---
+
+Got it. Helpful. Second one I have is on Workers Comp. I was just interested if you're seeing any impact from some of the heightened claim environment in California, I think, related to cumulative trauma claims and so forth. And also maybe just broadly, if some of the medical cost pressures that we're hearing some of the health insurers talking about or finding their way into Workers Comp loss cost trend at all?

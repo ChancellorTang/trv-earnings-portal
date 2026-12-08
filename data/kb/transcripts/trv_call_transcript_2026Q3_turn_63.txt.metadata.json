@@ -1,0 +1,43 @@
+{
+ "metadataAttributes": {
+  "doc_type": "call_transcript_turn",
+  "year": 2026,
+  "quarter": 3,
+  "quarter_label": "2026Q3",
+  "turn": 63,
+  "turn_count": 71,
+  "speaker": "Michael Klein",
+  "speaker_type": "management",
+  "role": "Executive Vice President and President of Personal Insurance",
+  "firm": "Travelers",
+  "section": "Q&A",
+  "url": "https://s26.q4cdn.com/410417801/files/content_files/3Q26-Transcript.pdf",
+  "words": 223,
+  "tag_threshold": 0.7,
+  "tags": [
+   "Awards & recognition",
+   "Earnings & results"
+  ],
+  "tag_count": 2,
+  "score_awards_recognition": 0.847,
+  "score_earnings_results": 0.763,
+  "score_personal_insurance": 0.391,
+  "score_pricing_underwriting": 0.367,
+  "score_business_insurance": 0.356,
+  "score_travelers_institute_policy": 0.333,
+  "score_reserves": 0.304,
+  "score_debt_ratings": 0.281,
+  "score_leadership_governance": 0.265,
+  "score_products_distribution": 0.257,
+  "score_legal_regulatory": 0.254,
+  "score_events_calls": 0.246,
+  "score_catastrophe_weather": 0.232,
+  "score_statutory_filings": 0.227,
+  "score_dividends_capital": 0.216,
+  "score_investments": 0.167,
+  "score_community_philanthropy": 0.109,
+  "score_m_a_international": 0.108,
+  "score_technology_ai": 0.104,
+  "score_bond_specialty": 0.075
+ }
+}

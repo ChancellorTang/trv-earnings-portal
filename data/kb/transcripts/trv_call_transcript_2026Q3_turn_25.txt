@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 3
+Turn: 25 of 71
+Speaker: Tracy Benguigui
+Role: Analyst
+Firm: Travelers
+
+---
+
+Okay. Got it. So Select renewal premium change improved in the second quarter, but you gave that improvement back in the third quarter, and the slowdown was driven mostly by rate rather than exposure. So I'm just curious, which quarter was the anomaly and how we should be thinking about the underlying trend from here?

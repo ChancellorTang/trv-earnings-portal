@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 3
+Turn: 48 of 71
+Speaker: Andrew Kligerman
+Role: Analyst
+Firm: TD Cowen
+
+---
+
+Hi, thank you, good morning. I'm looking at slide seven of your presentation, and it just really strikes me how strong net investment income improved year after year. So the question is, is that now finally – and your combines are fantastic. Is that going to start to weigh into your pricing? How are you thinking about net investment income with respect to pricing?

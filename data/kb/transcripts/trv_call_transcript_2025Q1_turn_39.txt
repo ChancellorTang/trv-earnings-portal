@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 1
+Turn: 39 of 78
+Speaker: Wes Carmichael
+Role: Analyst
+Firm: Travelers
+
+---
+
+No, that's helpful, Dan. And maybe just back on the macro and capital management, but curious how management is thinking about buybacks from here and perhaps some heightened macro uncertainty? And maybe if there's a bit of pressure on the stock just from broader stock market pressure generally, is that an opportunity to lean into buybacks? Or might you want to be more measured in a period of heightened uncertainty?

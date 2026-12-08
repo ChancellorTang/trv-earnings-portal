@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 1
+Turn: 47 of 67
+Speaker: Tracy Benguigui
+Role: Analyst
+Firm: Wolfe Research
+
+---
+
+Hello, good morning. A follow-up on the AI and Commercial Lines distribution. I appreciate your comments on Simply Business and the lower tick-up rate. But if I could take that in a different angle, rather than brokers being disintermediated, I'm wondering, over time can commission structures change due to the advancement of AI.

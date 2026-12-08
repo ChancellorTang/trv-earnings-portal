@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 1
+Turn: 64 of 67
+Speaker: Pablo Singzon
+Role: Analyst
+Firm: Travelers
+
+---
+
+Understood. And then the second one, just a follow-up to Rob's question on AI and not entirely related to the quarter. So Travelers is one of the largest cyber writers in the U.S., and I guess the question is, how are you thinking about your exposures there on risk management given recent developments of the AI? Thanks.

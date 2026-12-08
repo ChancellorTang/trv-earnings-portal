@@ -1,0 +1,43 @@
+{
+ "metadataAttributes": {
+  "doc_type": "call_transcript_turn",
+  "year": 2025,
+  "quarter": 1,
+  "quarter_label": "2025Q1",
+  "turn": 33,
+  "turn_count": 78,
+  "speaker": "Alex Scott",
+  "speaker_type": "management",
+  "role": "Analyst",
+  "firm": "Travelers",
+  "section": "Q&A",
+  "url": "https://s26.q4cdn.com/410417801/files/doc_financials/2025/q1/1Q25-Transcript.pdf",
+  "words": 78,
+  "tag_threshold": 0.7,
+  "tags": [
+   "Business Insurance",
+   "Pricing & underwriting"
+  ],
+  "tag_count": 2,
+  "score_business_insurance": 0.788,
+  "score_pricing_underwriting": 0.708,
+  "score_earnings_results": 0.385,
+  "score_investments": 0.339,
+  "score_dividends_capital": 0.285,
+  "score_catastrophe_weather": 0.26,
+  "score_products_distribution": 0.249,
+  "score_personal_insurance": 0.237,
+  "score_reserves": 0.226,
+  "score_debt_ratings": 0.219,
+  "score_legal_regulatory": 0.134,
+  "score_travelers_institute_policy": 0.132,
+  "score_m_a_international": 0.117,
+  "score_leadership_governance": 0.106,
+  "score_community_philanthropy": 0.096,
+  "score_technology_ai": 0.095,
+  "score_bond_specialty": 0.086,
+  "score_events_calls": 0.077,
+  "score_statutory_filings": 0.077,
+  "score_awards_recognition": 0.045
+ }
+}

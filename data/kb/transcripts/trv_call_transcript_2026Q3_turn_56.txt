@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 3
+Turn: 56 of 71
+Speaker: Yaron Kinar
+Role: Analyst
+Firm: Travelers
+
+---
+
+Okay. And then maybe going back a second to Business Insurance. So obviously, you see a little bit of the noise quarter-over-quarter. But if I look at the year-to-date numbers, they're flat, right, on the combined ratio, the loss ratio. Is that kind of a fair way of thinking about where the company is today and what the expectations would be going forward?

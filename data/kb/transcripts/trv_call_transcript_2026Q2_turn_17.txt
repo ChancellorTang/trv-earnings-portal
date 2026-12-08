@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 2
+Turn: 17 of 61
+Speaker: Paul Newsome
+Role: Analyst
+Firm: Piper Sandler
+
+---
+
+Good morning. A little bit of the same question on the ROE, but more talking about capital management. I would love to hear a little bit more full discussion of the high-class problem of the ROE and how you think that we should think about the change – any change in capital management prospectively, given you should be generating quite a bit of excess capital prospectively?

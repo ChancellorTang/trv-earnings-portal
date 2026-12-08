@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 1
+Turn: 10 of 78
+Speaker: David Motemaden
+Role: Analyst
+Firm: Travelers
+
+---
+
+Understood, thanks for that. And maybe just switching gears to the growth in the quarter within Business Insurance. Sorry to be super short term here, but when I think about the 2%, is it right to think about just adding back that four points of reinsurance drag and sort of- that's like a- sort of like a run rate level before I think about different moving pieces as we head into the second quarter, such as mix and price?

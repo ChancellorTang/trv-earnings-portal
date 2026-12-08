@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 2
+Turn: 13 of 61
+Speaker: David Motemaden
+Role: Analyst
+Firm: Evercore
+
+---
+
+Hi, good morning. Alan, I had a follow-up question just on the Property side. So, I hear you loud and clear, renewal premium change in Property outside of National Property was down a little bit, but I guess, obviously positive still. How concerned are you about the durability of that? And if some of that weakness that you're seeing in Large Account, National Account, Property starts to trickle down more into Middle Market and even further down?

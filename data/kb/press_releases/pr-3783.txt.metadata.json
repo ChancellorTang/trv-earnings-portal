@@ -1,0 +1,43 @@
+{
+ "metadataAttributes": {
+  "doc_type": "press_release",
+  "doc_id": "pr-3783",
+  "title": "Travelers Publishes Its 2024 Community Report",
+  "date": "2025-04-23",
+  "year": 2025,
+  "url": "https://investor.travelers.com/newsroom/press-releases/news-details/2025/Travelers-Publishes-Its-2024-Community-Report/default.aspx",
+  "words": 353,
+  "tag_threshold": 0.7,
+  "tag_method": "laya:convaiinnovations/laya",
+  "tags": [
+   "Community & philanthropy",
+   "Investments",
+   "Business Insurance",
+   "Statutory filings",
+   "Dividends & capital",
+   "Reserves",
+   "Travelers Institute & policy"
+  ],
+  "tag_count": 7,
+  "score_community_philanthropy": 0.917,
+  "score_investments": 0.907,
+  "score_business_insurance": 0.889,
+  "score_statutory_filings": 0.843,
+  "score_dividends_capital": 0.764,
+  "score_reserves": 0.73,
+  "score_travelers_institute_policy": 0.701,
+  "score_earnings_results": 0.69,
+  "score_awards_recognition": 0.68,
+  "score_debt_ratings": 0.643,
+  "score_leadership_governance": 0.597,
+  "score_catastrophe_weather": 0.585,
+  "score_personal_insurance": 0.481,
+  "score_products_distribution": 0.465,
+  "score_pricing_underwriting": 0.314,
+  "score_bond_specialty": 0.314,
+  "score_legal_regulatory": 0.31,
+  "score_technology_ai": 0.257,
+  "score_events_calls": 0.184,
+  "score_m_a_international": 0.172
+ }
+}

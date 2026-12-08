@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 3
+Turn: 66 of 71
+Speaker: Alan Schnitzer
+Role: Chairman and Chief Executive Officer
+Firm: Travelers
+
+---
+
+I'm not exactly sure of the question, but I mean we certainly have our internal benchmarks and our service level objectives. For example, our objective is to close 90% of claims within 30 days after every catastrophe. And over the course of the year, we routinely achieved that objective. But our real objective is to pay what we owe and to pay it quickly, and we are very disciplined about that.

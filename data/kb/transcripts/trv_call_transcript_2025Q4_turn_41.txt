@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 4
+Turn: 41 of 43
+Speaker: Brian Meredith
+Role: Analyst
+Firm: Travelers
+
+---
+
+Great. That's helpful. And then, Alan, I'm just curious, I always welcome your thoughts on the tort environment and Casualty trend. And what you see here going forward? Anything positive that's developing here that maybe curves that kind of loss trend on tort inflation?

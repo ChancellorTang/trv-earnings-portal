@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 4
+Turn: 12 of 43
+Speaker: Ryan Tunis
+Role: Analyst
+Firm: Cantor Fitzgerald
+
+---
+
+Hey, thanks, good morning. Alan, in your prepared remarks, I think you mentioned that in Business Insurance, renewal premium change ex-Property was a little over 8%. I think that number was 9% last quarter. Just curious how much of that one point deceleration is attributable to rate versus exposure?

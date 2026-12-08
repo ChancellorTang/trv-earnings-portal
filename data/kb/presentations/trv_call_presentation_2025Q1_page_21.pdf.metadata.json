@@ -1,0 +1,39 @@
+{
+ "metadataAttributes": {
+  "doc_type": "call_presentation_page",
+  "year": 2025,
+  "quarter": 1,
+  "quarter_label": "2025Q1",
+  "page": 21,
+  "page_count": 22,
+  "slide_title": "DISCLOSURE",
+  "url": "https://s26.q4cdn.com/410417801/files/doc_financials/2025/q1/1Q25-Webcast-FINAL.pdf",
+  "slide_part": "appendix",
+  "tag_threshold": 0.7,
+  "tags": [
+   "Earnings & results",
+   "Events & calls"
+  ],
+  "tag_count": 2,
+  "score_earnings_results": 0.791,
+  "score_events_calls": 0.714,
+  "score_statutory_filings": 0.64,
+  "score_technology_ai": 0.508,
+  "score_legal_regulatory": 0.479,
+  "score_investments": 0.357,
+  "score_leadership_governance": 0.356,
+  "score_pricing_underwriting": 0.322,
+  "score_products_distribution": 0.313,
+  "score_business_insurance": 0.307,
+  "score_travelers_institute_policy": 0.288,
+  "score_dividends_capital": 0.243,
+  "score_debt_ratings": 0.243,
+  "score_community_philanthropy": 0.224,
+  "score_m_a_international": 0.209,
+  "score_catastrophe_weather": 0.201,
+  "score_personal_insurance": 0.2,
+  "score_reserves": 0.177,
+  "score_awards_recognition": 0.16,
+  "score_bond_specialty": 0.094
+ }
+}

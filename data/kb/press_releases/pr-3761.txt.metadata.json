@@ -1,0 +1,42 @@
+{
+ "metadataAttributes": {
+  "doc_type": "press_release",
+  "doc_id": "pr-3761",
+  "title": "Travelers Schedules Conference Call to Review First Quarter 2025 Results",
+  "date": "2025-03-18",
+  "year": 2025,
+  "url": "https://investor.travelers.com/newsroom/press-releases/news-details/2025/Travelers-Schedules-Conference-Call-to-Review-First-Quarter-2025-Results/default.aspx",
+  "words": 174,
+  "tag_threshold": 0.7,
+  "tag_method": "laya:convaiinnovations/laya",
+  "tags": [
+   "Business Insurance",
+   "Investments",
+   "Events & calls",
+   "Earnings & results",
+   "Personal Insurance",
+   "Statutory filings"
+  ],
+  "tag_count": 6,
+  "score_business_insurance": 0.915,
+  "score_investments": 0.908,
+  "score_events_calls": 0.887,
+  "score_earnings_results": 0.872,
+  "score_personal_insurance": 0.853,
+  "score_statutory_filings": 0.851,
+  "score_products_distribution": 0.616,
+  "score_reserves": 0.514,
+  "score_debt_ratings": 0.463,
+  "score_legal_regulatory": 0.413,
+  "score_dividends_capital": 0.303,
+  "score_leadership_governance": 0.297,
+  "score_travelers_institute_policy": 0.23,
+  "score_m_a_international": 0.174,
+  "score_catastrophe_weather": 0.158,
+  "score_pricing_underwriting": 0.157,
+  "score_bond_specialty": 0.144,
+  "score_community_philanthropy": 0.134,
+  "score_technology_ai": 0.1,
+  "score_awards_recognition": 0.056
+ }
+}

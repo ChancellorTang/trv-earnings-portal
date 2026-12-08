@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 1
+Turn: 65 of 78
+Speaker: Dan Frey
+Role: Executive Vice President and Chief Financial Officer
+Firm: Travelers
+
+---
+
+Sure. So that's continued to behave pretty well for us. And we've made the comment a bunch of times, but it's worth reiterating. The long-tail nature of Comp just means you can't afford to get behind on the assumptions that you're making. So even though we've seen medical cost inflation come in benign to what we had allowed for, we've been pretty reluctant to make a fundamental change to our longer-term view that we're baking into our pricing assumptions and our reserving actions. So, another quarter where you saw some good news in medical severity. And again, our view is, we continue to assume that that is going to return to some higher, normal by historical standard level of inflation on a go-forward basis.

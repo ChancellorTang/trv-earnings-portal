@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 2
+Turn: 40 of 61
+Speaker: Wes Carmichael
+Role: Analyst
+Firm: Travelers
+
+---
+
+Thanks, fair enough. And maybe just coming back on social inflation and loss cost. For Travelers, is this as pronounced in Middle and Small accounts as it is for National? And I guess if there is a discrepancy, is there any way to think about it in terms of rule of thumb and differences in loss cost trend?

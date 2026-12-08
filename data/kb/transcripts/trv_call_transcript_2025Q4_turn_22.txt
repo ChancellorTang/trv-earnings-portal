@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 4
+Turn: 22 of 43
+Speaker: Michael Zaremski
+Role: Analyst
+Firm: BMO Capital Markets
+
+---
+
+Hi, good morning. My question is around all the great color you gave on technology initiatives. Would you be able to share what you may be roughly expect your organic headcount growth or shrinkage to be on a percentage basis this year versus maybe last year or so?

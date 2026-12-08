@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 2
+Turn: 15 of 61
+Speaker: David Motemaden
+Role: Analyst
+Firm: Travelers
+
+---
+
+Got it, thank you. And then maybe just a follow-up question for Greg. So on the Business Insurance underlying loss ratio, very strong at the 58.4%. I think in 2Q last year, there was about one point of light non-cat weather. Any of that happened again this year in second quarter that may have flattered the results a little bit? Or is this sort of a cleaner number?

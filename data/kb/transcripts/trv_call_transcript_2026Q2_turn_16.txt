@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 2
+Turn: 16 of 61
+Speaker: Alan Schnitzer
+Role: Chairman and Chief Executive Officer
+Firm: Travelers
+
+---
+
+Yes. There's a lot in that question, Greg, but thanks for the question. We are laser-focused on the cost of technology and innovation. We have substantial productivity and efficiency gains. We talked about in terms of operating leverage. We've generated substantial operating leverage over recent years and even longer periods. So we feel great about that. In terms of token costs and how you manage expenses of a large innovation and investment program, you've got to remember that we've been innovating as a strategy for more than a decade now and there's a lot of hard-won know-how in doing that. We said we've done three things really well. We've identified the right priorities. We've executed them very well and we've harvested the benefits. And part of harvesting the benefits is making sure that you understand your cost and that you're managing your costs. And we are laser-focused on that and very comfortable that we're doing a great job there, actually. In terms of the software glitch that you mentioned, it really wasn't a software glitch. The underlying platform is working just fine. We were moving substantial amounts of information as part of a system conversion, and that is just a highly complex undertaking. As always, we regret any disruption to any customer or agent. But sometimes these things happen when you have these large complicated programs. Many of the issues have been resolved, and we will stay at it until every single one of them is resolved.

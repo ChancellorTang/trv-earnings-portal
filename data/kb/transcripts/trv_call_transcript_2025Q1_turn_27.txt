@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 1
+Turn: 27 of 78
+Speaker: Meyer Shields
+Role: Analyst
+Firm: Travelers
+
+---
+
+Right. I was kind of asking whether that level of uncertainty itself produces a result maybe just because of caution, but I completely take your point on the timing. Second question, I guess for Michael, twopronged question. How quickly do you think Travelers can respond if there is an inflection in loss costs compared to maybe the most recent interruption? And is there any reason to switch the book more towards six-month policies because we keep on seeing these fluctuations or these inflections in loss trend?

@@ -1,0 +1,43 @@
+{
+ "metadataAttributes": {
+  "doc_type": "press_release",
+  "doc_id": "pr-3768",
+  "title": "Travelers Announces Enhanced Services for Cyber Liability Customers",
+  "date": "2025-04-02",
+  "year": 2025,
+  "url": "https://investor.travelers.com/newsroom/press-releases/news-details/2025/Travelers-Announces-Enhanced-Services-for-Cyber-Liability-Customers/default.aspx",
+  "words": 442,
+  "tag_threshold": 0.7,
+  "tag_method": "laya:convaiinnovations/laya",
+  "tags": [
+   "Products & distribution",
+   "Technology & AI",
+   "Business Insurance",
+   "Legal & regulatory",
+   "Pricing & underwriting",
+   "Statutory filings",
+   "Bond & Specialty"
+  ],
+  "tag_count": 7,
+  "score_products_distribution": 0.904,
+  "score_technology_ai": 0.884,
+  "score_business_insurance": 0.878,
+  "score_legal_regulatory": 0.796,
+  "score_pricing_underwriting": 0.795,
+  "score_statutory_filings": 0.77,
+  "score_bond_specialty": 0.752,
+  "score_earnings_results": 0.69,
+  "score_catastrophe_weather": 0.646,
+  "score_travelers_institute_policy": 0.572,
+  "score_events_calls": 0.554,
+  "score_personal_insurance": 0.544,
+  "score_leadership_governance": 0.532,
+  "score_investments": 0.517,
+  "score_community_philanthropy": 0.51,
+  "score_debt_ratings": 0.464,
+  "score_dividends_capital": 0.383,
+  "score_awards_recognition": 0.342,
+  "score_m_a_international": 0.319,
+  "score_reserves": 0.245
+ }
+}

@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 1
+Turn: 56 of 67
+Speaker: Mike Zaremski
+Role: Analyst
+Firm: BMO
+
+---
+
+Hi, thanks. A question on the Home insurance side. Mike, I believe you said, Michael, that pricing would start to move to the mid-single digits. If I look at – if we look at Travelers' historical loss trends in Home, it looks like it's well into the double digits. So are you signaling that that the loss cost trend is better after kind of the changes you've made, or you're letting margins deteriorate a bit to accelerate growth or a little bit of both? Because especially, if you look at the cat load increased guide over the last few years, it's pretty much all emanated from Home being a bigger part of the equation. Thanks.

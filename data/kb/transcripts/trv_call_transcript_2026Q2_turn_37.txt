@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 2
+Turn: 37 of 61
+Speaker: Brian Meredith
+Role: Analyst
+Firm: UBS
+
+---
+
+Yes, thanks. First, I'm just curious, Workers Compensation insurance, we've seen some reports out there about maybe longer recovery times happening and perhaps that's related to just some of the fears of unemployment with respect to AI. Curious, are you seeing that? And maybe in that context, how does that kind of factor in your thoughts on reserving for Workers Comp?

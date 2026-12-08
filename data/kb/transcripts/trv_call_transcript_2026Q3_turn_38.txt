@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 3
+Turn: 38 of 71
+Speaker: Mike Zaremski
+Role: Analyst
+Firm: BMO
+
+---
+
+Hi, thanks, good morning. In Commercial lines, I don't believe there was any kind of color on RRC rate change drivers this quarter. If you would be willing to kind of just unpack whether there's any particular line or lines that kind of are driving the downwards trend line? Thanks.

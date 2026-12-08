@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 2
+Turn: 11 of 61
+Speaker: Gregory Peters
+Role: Analyst
+Firm: Travelers
+
+---
+
+Absolutely. That's apparent in slide seven on your ROE slide. Can I pivot to the Personal Lines business? And I think, Michael, you said in your comments, you're going to relax some restrictions by the end of the year. Can you sort of foreshadow what that looks like in terms of premium production or how that might affect either your renewal – well, your retention rates or your policy count growth?

@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 3
+Turn: 21 of 71
+Speaker: Alan Schnitzer
+Role: Chairman and Chief Executive Officer
+Firm: Travelers
+
+---
+
+Yes, Greg, I would just add to that, that if you look at a continuum of risk from the most complex to the least complex. The stuff that trades digitally today, and I do think it's important to remember that customers can trade digitally today, but the things that actually trade digitally are way over at the simplest end. It's Renters, it's Pet, it's that sort of stuff, you get mildly more complicated. People might use the technology to shop and do some price discovery, but very often, they opt out to talk to a person. And so unlike a lot of other commerce where you can imagine digital trading being more popular, in a complicated domain like insurance, so far, it hasn't been the case. But to Michael's point, going back 20 years talking about DTC, we contemplated the world would get more digital. And that's – we didn't invest in DTC because we thought we were going to be a leader in DTC. We invested in DTC 20 years ago because we wanted to make sure we have the capabilities of a digital company. We wanted – certainly, we want to understand distribution, but we also wanted to understand how to engage with our distribution partners, how to service our customers. And then more recently, when we acquired Simply Business and Zen and InsuraMatch, that was also with the thought that the world was going to be more digital. So you can get a sense of our view that we think this is going to be sort of a measured adoption to the extent there is adoption. But wherever it goes, we are very prepared for.

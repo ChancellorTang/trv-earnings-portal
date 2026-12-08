@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 3
+Turn: 38 of 68
+Speaker: Robert Cox
+Role: Analyst
+Firm: Travelers
+
+---
+
+Okay. Great. Thanks for the color there. Then, I just wanted to follow up on the Business Insurance underlying loss ratio. When you think about the margin improvements during this year, are we seeing improved picks in Casualty at all? Or is the improvement year-to-date largely been a shift lower in some of the shorter tail exposures?

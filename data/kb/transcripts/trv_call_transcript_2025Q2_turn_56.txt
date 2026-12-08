@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 2
+Turn: 56 of 61
+Speaker: Vikram Gandhi
+Role: Analyst
+Firm: HSBC
+
+---
+
+Hi, morning, everybody. My question relates to cyber. If you guys have seen any signs of moderation in the rate reductions for cyber and whether any of the recent losses might help turn the sentiment for the better?

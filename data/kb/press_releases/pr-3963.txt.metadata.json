@@ -1,0 +1,42 @@
+{
+ "metadataAttributes": {
+  "doc_type": "press_release",
+  "doc_id": "pr-3963",
+  "title": "Travelers Risk Index: Cyber Threats Return as the Top Business Concern",
+  "date": "2026-09-22",
+  "year": 2026,
+  "url": "https://investor.travelers.com/newsroom/press-releases/news-details/2026/Travelers-Risk-Index-Cyber-Threats-Return-as-the-Top-Business-Concern/default.aspx",
+  "words": 795,
+  "tag_threshold": 0.7,
+  "tag_method": "laya:convaiinnovations/laya",
+  "tags": [
+   "Technology & AI",
+   "Pricing & underwriting",
+   "Business Insurance",
+   "Travelers Institute & policy",
+   "Bond & Specialty",
+   "Legal & regulatory"
+  ],
+  "tag_count": 6,
+  "score_technology_ai": 0.925,
+  "score_pricing_underwriting": 0.907,
+  "score_business_insurance": 0.853,
+  "score_travelers_institute_policy": 0.801,
+  "score_bond_specialty": 0.754,
+  "score_legal_regulatory": 0.737,
+  "score_leadership_governance": 0.657,
+  "score_earnings_results": 0.583,
+  "score_catastrophe_weather": 0.549,
+  "score_personal_insurance": 0.524,
+  "score_products_distribution": 0.454,
+  "score_statutory_filings": 0.393,
+  "score_community_philanthropy": 0.39,
+  "score_debt_ratings": 0.35,
+  "score_dividends_capital": 0.323,
+  "score_investments": 0.293,
+  "score_m_a_international": 0.27,
+  "score_reserves": 0.265,
+  "score_events_calls": 0.246,
+  "score_awards_recognition": 0.213
+ }
+}

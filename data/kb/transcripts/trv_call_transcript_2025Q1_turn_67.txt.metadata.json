@@ -1,0 +1,42 @@
+{
+ "metadataAttributes": {
+  "doc_type": "call_transcript_turn",
+  "year": 2025,
+  "quarter": 1,
+  "quarter_label": "2025Q1",
+  "turn": 67,
+  "turn_count": 78,
+  "speaker": "Bob Huang",
+  "speaker_type": "analyst",
+  "role": "Analyst",
+  "firm": "Morgan Stanley",
+  "section": "Q&A",
+  "url": "https://s26.q4cdn.com/410417801/files/doc_financials/2025/q1/1Q25-Transcript.pdf",
+  "words": 114,
+  "tag_threshold": 0.7,
+  "tags": [
+   "Earnings & results"
+  ],
+  "tag_count": 1,
+  "score_earnings_results": 0.762,
+  "score_legal_regulatory": 0.467,
+  "score_statutory_filings": 0.412,
+  "score_pricing_underwriting": 0.354,
+  "score_technology_ai": 0.298,
+  "score_products_distribution": 0.256,
+  "score_reserves": 0.222,
+  "score_debt_ratings": 0.212,
+  "score_business_insurance": 0.207,
+  "score_leadership_governance": 0.199,
+  "score_catastrophe_weather": 0.196,
+  "score_personal_insurance": 0.196,
+  "score_dividends_capital": 0.183,
+  "score_community_philanthropy": 0.177,
+  "score_investments": 0.174,
+  "score_travelers_institute_policy": 0.171,
+  "score_events_calls": 0.148,
+  "score_awards_recognition": 0.147,
+  "score_m_a_international": 0.113,
+  "score_bond_specialty": 0.105
+ }
+}

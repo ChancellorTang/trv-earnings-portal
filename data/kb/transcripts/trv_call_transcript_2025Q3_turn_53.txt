@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 3
+Turn: 53 of 68
+Speaker: Paul Newsome
+Role: Analyst
+Firm: Travelers
+
+---
+
+Great. That's super helpful. That's all I had. I appreciate it.

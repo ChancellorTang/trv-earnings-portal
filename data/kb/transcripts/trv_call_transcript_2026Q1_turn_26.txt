@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 1
+Turn: 26 of 67
+Speaker: Andrew Anderson
+Role: Analyst
+Firm: Jefferies
+
+---
+
+Hi, good morning. Within BI, as some of these lines continue to see firm pricing, other than Property, how do you think about the relative attractiveness of Workers' Comp from either a growth or a margin perspective?

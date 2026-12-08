@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 1
+Turn: 33 of 78
+Speaker: Alex Scott
+Role: Analyst
+Firm: Travelers
+
+---
+
+Okay. That's helpful. And then maybe along the same lines, I'm just trying to understand premiums, noticed Middle Market was down a little bit year-over-year. I had kind of been thinking that that's an area where pricing's staying pretty attractive relative to loss cost trend. I mean, hard to tell whether that's just the Casualty reinsurance impact and the allocation of Middle Market. But could you help me think through that and just relative attractiveness of that market?

@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 2
+Turn: 21 of 61
+Speaker: Katie Sakys
+Role: Analyst
+Firm: Autonomous Research
+
+---
+
+Good morning, thank you for the question. First, I wanted to unpack the new business momentum in domestic BI, Middle Market, a little bit more. Greg, wondering if you could just give us a better understanding of some of the drivers behind the uptick this quarter? And how sustainable you think new business momentum is in the Middle Market going forward?

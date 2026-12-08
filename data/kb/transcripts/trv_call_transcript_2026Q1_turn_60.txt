@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 1
+Turn: 60 of 67
+Speaker: Alan Schnitzer
+Role: Chairman and Chief Executive Officer
+Firm: Travelers
+
+---
+
+And Mike, I'd add to that, that one of the reasons that we've gotten away from talking about loss trend is because it's a pretty narrow concept of frequency and severity. It's a very blunt instrument to think about what's happening across billions of dollars of premium, each line has its own dynamic, and there are other things that impact margins. There's base year changes, there's exposure changes, mix changes, change in our large loss assumptions, other adjustments that we make for one reason or another, there's a lot of estimation in that number. So we try to get away from it. But holistically speaking, what I'd say is the loss picks we have reflect what we think is going on with loss trend and on the whole, it behaved about as we expected.

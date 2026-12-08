@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 2
+Turn: 17 of 61
+Speaker: Brian Meredith
+Role: Analyst
+Firm: UBS
+
+---
+
+Yes, thanks. A couple. Just back on the underlying, call it, loss ratios in BI. How do you think about kind of the effect of tort inflation and, kind of, what that's doing with your underlying loss picks? I appreciate you're seeing improvement, but I would have thought just with what we're hearing about all the problems with tort inflation out there, you may not see that much improvement in underlying loss ratios at this point because of some conservatism there.

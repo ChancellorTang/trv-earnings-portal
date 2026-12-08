@@ -1,0 +1,40 @@
+{
+ "metadataAttributes": {
+  "doc_type": "press_release",
+  "doc_id": "pr-3770",
+  "title": "Travelers Publishes Cyber Threat Report Highlighting an Increase in Ransomware Activity",
+  "date": "2025-03-06",
+  "year": 2025,
+  "url": "https://investor.travelers.com/newsroom/press-releases/news-details/2025/Travelers-Publishes-Cyber-Threat-Report-Highlighting-an-Increase-in-Ransomware-Activity/default.aspx",
+  "words": 413,
+  "tag_threshold": 0.7,
+  "tag_method": "laya:convaiinnovations/laya",
+  "tags": [
+   "Business Insurance",
+   "Technology & AI",
+   "Bond & Specialty",
+   "Travelers Institute & policy"
+  ],
+  "tag_count": 4,
+  "score_business_insurance": 0.912,
+  "score_technology_ai": 0.905,
+  "score_bond_specialty": 0.856,
+  "score_travelers_institute_policy": 0.721,
+  "score_products_distribution": 0.572,
+  "score_statutory_filings": 0.547,
+  "score_earnings_results": 0.485,
+  "score_legal_regulatory": 0.425,
+  "score_pricing_underwriting": 0.384,
+  "score_reserves": 0.345,
+  "score_community_philanthropy": 0.333,
+  "score_leadership_governance": 0.332,
+  "score_catastrophe_weather": 0.321,
+  "score_debt_ratings": 0.278,
+  "score_dividends_capital": 0.273,
+  "score_personal_insurance": 0.27,
+  "score_investments": 0.191,
+  "score_m_a_international": 0.168,
+  "score_events_calls": 0.154,
+  "score_awards_recognition": 0.121
+ }
+}

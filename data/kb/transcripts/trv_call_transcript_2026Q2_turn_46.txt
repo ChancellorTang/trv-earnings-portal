@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 2
+Turn: 46 of 61
+Speaker: Rob Cox
+Role: Analyst
+Firm: Goldman Sachs
+
+---
+
+Hi, thanks, good morning. Just a follow-up on the Property discussion. I know large account Property and cat rates get a lot of attention, but we've noticed Travelers and the industry, CMP loss ratios are at historic profitability as well. Maybe you could just talk about how you're viewing that book right now and if we should expect the gap between large and small account pricing could start to narrow.

@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 2
+Turn: 46 of 61
+Speaker: Elyse Greenspan
+Role: Analyst
+Firm: Wells Fargo
+
+---
+
+Hi, thanks, good morning. I guess my first question is going to be a follow-up just on the Canadian sale. You guys marked part of the proceeds, right, to be used for buyback, but that leaves some extra capital. So is that being set aside for growth or for M&A? And regardless of whether you pick the M&A bucket, maybe Alan, you can just kind of give us a current update on just views surrounding M&A?

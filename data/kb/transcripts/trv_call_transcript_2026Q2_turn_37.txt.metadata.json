@@ -1,0 +1,42 @@
+{
+ "metadataAttributes": {
+  "doc_type": "call_transcript_turn",
+  "year": 2026,
+  "quarter": 2,
+  "quarter_label": "2026Q2",
+  "turn": 37,
+  "turn_count": 61,
+  "speaker": "Brian Meredith",
+  "speaker_type": "analyst",
+  "role": "Analyst",
+  "firm": "UBS",
+  "section": "Q&A",
+  "url": "https://s26.q4cdn.com/410417801/files/doc_financials/2026/q2/2Q26-Transcript.pdf",
+  "words": 61,
+  "tag_threshold": 0.7,
+  "tags": [
+   "Technology & AI"
+  ],
+  "tag_count": 1,
+  "score_technology_ai": 0.714,
+  "score_reserves": 0.588,
+  "score_earnings_results": 0.563,
+  "score_legal_regulatory": 0.284,
+  "score_pricing_underwriting": 0.242,
+  "score_products_distribution": 0.197,
+  "score_business_insurance": 0.186,
+  "score_personal_insurance": 0.174,
+  "score_leadership_governance": 0.161,
+  "score_catastrophe_weather": 0.15,
+  "score_travelers_institute_policy": 0.15,
+  "score_events_calls": 0.149,
+  "score_debt_ratings": 0.122,
+  "score_investments": 0.114,
+  "score_m_a_international": 0.114,
+  "score_dividends_capital": 0.109,
+  "score_community_philanthropy": 0.096,
+  "score_bond_specialty": 0.081,
+  "score_statutory_filings": 0.069,
+  "score_awards_recognition": 0.056
+ }
+}

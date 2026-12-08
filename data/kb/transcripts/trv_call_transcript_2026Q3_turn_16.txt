@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 3
+Turn: 16 of 71
+Speaker: Gregory Peters
+Role: Analyst
+Firm: Raymond James
+
+---
+
+Good morning, everyone. So I guess kind of building on the last question, but I'd like to see if you could give us some comments on your view of loss cost trend inside Business Insurance. And I guess I'm looking at it because I'm watching the renewal rate change premium slide down. And also, I was intrigued by your comments, Alan, about the Commercial Auto liability and the other Casualty claims and the pressure you continue to see there. And it just kind of brought to my mind, are you foreshadowing another negative step change in sort of how the loss cost trend is moving in those lines?

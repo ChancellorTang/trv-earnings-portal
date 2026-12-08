@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 3
+Turn: 12 of 71
+Speaker: David Motemaden
+Role: Analyst
+Firm: Travelers
+
+---
+
+Got it. Thanks. That's helpful. And then just maybe on the favorable PYD in Business Insurance. So it sounds like that was across all lines. So I'm assuming that included General Liability. Could you just confirm that, maybe talk about which accident years you're seeing that? And maybe just how you guys are thinking about the level of IBNR that you guys have been putting up over the last few years?

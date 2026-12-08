@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 2
+Turn: 27 of 61
+Speaker: Ryan Tunis
+Role: Analyst
+Firm: Travelers
+
+---
+
+Got it. Then a follow-up just on Dan probably, but just the favorable development in Business Insurance. How about the – just curious with the casualty lines outside of Workers Comp, Commercial Auto, GL. What was kind of the bottom line of the reserve review this quarter? Thank you.

@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 2
+Turn: 23 of 61
+Speaker: Michael Klein
+Role: Executive Vice President and President of Personal Insurance
+Firm: Travelers
+
+---
+
+I think it's a good question, Meyer. I would tell you that underneath the production levels that we're generating, we look at retained business, we look at new business, we look at the profile underneath it. We don't see any signs of adverse selection in our profile metrics for either the business we're retaining or the new business we're writing. So we really don't see any evidence of that.

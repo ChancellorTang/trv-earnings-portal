@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 2
+Turn: 29 of 61
+Speaker: Mark Hughes
+Role: Analyst
+Firm: Truist Securities
+
+---
+
+Yes, thank you, good morning. Talked about the Bond & Specialty. It sounds like a couple of the large projects helped the premium there, and then the data center impact. How durable do you think that will be?

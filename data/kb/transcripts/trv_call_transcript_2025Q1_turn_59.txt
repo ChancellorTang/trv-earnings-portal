@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 1
+Turn: 59 of 78
+Speaker: Andrew Andersen
+Role: Analyst
+Firm: Travelers
+
+---
+
+Thank you. And then just on Workers Comp it looks like it was down 7% year-over-year. I wouldn't think that's impacted by the Casualty Reinsurance Program. But could you maybe just talk about the pricing that you're seeing there and maybe growth in that market?

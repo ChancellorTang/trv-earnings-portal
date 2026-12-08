@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 2
+Turn: 15 of 61
+Speaker: Gregory Peters
+Role: Analyst
+Firm: Travelers
+
+---
+
+Great. It seems to every quarter I ask technology questions, and I just can't help myself. In the last couple of months, there have been numerous reports and commentary about the rising cost of technology implementation, including things like token costs, et cetera. As we've been looking at it from the outsidein, we thought – at least, I've been thinking about technology investments as a way to improve efficiency. So I'm just curious, as the cost side of technology implementation seems to be rising. Do you think that's going to offset the expected efficiency gains? And related to that, there was a story that popped up about some software glitch that may have happened at your company through an implementation. Just curious, when you deploy technology, how you manage potential challenges as that is being rolled out. Thank you.

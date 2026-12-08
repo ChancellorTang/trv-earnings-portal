@@ -1,0 +1,43 @@
+{
+ "metadataAttributes": {
+  "doc_type": "press_release",
+  "doc_id": "pr-3879",
+  "title": "Travelers and National Trust for Historic Preservation Announce Recipients of Four Grants to Strengthen Community Resilience and Restore American Landmarks",
+  "date": "2025-11-06",
+  "year": 2025,
+  "url": "https://investor.travelers.com/newsroom/press-releases/news-details/2025/Travelers-and-National-Trust-for-Historic-Preservation-Announce-Recipients-of-Four-Grants-to-Strengthen-Community-Resilience-and-Restore-American-Landmarks/default.aspx",
+  "words": 570,
+  "tag_threshold": 0.7,
+  "tag_method": "laya:convaiinnovations/laya",
+  "tags": [
+   "Community & philanthropy",
+   "Personal Insurance",
+   "Investments",
+   "Events & calls",
+   "Business Insurance",
+   "Statutory filings",
+   "Technology & AI"
+  ],
+  "tag_count": 7,
+  "score_community_philanthropy": 0.898,
+  "score_personal_insurance": 0.876,
+  "score_investments": 0.842,
+  "score_events_calls": 0.794,
+  "score_business_insurance": 0.792,
+  "score_statutory_filings": 0.734,
+  "score_technology_ai": 0.732,
+  "score_travelers_institute_policy": 0.63,
+  "score_leadership_governance": 0.562,
+  "score_earnings_results": 0.482,
+  "score_products_distribution": 0.479,
+  "score_awards_recognition": 0.45,
+  "score_catastrophe_weather": 0.439,
+  "score_legal_regulatory": 0.434,
+  "score_debt_ratings": 0.336,
+  "score_pricing_underwriting": 0.311,
+  "score_bond_specialty": 0.254,
+  "score_reserves": 0.233,
+  "score_dividends_capital": 0.232,
+  "score_m_a_international": 0.185
+ }
+}

@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 1
+Turn: 48 of 67
+Speaker: Alan Schnitzer
+Role: Chairman and Chief Executive Officer
+Firm: Travelers
+
+---
+
+It's pretty early, I think, in the evolution of AI and the distribution of insurance to probably get into that Tracy, and it's probably a broader conversation maybe for a different time, different day.

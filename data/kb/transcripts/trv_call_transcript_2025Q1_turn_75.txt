@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 1
+Turn: 75 of 78
+Speaker: Dan Frey
+Role: Executive Vice President and Chief Financial Officer
+Firm: Travelers
+
+---
+
+Mark, it's Dan. It's mostly GL, but we described it sort of broadly as the Casualty lines. And so, I think we're going to not probably get more specific. But it would help us with things like your core GL, Umbrella claims, things like that.

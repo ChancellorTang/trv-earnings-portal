@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 4
+Turn: 8 of 43
+Speaker: Gregory Peters
+Role: Analyst
+Firm: Raymond James
+
+---
+
+Good morning, everyone. And as you said in your comments, you did have a great year, so congratulations. I wanted to -- thank you for the commentary around the technology. I've been asking you about this off and on, like others have, for a couple of years now. In Dan's guidance for the expense ratio, I think he said it's going to be flat in ‘26, 28.5% versus what it was in ‘25 versus the same in ‘24. So, I guess what I'm trying to reconcile is the emphasis on growing the strategic investments, you're harvesting efficiencies with these technology investments. Just wondering when the structural shift in the expense ratio might materialize. And maybe I was looking at the responsible artificial intelligence framework section of your website. Maybe you could talk about some of the regulatory and other considerations that might delay some of the expected benefits from your technology spend.

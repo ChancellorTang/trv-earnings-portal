@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 2
+Turn: 27 of 61
+Speaker: Alan Schnitzer
+Role: Chairman and Chief Executive Officer
+Firm: Travelers
+
+---
+
+Well, I think the bigger trend here, if you look back over a very long period of time, the amplitude of the pricing cycle, I think, is shrinking. The last time we made a bottom, we didn't really go below zero and price has been positive for years now in most lines. The other dynamic you see really is dispersion of pricing by line as a function of rate adequacy and returns. And so that's really what I think we're seeing. I think it's less of some market dynamic and big shifts up or down. I think it's pretty rational relative to what we're seeing in terms of returns.

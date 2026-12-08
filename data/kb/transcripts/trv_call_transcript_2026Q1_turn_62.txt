@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 1
+Turn: 62 of 67
+Speaker: Pablo Singzon
+Role: Analyst
+Firm: JP Morgan
+
+---
+
+Hi, thanks for squeezing me in. So first, just a quick modeling question. You talked about the impact of the Canada sale and earned and written premiums. I think you had mentioned two points. Should there be a similar proportionate impact on the dollar run rate acquisition and G&A expenses?

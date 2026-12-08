@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 1
+Turn: 31 of 67
+Speaker: Josh Shanker
+Role: Analyst
+Firm: Bank of America
+
+---
+
+Thank you for fitting me in. I was curious about the expense ratio. It's a little higher than it's been in the past on both the acquisition costs and the other expense ratio. Can you talk about the drivers and how we should think about that as the year progresses?

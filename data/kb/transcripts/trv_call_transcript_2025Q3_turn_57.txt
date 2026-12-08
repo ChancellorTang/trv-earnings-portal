@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 3
+Turn: 57 of 68
+Speaker: Dan Frey
+Role: Executive Vice President and Chief Financial Officer
+Firm: Travelers
+
+---
+
+Production statistics do get updated. So if you went back and true in Business Insurance, true in Personal Insurance, if you looked at historical quarters, you could almost do a triangle of what was retention as originally reported because it's an estimate, we true those up as time goes on.

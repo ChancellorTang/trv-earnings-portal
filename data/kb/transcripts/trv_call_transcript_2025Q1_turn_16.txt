@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 1
+Turn: 16 of 78
+Speaker: Gregory Peters
+Role: Analyst
+Firm: Travelers
+
+---
+
+Got it, thanks for the color. And my follow-up question. And I don't get too hung up on a quarterly number, but the PYD for the first quarter seemed a little bit better than expected. And I know you already addressed the tariff component inside your loss costs, but I'm just curious, has there been any change in your perspectives on what your underlying loss cost trends are across your book? And then maybe speak specifically to the development again in the Auto business, which clearly was a little stronger than I expected, at least?

@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 4
+Turn: 20 of 43
+Speaker: David Motemaden
+Role: Analyst
+Firm: Travelers
+
+---
+
+Got it. Thanks, that makes sense. And then just as my follow-up, just looking at Slide 23 and the 7.8% expectation for catastrophe losses in 2026. If I just sort of do rough math on the 2025 premium levels, that implies a little bit above, I think $3.4 billion, $3.5 billion which is above where you guys have the retention at your XoL – your aggregate XoL. So could you help me understand a little better the moving pieces there? And then just relatedly, just the cost of that, how much of a drag that might be on BI premium growth in 2026?

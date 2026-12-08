@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 4
+Turn: 15 of 43
+Speaker: Ryan Tunis
+Role: Analyst
+Firm: Travelers
+
+---
+
+Got it. And then I guess just on the Property side, clearly it was a bit of a challenging year in the large account space just from a trading standpoint. Just curious how you guys are thinking about overall rate adequacy in National Property headed into 2026.

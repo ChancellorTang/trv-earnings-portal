@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 1
+Turn: 28 of 67
+Speaker: Andrew Anderson
+Role: Analyst
+Firm: Travelers
+
+---
+
+Got it. And within Surety, growth accelerated, again – how would you kind of frame the demand conditions relative to credit quality?

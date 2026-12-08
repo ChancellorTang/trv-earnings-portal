@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 3
+Turn: 43 of 68
+Speaker: Elyse Greenspan
+Role: Analyst
+Firm: Wells Fargo
+
+---
+
+Hi, good morning. I guess I want to stick there with Business Insurance. So if we look, I guess, just specifically at the underlying loss ratio that was stable year-over-year in the Q3, so I'm not sure if there were certain pushes and pulls that you want to point out specific to the third quarter or if maybe this quarter rate earned rate got close to trend, and that's kind of what we're seeing in the numbers. And just how do we think from here, just given slowing pricing, which I know is mostly driven by Property, how do we think about just the underlying loss ratio in BI. Should we think about that starting to deteriorate as rate gets closer to trend?

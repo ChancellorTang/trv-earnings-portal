@@ -1,0 +1,40 @@
+{
+ "metadataAttributes": {
+  "doc_type": "press_release",
+  "doc_id": "pr-3799",
+  "title": "Travelers Releases 2025 Injury Impact Report",
+  "date": "2025-06-03",
+  "year": 2025,
+  "url": "https://investor.travelers.com/newsroom/press-releases/news-details/2025/Travelers-Releases-2025-Injury-Impact-Report/default.aspx",
+  "words": 758,
+  "tag_threshold": 0.7,
+  "tag_method": "laya:convaiinnovations/laya",
+  "tags": [
+   "Business Insurance",
+   "Personal Insurance",
+   "Technology & AI",
+   "Pricing & underwriting"
+  ],
+  "tag_count": 4,
+  "score_business_insurance": 0.895,
+  "score_personal_insurance": 0.872,
+  "score_technology_ai": 0.775,
+  "score_pricing_underwriting": 0.712,
+  "score_travelers_institute_policy": 0.624,
+  "score_statutory_filings": 0.614,
+  "score_investments": 0.504,
+  "score_legal_regulatory": 0.468,
+  "score_earnings_results": 0.433,
+  "score_products_distribution": 0.432,
+  "score_leadership_governance": 0.43,
+  "score_community_philanthropy": 0.308,
+  "score_catastrophe_weather": 0.288,
+  "score_debt_ratings": 0.234,
+  "score_dividends_capital": 0.226,
+  "score_bond_specialty": 0.222,
+  "score_m_a_international": 0.184,
+  "score_reserves": 0.175,
+  "score_events_calls": 0.135,
+  "score_awards_recognition": 0.134
+ }
+}

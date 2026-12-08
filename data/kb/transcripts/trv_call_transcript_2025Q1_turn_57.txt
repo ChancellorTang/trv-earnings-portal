@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 1
+Turn: 57 of 78
+Speaker: Andrew Andersen
+Role: Analyst
+Firm: Jefferies
+
+---
+
+Hi, good morning. Just on the Auto business, I think you mentioned it was constrained a little bit by some actions on the Property side. Could you maybe level set for us how much of the Auto book is open for new business and how much of the Homeowners book is open for new business?

@@ -1,0 +1,42 @@
+{
+ "metadataAttributes": {
+  "doc_type": "call_transcript_turn",
+  "year": 2026,
+  "quarter": 2,
+  "quarter_label": "2026Q2",
+  "turn": 31,
+  "turn_count": 61,
+  "speaker": "Mark Hughes",
+  "speaker_type": "management",
+  "role": "Analyst",
+  "firm": "Travelers",
+  "section": "Q&A",
+  "url": "https://s26.q4cdn.com/410417801/files/doc_financials/2026/q2/2Q26-Transcript.pdf",
+  "words": 51,
+  "tag_threshold": 0.7,
+  "tags": [
+   "Business Insurance"
+  ],
+  "tag_count": 1,
+  "score_business_insurance": 0.785,
+  "score_earnings_results": 0.615,
+  "score_investments": 0.282,
+  "score_travelers_institute_policy": 0.276,
+  "score_pricing_underwriting": 0.246,
+  "score_products_distribution": 0.225,
+  "score_personal_insurance": 0.224,
+  "score_dividends_capital": 0.175,
+  "score_catastrophe_weather": 0.17,
+  "score_legal_regulatory": 0.163,
+  "score_technology_ai": 0.146,
+  "score_m_a_international": 0.145,
+  "score_bond_specialty": 0.127,
+  "score_debt_ratings": 0.125,
+  "score_reserves": 0.117,
+  "score_events_calls": 0.115,
+  "score_leadership_governance": 0.109,
+  "score_awards_recognition": 0.105,
+  "score_community_philanthropy": 0.101,
+  "score_statutory_filings": 0.054
+ }
+}

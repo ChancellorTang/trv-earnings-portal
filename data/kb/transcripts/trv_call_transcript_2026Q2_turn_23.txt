@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 2
+Turn: 23 of 61
+Speaker: Katie Sakys
+Role: Analyst
+Firm: Travelers
+
+---
+
+Yes. I totally understand that. Then perhaps as a follow-up, sticking with Middle Market, completely understand the difficulties in National Property and the desire to maintain underwriting discipline there. Are you guys seeing any signs of pricing terms not aligning with your view of risk in Middle Market Property? Or are trends kind of hanging in higher there, or stronger there, I should say.

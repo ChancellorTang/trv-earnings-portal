@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 2
+Turn: 21 of 61
+Speaker: Brian Meredith
+Role: Analyst
+Firm: Travelers
+
+---
+
+Appreciate it, thank you.

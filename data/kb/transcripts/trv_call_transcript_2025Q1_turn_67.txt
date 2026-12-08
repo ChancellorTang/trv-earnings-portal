@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 1
+Turn: 67 of 78
+Speaker: Bob Huang
+Role: Analyst
+Firm: Morgan Stanley
+
+---
+
+Good morning. I think a lot of the questions I have were asked, but maybe one on Commercial Auto. I know that you talked about Auto PYD as a whole. But if we look at statutory disclosures on Commercial Auto as well as your – like a variety of other data, for example, your 10-Q claims and claims adjusted expenses data and things of that nature, industry seems to be facing continued headwind from litigation costs and reserve challenges, but it seems like you're holding up fairly okay. Just curious, how you think about Commercial Auto for the industry, but also as well as for yourselves going forward. Yes, maybe some commentaries around that.

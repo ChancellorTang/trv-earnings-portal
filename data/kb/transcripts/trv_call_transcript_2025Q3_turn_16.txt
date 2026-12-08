@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 3
+Turn: 16 of 68
+Speaker: David Motemaden
+Role: Analyst
+Firm: Evercore
+
+---
+
+Got it, thank you. Then maybe this is just sort of related to your answer there. But on Business Insurance premium growth by market. So it was good to see the tick up in Select year-over-year. In National Accounts, sort of, we know the story there, but I'm surprised we saw the deceleration in growth in Middle Market. I was hoping you could just unpack that a little bit. Is that just sort of the Property dynamics you just mentioned?

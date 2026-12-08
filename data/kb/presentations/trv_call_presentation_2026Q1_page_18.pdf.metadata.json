@@ -1,0 +1,39 @@
+{
+ "metadataAttributes": {
+  "doc_type": "call_presentation_page",
+  "year": 2026,
+  "quarter": 1,
+  "quarter_label": "2026Q1",
+  "page": 18,
+  "page_count": 22,
+  "slide_title": "Investment Income reliable contributor to results",
+  "url": "https://s26.q4cdn.com/410417801/files/doc_financials/2026/q1/1Q26-Webcast-FINAL.pdf",
+  "slide_part": "appendix",
+  "tag_threshold": 0.7,
+  "tags": [
+   "Investments",
+   "Earnings & results"
+  ],
+  "tag_count": 2,
+  "score_investments": 0.915,
+  "score_earnings_results": 0.872,
+  "score_pricing_underwriting": 0.686,
+  "score_products_distribution": 0.54,
+  "score_statutory_filings": 0.672,
+  "score_debt_ratings": 0.666,
+  "score_events_calls": 0.427,
+  "score_travelers_institute_policy": 0.358,
+  "score_leadership_governance": 0.306,
+  "score_business_insurance": 0.408,
+  "score_dividends_capital": 0.279,
+  "score_reserves": 0.502,
+  "score_awards_recognition": 0.599,
+  "score_legal_regulatory": 0.328,
+  "score_community_philanthropy": 0.232,
+  "score_bond_specialty": 0.252,
+  "score_personal_insurance": 0.261,
+  "score_m_a_international": 0.209,
+  "score_catastrophe_weather": 0.216,
+  "score_technology_ai": 0.18
+ }
+}

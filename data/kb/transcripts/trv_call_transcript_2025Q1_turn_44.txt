@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 1
+Turn: 44 of 78
+Speaker: Robert Cox
+Role: Analyst
+Firm: Travelers
+
+---
+
+Okay. And then as a follow-up, I just wanted to ask on the Business Insurance underlying loss ratio, how the pressure that you guys have kind of been seeing and the industry has been seeing for the last couple of years in Casualty is trending there? Maybe more specifically, the Other Liability Occurrence loss ratios, are they still kind of going up year-over-year? I know you guys added to the conservatism in those picks last year. And also, is there any kind of one-time items like non-cat weather this quarter?

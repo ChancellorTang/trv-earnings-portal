@@ -1,0 +1,43 @@
+{
+ "metadataAttributes": {
+  "doc_type": "call_transcript_turn",
+  "year": 2025,
+  "quarter": 4,
+  "quarter_label": "2025Q4",
+  "turn": 20,
+  "turn_count": 43,
+  "speaker": "David Motemaden",
+  "speaker_type": "management",
+  "role": "Analyst",
+  "firm": "Travelers",
+  "section": "Q&A",
+  "url": "https://s26.q4cdn.com/410417801/files/doc_financials/2025/q4/4Q25-TRV-Transcript.pdf",
+  "words": 103,
+  "tag_threshold": 0.7,
+  "tags": [
+   "Business Insurance",
+   "Personal Insurance"
+  ],
+  "tag_count": 2,
+  "score_business_insurance": 0.93,
+  "score_personal_insurance": 0.756,
+  "score_pricing_underwriting": 0.693,
+  "score_catastrophe_weather": 0.66,
+  "score_debt_ratings": 0.539,
+  "score_dividends_capital": 0.432,
+  "score_reserves": 0.382,
+  "score_earnings_results": 0.221,
+  "score_products_distribution": 0.216,
+  "score_bond_specialty": 0.173,
+  "score_legal_regulatory": 0.165,
+  "score_investments": 0.15,
+  "score_travelers_institute_policy": 0.122,
+  "score_statutory_filings": 0.11,
+  "score_m_a_international": 0.092,
+  "score_technology_ai": 0.087,
+  "score_leadership_governance": 0.072,
+  "score_events_calls": 0.051,
+  "score_community_philanthropy": 0.04,
+  "score_awards_recognition": 0.025
+ }
+}

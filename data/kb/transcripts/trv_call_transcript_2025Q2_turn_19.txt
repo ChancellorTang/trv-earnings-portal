@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 2
+Turn: 19 of 61
+Speaker: Brian Meredith
+Role: Analyst
+Firm: Travelers
+
+---
+
+Great. So you're pricing for it and it's not having much effect to margins. Okay. Second one, Michael, I'm just curious, I appreciate the comments about what's going on with personal Auto. Do you expect kind of retention to kind of trend back towards, call it, the mid-80s, is kind of I think where personal Auto has been. Is that kind of where we should think about things heading?

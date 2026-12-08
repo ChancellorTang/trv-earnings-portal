@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 2
+Turn: 36 of 61
+Speaker: Dan Frey
+Role: Executive Vice President and Chief Financial Officer
+Firm: Travelers
+
+---
+
+So David, Dan, again I'll start. Again we're talking about very small numbers, right? The underlying loss ratio in Business Insurance changed by about half a point. So these are not big things. But it does go into sort of our thought process of why it's important to think about more than just what's the pure rate number or what's the pure renewal premium change number. There are other things that impact the loss environment, including actions we take with underwriting appetite terms and conditions, deductible levels, claim efficiency, all those things.

@@ -1,0 +1,43 @@
+{
+ "metadataAttributes": {
+  "doc_type": "press_release",
+  "doc_id": "pr-3919",
+  "title": "2026 Travelers Championship Generates More Than $5 Million for Charity",
+  "date": "2026-06-29",
+  "year": 2026,
+  "url": "https://investor.travelers.com/newsroom/press-releases/news-details/2026/2026-Travelers-Championship-Generates-More-Than-5-Million-for-Charity/default.aspx",
+  "words": 397,
+  "tag_threshold": 0.7,
+  "tag_method": "laya:convaiinnovations/laya",
+  "tags": [
+   "Community & philanthropy",
+   "Statutory filings",
+   "Business Insurance",
+   "Earnings & results",
+   "Awards & recognition",
+   "Investments",
+   "Events & calls"
+  ],
+  "tag_count": 7,
+  "score_community_philanthropy": 0.886,
+  "score_statutory_filings": 0.854,
+  "score_business_insurance": 0.825,
+  "score_earnings_results": 0.811,
+  "score_awards_recognition": 0.762,
+  "score_investments": 0.748,
+  "score_events_calls": 0.719,
+  "score_products_distribution": 0.67,
+  "score_leadership_governance": 0.588,
+  "score_dividends_capital": 0.487,
+  "score_personal_insurance": 0.334,
+  "score_technology_ai": 0.308,
+  "score_pricing_underwriting": 0.306,
+  "score_reserves": 0.243,
+  "score_travelers_institute_policy": 0.237,
+  "score_legal_regulatory": 0.236,
+  "score_debt_ratings": 0.231,
+  "score_catastrophe_weather": 0.217,
+  "score_m_a_international": 0.18,
+  "score_bond_specialty": 0.093
+ }
+}

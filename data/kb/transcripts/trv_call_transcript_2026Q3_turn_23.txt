@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 3
+Turn: 23 of 71
+Speaker: Tracy Benguigui
+Role: Analyst
+Firm: Wolfe Research
+
+---
+
+Thank you, good morning. I wanted to go back to David's reserve development question. It sounds like you built conservative loss picks, so the loss experience might be more favorable to that. I'm just curious how much time needs to pass to assess that. I appreciate your confirmation, the releases came from GL and Commercial Auto. But I think it's important to have a better understanding of those accident years. I noticed in the 10-Q, you said that it was more recent years.

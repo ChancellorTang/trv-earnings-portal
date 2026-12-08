@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 3
+Turn: 36 of 71
+Speaker: Josh Shanker
+Role: Analyst
+Firm: Travelers
+
+---
+
+Okay, thank you for the answers. Appreciate it.

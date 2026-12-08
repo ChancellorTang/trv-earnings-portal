@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 3
+Turn: 8 of 68
+Speaker: Gregory Peters
+Role: Analyst
+Firm: Raymond James
+
+---
+
+Well, good morning everyone. Well, you're producing great bottom-line results, kind of surprising the stock is down as much as it is on the open. I think, probably a reflection of the top line. I know you spoke in detail about the different headwinds that you're facing, whether it's in Business Insurance, the Property, Corvus and Bond & Specialty or the underwriting actions in Personal Insurance that have affected your top line. When you go beyond the balance of this year and you start thinking at ‘26, ‘27, what does the Travelers business model look like in terms of top line growth on a consolidated basis? And how are you thinking about that?

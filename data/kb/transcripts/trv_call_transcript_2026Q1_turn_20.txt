@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 1
+Turn: 20 of 67
+Speaker: Robert Cox
+Role: Analyst
+Firm: Goldman Sachs
+
+---
+
+Hi, thanks, good morning. Just a question for you around AI exclusions from policy terms. We're hearing brokers talk about increasing inbounds around AI-related exclusions from policy terms. So I'm just curious how Travelers is thinking about underwriting exclusions for AI-related risks and if you're seeing this play out in the market at all?

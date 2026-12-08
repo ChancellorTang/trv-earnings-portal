@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 2
+Turn: 48 of 61
+Speaker: Elyse Greenspan
+Role: Analyst
+Firm: Travelers
+
+---
+
+Thanks. And then my follow-up is kind of coming back to just medical inflation. Are there any considerations from the OBB legislation? And then obviously, we've seen, combined with just the fact that we've seen some companies already point to higher utilization stemming from some changes in Medicaid availability.

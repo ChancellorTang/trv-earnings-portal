@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 3
+Turn: 20 of 71
+Speaker: Michael Klein
+Role: Executive Vice President and President of Personal Insurance
+Firm: Travelers
+
+---
+
+Sure. I'll take it, Greg. Because to your point, Muse in particular, at least today is mostly focused in the Personal Insurance space, certainly Greg's team and mine have been collaborating and he can chime in as well. The first thing I would say just broadly about Muse and AI assistance, it's early days, right? I mean the actual volume of observable activity is pretty minor. And I think there are a lot of things that could potentially impede the pace and scope of change there. We've got to pay attention to consumer adoption. We've got to work through technology and data dynamics. There's a variety of legal and regulatory considerations as we deal with these developments and work in this space. And just to put a point on it, if and when you're engaging with an AI assistant, you've got to confirm a number of things, right? First and foremost, is that AI assistant actually authorized by the consumer that's doing the shopping? Secondly, is the consumer affirming and confirming that the information provided is accurate? And third and probably most importantly, does the customer actually understand what they're buying? And those things aren't sort of particularly transparent and clear as you engage digitally in this space. And those considerations grow in importance with the size and the complexity of the asset or the risk that you're insuring. So we're engaged and exploring the opportunities and the threats here. We're going to continue to test and learn and make sure that we're prepared to respond and we've been building digital capabilities across the organization for a really long time. On the Commercial side, we've got Simply Business and Zen. In Personal Insurance, we've got InsuraMatch and DTC. And I think we'll be prepared for wherever this goes.

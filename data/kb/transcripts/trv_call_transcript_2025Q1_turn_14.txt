@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 1
+Turn: 14 of 78
+Speaker: Gregory Peters
+Role: Analyst
+Firm: Raymond James
+
+---
+
+Good morning, everyone. I think it was Dan, in the comments around the expense ratio, you mentioned increased tech spend. One of your peers had an Investor Day and spoke at length about what they're doing on the tech side of the business. I went back to your fourth quarter presentation where you gave a slide on your technology investments, of the routine and necessary versus the strategic. I'm under the impression that a portion of your tech spend is just maintenance on legacy systems. So can you talk about what you're doing on the tech spend area in response to this? And is the strategic just all new initiatives? Or is that partly a rehab of legacy systems?

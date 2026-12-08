@@ -1,0 +1,42 @@
+{
+ "metadataAttributes": {
+  "doc_type": "call_transcript_turn",
+  "year": 2025,
+  "quarter": 3,
+  "quarter_label": "2025Q3",
+  "turn": 54,
+  "turn_count": 68,
+  "speaker": "Josh Shanker",
+  "speaker_type": "analyst",
+  "role": "Analyst",
+  "firm": "Bank of America",
+  "section": "Q&A",
+  "url": "https://s26.q4cdn.com/410417801/files/doc_financials/2025/q3/3Q25-TRV-Transcript.pdf",
+  "words": 91,
+  "tag_threshold": 0.7,
+  "tags": [
+   "Earnings & results"
+  ],
+  "tag_count": 1,
+  "score_earnings_results": 0.834,
+  "score_personal_insurance": 0.557,
+  "score_business_insurance": 0.465,
+  "score_pricing_underwriting": 0.455,
+  "score_products_distribution": 0.213,
+  "score_investments": 0.2,
+  "score_dividends_capital": 0.178,
+  "score_legal_regulatory": 0.177,
+  "score_technology_ai": 0.166,
+  "score_events_calls": 0.164,
+  "score_debt_ratings": 0.163,
+  "score_catastrophe_weather": 0.155,
+  "score_reserves": 0.149,
+  "score_leadership_governance": 0.125,
+  "score_travelers_institute_policy": 0.125,
+  "score_bond_specialty": 0.11,
+  "score_statutory_filings": 0.102,
+  "score_m_a_international": 0.098,
+  "score_community_philanthropy": 0.085,
+  "score_awards_recognition": 0.039
+ }
+}

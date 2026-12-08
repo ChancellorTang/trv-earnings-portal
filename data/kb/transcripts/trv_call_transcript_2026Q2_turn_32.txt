@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 2
+Turn: 32 of 61
+Speaker: Greg Toczydlowski
+Role: Executive Vice President and President of Business Insurance
+Firm: Travelers
+
+---
+
+Yes. Good morning. This is Greg again. Yes. I think if you're just referencing the net written premium delta from the first quarter to the second quarter, the slight improvement there. There's a number of items, timing variances, reinsurance, the treaties that come up in that particular quarter. But I wouldn't read into that, that that's a signaling of the pricing cycle. I would say that it's incrementally softer and certainly not a reflection of that net written premium delta.

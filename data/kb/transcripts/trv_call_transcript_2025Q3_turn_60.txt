@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 3
+Turn: 60 of 68
+Speaker: Josh Shanker
+Role: Analyst
+Firm: Travelers
+
+---
+
+Okay, thank you.

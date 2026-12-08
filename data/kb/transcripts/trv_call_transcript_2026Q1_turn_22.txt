@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 1
+Turn: 22 of 67
+Speaker: Robert Cox
+Role: Analyst
+Firm: Travelers
+
+---
+
+Okay. Great, thank you. And then maybe I just wanted to check in on tort reform. I know we've talked in the past, Florida is kind of viewed as a success story there. There's a number of other states who have recently passed some fairly comprehensive actions. I'm just curious if – do you think that these other states could have similar success as Florida, and if Travelers would plan to proactively change strategy in those states with regards to underwriting and pricing? Or would you wait to see an improvement before changing strategy?

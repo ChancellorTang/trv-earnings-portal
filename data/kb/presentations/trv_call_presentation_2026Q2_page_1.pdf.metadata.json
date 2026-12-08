@@ -1,0 +1,38 @@
+{
+ "metadataAttributes": {
+  "doc_type": "call_presentation_page",
+  "year": 2026,
+  "quarter": 2,
+  "quarter_label": "2026Q2",
+  "page": 1,
+  "page_count": 24,
+  "slide_title": "SECOND QUARTER 2026 RESULTS",
+  "url": "https://s26.q4cdn.com/410417801/files/doc_financials/2026/q2/2Q26-Webcast-FINAL.pdf",
+  "slide_part": "body",
+  "tag_threshold": 0.7,
+  "tags": [
+   "Earnings & results"
+  ],
+  "tag_count": 1,
+  "score_earnings_results": 0.856,
+  "score_products_distribution": 0.316,
+  "score_catastrophe_weather": 0.314,
+  "score_business_insurance": 0.306,
+  "score_debt_ratings": 0.3,
+  "score_personal_insurance": 0.267,
+  "score_community_philanthropy": 0.261,
+  "score_pricing_underwriting": 0.254,
+  "score_m_a_international": 0.239,
+  "score_events_calls": 0.231,
+  "score_dividends_capital": 0.226,
+  "score_travelers_institute_policy": 0.217,
+  "score_technology_ai": 0.211,
+  "score_investments": 0.203,
+  "score_leadership_governance": 0.2,
+  "score_legal_regulatory": 0.173,
+  "score_reserves": 0.159,
+  "score_bond_specialty": 0.134,
+  "score_awards_recognition": 0.121,
+  "score_statutory_filings": 0.095
+ }
+}

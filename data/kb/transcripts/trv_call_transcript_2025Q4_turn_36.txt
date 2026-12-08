@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 4
+Turn: 36 of 43
+Speaker: Alex Scott
+Role: Analyst
+Firm: Travelers
+
+---
+
+Okay. Understood. I guess second one for you on tariffs. And just all of a sudden, it seems like maybe a wider range of outcomes again. How does that affect the way that you go about pricing maybe across all your businesses, but I'd be particularly interested in Personal Auto.

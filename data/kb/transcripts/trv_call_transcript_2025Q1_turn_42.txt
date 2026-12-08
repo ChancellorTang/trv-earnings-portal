@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 1
+Turn: 42 of 78
+Speaker: Robert Cox
+Role: Analyst
+Firm: Goldman Sachs
+
+---
+
+Hi, thanks for taking my question. First question, I appreciate the thoughts on the impacts of tariffs. I was curious if you also see tariffs eventually impacting the Liability costs within your claims over time.

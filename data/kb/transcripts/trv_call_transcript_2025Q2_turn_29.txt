@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 2
+Turn: 29 of 61
+Speaker: Robert Cox
+Role: Analyst
+Firm: Goldman Sachs
+
+---
+
+Hi, thanks. For the first question, I just wanted to revisit the tariff discussion that you all provided us with helpful thoughts on last quarter. How are you considering tariffs within the pricing and margins today?

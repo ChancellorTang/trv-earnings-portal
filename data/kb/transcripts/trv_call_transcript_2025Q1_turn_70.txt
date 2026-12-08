@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 1
+Turn: 70 of 78
+Speaker: Bob Huang
+Role: Analyst
+Firm: Travelers
+
+---
+
+Excellent, thanks. I got – my next one is kind of a long-winded tech question. So if you think about the capabilities you've mentioned, right – enhanced digital capabilities, streamlined workflow, cyber risk policies – how much of the capabilities are contingent on in-house software development? How much of it is based on third-party capabilities? I guess the way I'm thinking about it is that, if we go back to how much we think about maintenance tech versus new technology spend, like, does that ratio eventually change to the point where you don't have to spend as much on maintenance technology going forward? Just kind of curious on your tech strategy thoughts there, if that makes sense at all?

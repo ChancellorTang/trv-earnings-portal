@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 3
+Turn: 28 of 71
+Speaker: Katie Sakys
+Role: Analyst
+Firm: Autonomous Research
+
+---
+
+Morning. A quick one for me. Just kind of wanted to get your thoughts here on the Business Insurance segment premium growth results, I think, pro forma, ex-Property, quite had a strong result there this quarter. If I think about where RPC has trended this year and might continue to trend going forward, as well as Greg's prepared remarks on underwriting discipline. How are you guys thinking about growth momentum as you start looking at 2027 in BI.

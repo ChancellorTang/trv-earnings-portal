@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 1
+Turn: 52 of 78
+Speaker: Elyse Greenspan
+Role: Analyst
+Firm: Wells Fargo
+
+---
+
+Hi, thanks, good morning. My first question. Within Personal Lines, are there any kind of – I think you called out lower non-weather losses in Home. Any kind of one-off items that you would put numbers on within the underlying combined ratios in Auto and Home in the quarter?

@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 3
+Turn: 30 of 68
+Speaker: Tracy Benguigui
+Role: Analyst
+Firm: Wolfe Research
+
+---
+
+Good morning. My first question is for Mike. I'm curious what you're seeing that's driving favorable loss experience in bodily injury and to a lesser extent, vehicle coverages?

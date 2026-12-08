@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 3
+Turn: 67 of 71
+Speaker: Matthew Heimermann
+Role: Analyst
+Firm: Travelers
+
+---
+
+Yes, that's fair. I'm sorry, I butchered the question. I really meant the source of some of the litigation at least is use of third-party consultants, shaping policies and procedures and other incentives within the organization, and that seems contrary to at least my historical recollection and experience with your company.

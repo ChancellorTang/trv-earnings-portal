@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 2
+Turn: 60 of 61
+Speaker: Meyer Shields
+Role: Analyst
+Firm: Travelers
+
+---
+
+Thank you.

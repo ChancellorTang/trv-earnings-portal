@@ -1,0 +1,43 @@
+{
+ "metadataAttributes": {
+  "doc_type": "press_release",
+  "doc_id": "pr-3978",
+  "title": "Travelers Recognized for Helping Military Families Build Careers",
+  "date": "2026-11-12",
+  "year": 2026,
+  "url": "https://investor.travelers.com/newsroom/press-releases/news-details/2026/Travelers-Recognized-for-Helping-Military-Families-Build-Careers/default.aspx",
+  "words": 441,
+  "tag_threshold": 0.7,
+  "tag_method": "laya:convaiinnovations/laya",
+  "tags": [
+   "Business Insurance",
+   "Community & philanthropy",
+   "Technology & AI",
+   "Awards & recognition",
+   "Travelers Institute & policy",
+   "Leadership & governance",
+   "Personal Insurance"
+  ],
+  "tag_count": 7,
+  "score_business_insurance": 0.893,
+  "score_community_philanthropy": 0.862,
+  "score_technology_ai": 0.836,
+  "score_awards_recognition": 0.836,
+  "score_travelers_institute_policy": 0.815,
+  "score_leadership_governance": 0.78,
+  "score_personal_insurance": 0.773,
+  "score_statutory_filings": 0.688,
+  "score_legal_regulatory": 0.642,
+  "score_earnings_results": 0.623,
+  "score_products_distribution": 0.611,
+  "score_investments": 0.527,
+  "score_events_calls": 0.515,
+  "score_reserves": 0.476,
+  "score_dividends_capital": 0.431,
+  "score_pricing_underwriting": 0.406,
+  "score_m_a_international": 0.301,
+  "score_debt_ratings": 0.296,
+  "score_catastrophe_weather": 0.296,
+  "score_bond_specialty": 0.163
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "metadataAttributes": {
+  "doc_type": "call_transcript_turn",
+  "year": 2025,
+  "quarter": 1,
+  "quarter_label": "2025Q1",
+  "turn": 5,
+  "turn_count": 78,
+  "speaker": "Jeff Klenk",
+  "speaker_type": "management",
+  "role": "Executive Vice President and President of Bond & Specialty Insurance",
+  "firm": "Travelers",
+  "section": "Prepared remarks",
+  "url": "https://s26.q4cdn.com/410417801/files/doc_financials/2025/q1/1Q25-Transcript.pdf",
+  "words": 334,
+  "tag_threshold": 0.7,
+  "presented_slides": [
+   "12",
+   "13"
+  ],
+  "tags": [
+   "Business Insurance",
+   "Earnings & results",
+   "Investments",
+   "Events & calls",
+   "Bond & Specialty",
+   "Debt & ratings",
+   "Pricing & underwriting",
+   "Products & distribution"
+  ],
+  "tag_count": 8,
+  "score_business_insurance": 0.915,
+  "score_earnings_results": 0.887,
+  "score_investments": 0.852,
+  "score_events_calls": 0.851,
+  "score_bond_specialty": 0.806,
+  "score_debt_ratings": 0.782,
+  "score_pricing_underwriting": 0.779,
+  "score_products_distribution": 0.758,
+  "score_leadership_governance": 0.662,
+  "score_dividends_capital": 0.635,
+  "score_technology_ai": 0.581,
+  "score_awards_recognition": 0.444,
+  "score_personal_insurance": 0.352,
+  "score_reserves": 0.306,
+  "score_statutory_filings": 0.298,
+  "score_legal_regulatory": 0.28,
+  "score_m_a_international": 0.266,
+  "score_travelers_institute_policy": 0.117,
+  "score_catastrophe_weather": 0.089,
+  "score_community_philanthropy": 0.084
+ }
+}

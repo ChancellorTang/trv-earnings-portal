@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 3
+Turn: 33 of 71
+Speaker: Alan Schnitzer
+Role: Chairman and Chief Executive Officer
+Firm: Travelers
+
+---
+
+Yes, Josh, I do think that there will be an opportunity for us to do that. We know that we are generating operating leverage. And just to – just to give you a little bit of color into that. So there are some things that we know and we have a lot of confidence in. So let me give you a couple of examples. Our cost per unit of software development, much improved. Our labor costs associated with first notice of loss, down, our cost to service a policy has come down. There are just some areas where we know, and that goes into operating leverage. There are other areas where attribution is a little more difficult. So for example, we're very confident we're giving our underwriters better insights. And you can look at the excellent underwriting result, but it's hard to draw a very straight line from the improved insights for giving the underwriters and exactly that outcome. So it's a little bit harder to see that. But taking a step back, the combination of the ways that we can deploy the operating leverage and the benefits that we can't quantify are embedded in the results that we have. And if we decide that we want to redeploy some of those into pricing without compromising our return objectives, we'll do that.

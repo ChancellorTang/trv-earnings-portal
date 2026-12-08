@@ -1,0 +1,43 @@
+{
+ "metadataAttributes": {
+  "doc_type": "press_release",
+  "doc_id": "pr-3912",
+  "title": "Travelers Identifies Most Common Wedding Insurance Claims of 2025",
+  "date": "2026-06-01",
+  "year": 2026,
+  "url": "https://investor.travelers.com/newsroom/press-releases/news-details/2026/Travelers-Identifies-Most-Common-Wedding-Insurance-Claims-of-2025/default.aspx",
+  "words": 355,
+  "tag_threshold": 0.7,
+  "tag_method": "laya:convaiinnovations/laya",
+  "tags": [
+   "Business Insurance",
+   "Personal Insurance",
+   "Products & distribution",
+   "Events & calls",
+   "Travelers Institute & policy",
+   "Earnings & results",
+   "Legal & regulatory"
+  ],
+  "tag_count": 7,
+  "score_business_insurance": 0.889,
+  "score_personal_insurance": 0.883,
+  "score_products_distribution": 0.785,
+  "score_events_calls": 0.785,
+  "score_travelers_institute_policy": 0.749,
+  "score_earnings_results": 0.725,
+  "score_legal_regulatory": 0.709,
+  "score_pricing_underwriting": 0.695,
+  "score_investments": 0.691,
+  "score_reserves": 0.687,
+  "score_debt_ratings": 0.559,
+  "score_statutory_filings": 0.541,
+  "score_community_philanthropy": 0.481,
+  "score_m_a_international": 0.45,
+  "score_catastrophe_weather": 0.444,
+  "score_leadership_governance": 0.422,
+  "score_technology_ai": 0.369,
+  "score_dividends_capital": 0.363,
+  "score_bond_specialty": 0.268,
+  "score_awards_recognition": 0.153
+ }
+}

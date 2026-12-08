@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 4
+Turn: 10 of 43
+Speaker: Gregory Peters
+Role: Analyst
+Firm: Travelers
+
+---
+
+Thanks for that answer. I guess related on the regulatory front, there are increased example – more examples of regulators becoming more focused on the profitability of the insurance business and particularly the Personal Lines business. I'm just curious if you have a view on any regulatory push back you might be getting on the profit levels in your business? And if you think there's anything – bigger issues at play that's going to spread throughout the country as it relates to that?

@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 3
+Turn: 50 of 68
+Speaker: Paul Newsome
+Role: Analyst
+Firm: Piper Sandler
+
+---
+
+Good morning. Yesterday, Progressive gave us a little unpleasant news about the quarter charge. Just curious if that is something that you've looked at yourself? And also curious about the accounting related to these kinds of things. I know that this quarter's not unique, there are other states that have restrictions on profitability. I'm just curious about how you account for that as well.

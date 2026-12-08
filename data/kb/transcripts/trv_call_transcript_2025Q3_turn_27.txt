@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 3
+Turn: 27 of 68
+Speaker: Meyer Shields
+Role: Analyst
+Firm: Travelers
+
+---
+
+Okay. Fair enough. I also want to talk a little bit Michael talked about, I guess how book rolls in Personal lines. Does that involve any changes to agency commissions or what other tools are you using to encourage that?

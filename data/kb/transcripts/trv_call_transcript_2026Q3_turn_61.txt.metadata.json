@@ -1,0 +1,41 @@
+{
+ "metadataAttributes": {
+  "doc_type": "call_transcript_turn",
+  "year": 2026,
+  "quarter": 3,
+  "quarter_label": "2026Q3",
+  "turn": 61,
+  "turn_count": 71,
+  "speaker": "Matthew Heimermann",
+  "speaker_type": "analyst",
+  "role": "Analyst",
+  "section": "Q&A",
+  "url": "https://s26.q4cdn.com/410417801/files/content_files/3Q26-Transcript.pdf",
+  "words": 126,
+  "tag_threshold": 0.7,
+  "tags": [
+   "Legal & regulatory"
+  ],
+  "tag_count": 1,
+  "score_legal_regulatory": 0.706,
+  "score_pricing_underwriting": 0.683,
+  "score_earnings_results": 0.529,
+  "score_statutory_filings": 0.512,
+  "score_catastrophe_weather": 0.355,
+  "score_business_insurance": 0.336,
+  "score_personal_insurance": 0.336,
+  "score_travelers_institute_policy": 0.311,
+  "score_products_distribution": 0.295,
+  "score_dividends_capital": 0.214,
+  "score_investments": 0.185,
+  "score_leadership_governance": 0.179,
+  "score_events_calls": 0.179,
+  "score_bond_specialty": 0.178,
+  "score_reserves": 0.176,
+  "score_debt_ratings": 0.175,
+  "score_technology_ai": 0.174,
+  "score_community_philanthropy": 0.138,
+  "score_m_a_international": 0.118,
+  "score_awards_recognition": 0.095
+ }
+}

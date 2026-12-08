@@ -1,0 +1,41 @@
+{
+ "metadataAttributes": {
+  "doc_type": "press_release",
+  "doc_id": "pr-3915",
+  "title": "Travelers Announces the Start of the 2026 Travelers Championship",
+  "date": "2026-06-22",
+  "year": 2026,
+  "url": "https://investor.travelers.com/newsroom/press-releases/news-details/2026/Travelers-Announces-the-Start-of-the-2026-Travelers-Championship/default.aspx",
+  "words": 565,
+  "tag_threshold": 0.7,
+  "tag_method": "laya:convaiinnovations/laya",
+  "tags": [
+   "Community & philanthropy",
+   "Products & distribution",
+   "Business Insurance",
+   "Events & calls",
+   "Statutory filings"
+  ],
+  "tag_count": 5,
+  "score_community_philanthropy": 0.866,
+  "score_products_distribution": 0.838,
+  "score_business_insurance": 0.769,
+  "score_events_calls": 0.717,
+  "score_statutory_filings": 0.716,
+  "score_earnings_results": 0.66,
+  "score_awards_recognition": 0.642,
+  "score_pricing_underwriting": 0.559,
+  "score_leadership_governance": 0.364,
+  "score_investments": 0.283,
+  "score_dividends_capital": 0.231,
+  "score_technology_ai": 0.189,
+  "score_travelers_institute_policy": 0.179,
+  "score_m_a_international": 0.176,
+  "score_reserves": 0.174,
+  "score_debt_ratings": 0.155,
+  "score_personal_insurance": 0.141,
+  "score_legal_regulatory": 0.141,
+  "score_catastrophe_weather": 0.129,
+  "score_bond_specialty": 0.074
+ }
+}

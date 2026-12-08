@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 3
+Turn: 50 of 71
+Speaker: Andrew Kligerman
+Role: Analyst
+Firm: Travelers
+
+---
+
+Got it. Personal lines – so, we saw renewal premium change go down 0.6% in Auto, PIF was down 3% in Auto, down 4% in Homeowners. Could you talk a little bit about the competitive landscape in Personal lines. And with all this competition, how are you defending the fort? How are you going to keep it up rather than down?

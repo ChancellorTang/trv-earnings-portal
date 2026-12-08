@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 1
+Turn: 42 of 67
+Speaker: Yaron Kinar
+Role: Analyst
+Firm: Travelers
+
+---
+
+Okay. Got it. And then my follow-up, again in BI, more focus on Select accounts. I'm just trying to think about the impact of AI here, where, on the one hand, I think it probably offers an opportunity to increase TAM [Total Addressable Market], you can drive scale and efficiency benefits there. But at the same time it could also mean that we see more of a shift of Small Commercial to larger brokers with more data and analytics capabilities, maybe greater negotiating power. So I'm just curious to hear how you think about those dynamics, whether – am I thinking about this is correct? How do you see the business develop over the coming years with the advent of AI?

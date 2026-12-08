@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 2
+Turn: 8 of 61
+Speaker: Gregory Peters
+Role: Analyst
+Firm: Raymond James
+
+---
+
+Good morning, everyone. So I think for the first question, I'll zero in on Business Insurance and pricing. Looking at the renewal premium change, both in Business Insurance ex National Accounts and Select Accounts and Middle Market, I feel like pricing is holding up pretty good. Maybe there's some pockets of weakness that you're seeing or some pressure? But Greg, in your comments, you talked about in the large National Account market, losing some accounts to the subscription market. When you talk about the pricing environment, how much of the Select or Middle Market business has exposure to potential subscription market price competition? And just some additional color on where you're seeing pricing pressure in your Middle Markets business.

@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 2
+Turn: 50 of 61
+Speaker: Elyse Greenspan
+Role: Analyst
+Firm: Wells Fargo
+
+---
+
+Hi, thanks. Good morning. My first question was just going back to the BI discussion. And just some of the commentary, Dan, you just gave around the change in view on loss trends in the quarter. Does that mean that you took down the uncertainty provision that you guys had put up over the last couple of years?

@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 3
+Turn: 9 of 71
+Speaker: David Motemaden
+Role: Analyst
+Firm: Evercore ISI
+
+---
+
+Hi, thanks, good morning. Alan, you've discussed and Dan as well, you guys have discussed the durability of the $5.5 billion of underlying underwriting income. I didn't hear you guys say that again explicitly. And so it sounds like you guys are definitely on pace for that this year. But I'm wondering how you're thinking about that into next year, just given the moving pieces with the market cycle and where we are?

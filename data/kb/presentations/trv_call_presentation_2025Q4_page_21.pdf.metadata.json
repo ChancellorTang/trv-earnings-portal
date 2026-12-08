@@ -1,0 +1,40 @@
+{
+ "metadataAttributes": {
+  "doc_type": "call_presentation_page",
+  "year": 2025,
+  "quarter": 4,
+  "quarter_label": "2025Q4",
+  "page": 21,
+  "page_count": 27,
+  "slide_title": "• Meaningfully increased our overall technology",
+  "url": "https://s26.q4cdn.com/410417801/files/doc_financials/2025/q4/4Q25-Webcast-FINAL.pdf",
+  "slide_part": "body",
+  "tag_threshold": 0.7,
+  "tags": [
+   "Statutory filings",
+   "Earnings & results",
+   "Technology & AI"
+  ],
+  "tag_count": 3,
+  "score_statutory_filings": 0.85,
+  "score_earnings_results": 0.84,
+  "score_technology_ai": 0.75,
+  "score_business_insurance": 0.533,
+  "score_investments": 0.451,
+  "score_events_calls": 0.398,
+  "score_community_philanthropy": 0.382,
+  "score_leadership_governance": 0.378,
+  "score_pricing_underwriting": 0.34,
+  "score_travelers_institute_policy": 0.319,
+  "score_products_distribution": 0.263,
+  "score_dividends_capital": 0.226,
+  "score_personal_insurance": 0.222,
+  "score_legal_regulatory": 0.214,
+  "score_debt_ratings": 0.183,
+  "score_bond_specialty": 0.176,
+  "score_reserves": 0.173,
+  "score_catastrophe_weather": 0.146,
+  "score_m_a_international": 0.072,
+  "score_awards_recognition": 0.063
+ }
+}

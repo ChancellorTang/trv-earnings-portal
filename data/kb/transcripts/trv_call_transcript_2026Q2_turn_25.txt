@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 2
+Turn: 25 of 61
+Speaker: Ryan Tunis
+Role: Analyst
+Firm: Cantor
+
+---
+
+Hi, thanks, good morning. First question is just for Michael. On the Personal Auto side, just looking for a little bit of an update on what you're seeing in terms of frequency and severity. Obviously gas prices have been a little bit higher. Curious if there's any impact flowing through results from that?

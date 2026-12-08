@@ -1,0 +1,41 @@
+{
+ "metadataAttributes": {
+  "doc_type": "press_release",
+  "doc_id": "pr-3743",
+  "title": "Travelers Europe Names Mike Lawton Chief Operating Officer",
+  "date": "2025-02-17",
+  "year": 2025,
+  "url": "https://investor.travelers.com/newsroom/press-releases/news-details/2025/Travelers-Europe-Names-Mike-Lawton-Chief-Operating-Officer/default.aspx",
+  "words": 308,
+  "tag_threshold": 0.7,
+  "tag_method": "laya:convaiinnovations/laya",
+  "tags": [
+   "Business Insurance",
+   "Leadership & governance",
+   "Investments",
+   "Personal Insurance",
+   "Products & distribution"
+  ],
+  "tag_count": 5,
+  "score_business_insurance": 0.937,
+  "score_leadership_governance": 0.935,
+  "score_investments": 0.885,
+  "score_personal_insurance": 0.884,
+  "score_products_distribution": 0.755,
+  "score_legal_regulatory": 0.699,
+  "score_statutory_filings": 0.687,
+  "score_events_calls": 0.668,
+  "score_pricing_underwriting": 0.546,
+  "score_earnings_results": 0.531,
+  "score_travelers_institute_policy": 0.489,
+  "score_debt_ratings": 0.392,
+  "score_bond_specialty": 0.337,
+  "score_awards_recognition": 0.291,
+  "score_dividends_capital": 0.282,
+  "score_m_a_international": 0.23,
+  "score_catastrophe_weather": 0.217,
+  "score_technology_ai": 0.191,
+  "score_reserves": 0.142,
+  "score_community_philanthropy": 0.13
+ }
+}

@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 1
+Turn: 25 of 78
+Speaker: Meyer Shields
+Role: Analyst
+Firm: KBW
+
+---
+
+Thanks. I don't know if it's too early to ask this question, but do you have a sense as to how your insureds are responding to potential uncertainty in the economy?

@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 1
+Turn: 19 of 67
+Speaker: David Motemaden
+Role: Analyst
+Firm: Travelers
+
+---
+
+Got it, thanks, that makes sense.

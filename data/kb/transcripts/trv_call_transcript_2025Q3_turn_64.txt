@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 3
+Turn: 64 of 68
+Speaker: Michael Klein
+Role: Executive Vice President and President of Personal Insurance
+Firm: Travelers
+
+---
+
+Sure, Alex. It's Michael. I would say that on the margins, we have increased our marketing spend in Personal Insurance, largely in support of our direct-to-consumer business, but it's a very different ball game for us than marketing spend other places. Our direct-to-consumer business is less than 10% of our overall business. So we are on the margin increasing marketing spend there to drive more growth, but it doesn't have a dramatic impact on the overall financial results of the business.

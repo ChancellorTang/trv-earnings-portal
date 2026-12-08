@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 1
+Turn: 12 of 67
+Speaker: Gregory Peters
+Role: Analyst
+Firm: Travelers
+
+---
+
+Got it. Thank you, everyone, for the answers.

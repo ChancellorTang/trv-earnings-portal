@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 2
+Turn: 48 of 61
+Speaker: Rob Cox
+Role: Analyst
+Firm: Travelers
+
+---
+
+Okay. That's really helpful. And then if I could just ask more directly on some of the, I think, opening comments on the claims straight-through processing, enhancements and AI initiatives there. Are we starting to see that in the Business Insurance margin this quarter? And how should we expect that to trend?

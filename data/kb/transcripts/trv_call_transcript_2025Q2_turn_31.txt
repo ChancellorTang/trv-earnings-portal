@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 2
+Turn: 31 of 61
+Speaker: Robert Cox
+Role: Analyst
+Firm: Travelers
+
+---
+
+Okay. Great. And then a question on distribution. Just curious how you all are thinking about this continued consolidation of insurance brokers and how that might impact Travelers. You guys obviously have some great relationships. Is that a tailwind?

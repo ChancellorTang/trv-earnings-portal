@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 3
+Turn: 22 of 68
+Speaker: Mike Zaremski
+Role: Analyst
+Firm: Travelers
+
+---
+
+Okay. Great. And my follow-up is honing in on the Home segment, maybe you need to comment on Auto too since there's a lot of bundle in there. But if we – if you look at the RPC trends, they remain very high, I'm assuming that there's terms and conditions, changes that you're incorporating in kind of those doubledigit RPC increases. But the last few years haven't been great for you all in the industry. Consensus kind of has you guys pegged at a 95% combined ratio for the foreseeable future in Home. Maybe you can kind of remind us what – do we expect RPC to eventually fall? Are those terms and condition changes going to help? Is 95% the right combined ratio that you guys are targeting given how profitable Auto is? Thanks.

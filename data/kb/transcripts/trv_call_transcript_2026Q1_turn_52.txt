@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 1
+Turn: 52 of 67
+Speaker: Elyse Greenspan
+Role: Analyst
+Firm: Wells Fargo
+
+---
+
+Hi, thanks. My first question, I wanted to ask just about M&A and just capital, Alan, just given that things are starting to soften just from a market and premium perspective are continuing to soften. I was hoping to just get your current views on just M&A, things that you might consider and how that just fits into your capital priorities right now.

@@ -1,0 +1,42 @@
+{
+ "metadataAttributes": {
+  "doc_type": "call_transcript_turn",
+  "year": 2025,
+  "quarter": 4,
+  "quarter_label": "2025Q4",
+  "turn": 10,
+  "turn_count": 43,
+  "speaker": "Gregory Peters",
+  "speaker_type": "management",
+  "role": "Analyst",
+  "firm": "Travelers",
+  "section": "Q&A",
+  "url": "https://s26.q4cdn.com/410417801/files/doc_financials/2025/q4/4Q25-TRV-Transcript.pdf",
+  "words": 83,
+  "tag_threshold": 0.7,
+  "tags": [
+   "Legal & regulatory"
+  ],
+  "tag_count": 1,
+  "score_legal_regulatory": 0.709,
+  "score_earnings_results": 0.373,
+  "score_technology_ai": 0.333,
+  "score_travelers_institute_policy": 0.263,
+  "score_leadership_governance": 0.254,
+  "score_catastrophe_weather": 0.248,
+  "score_business_insurance": 0.234,
+  "score_personal_insurance": 0.205,
+  "score_pricing_underwriting": 0.204,
+  "score_events_calls": 0.194,
+  "score_products_distribution": 0.191,
+  "score_community_philanthropy": 0.18,
+  "score_debt_ratings": 0.176,
+  "score_investments": 0.176,
+  "score_dividends_capital": 0.173,
+  "score_statutory_filings": 0.162,
+  "score_bond_specialty": 0.151,
+  "score_m_a_international": 0.151,
+  "score_reserves": 0.136,
+  "score_awards_recognition": 0.096
+ }
+}

@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 1
+Turn: 38 of 67
+Speaker: Michael Klein
+Role: Executive Vice President and President of Personal Insurance
+Firm: Travelers
+
+---
+
+I would say we're very happy with the trade-off between what we're writing new and what we're losing. I mean, again, remember, in Personal Insurance, the business is mostly systematized. So there is certainly an element of business we are non-renewing, or declining to offer renewal for, based on risk quality, risk characteristics, our estimate of what the loss ratio relativity on that business is. But really, I think what you're seeing is the successful outcome of a pricing and segmentation strategy that's tuned to attract the business that we want.

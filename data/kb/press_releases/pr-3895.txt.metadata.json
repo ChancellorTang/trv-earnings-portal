@@ -1,0 +1,40 @@
+{
+ "metadataAttributes": {
+  "doc_type": "press_release",
+  "doc_id": "pr-3895",
+  "title": "Travelers Publishes Annual Community Report, Detailing $24 Million in 2025 Charitable Contributions",
+  "date": "2026-04-21",
+  "year": 2026,
+  "url": "https://investor.travelers.com/newsroom/press-releases/news-details/2026/Travelers-Publishes-Annual-Community-Report-Detailing-24-Million-in-2025-Charitable-Contributions/default.aspx",
+  "words": 403,
+  "tag_threshold": 0.7,
+  "tag_method": "laya:convaiinnovations/laya",
+  "tags": [
+   "Community & philanthropy",
+   "Investments",
+   "Business Insurance",
+   "Statutory filings"
+  ],
+  "tag_count": 4,
+  "score_community_philanthropy": 0.935,
+  "score_investments": 0.857,
+  "score_business_insurance": 0.821,
+  "score_statutory_filings": 0.8,
+  "score_personal_insurance": 0.628,
+  "score_leadership_governance": 0.593,
+  "score_dividends_capital": 0.579,
+  "score_travelers_institute_policy": 0.508,
+  "score_technology_ai": 0.475,
+  "score_earnings_results": 0.418,
+  "score_awards_recognition": 0.375,
+  "score_legal_regulatory": 0.369,
+  "score_bond_specialty": 0.225,
+  "score_products_distribution": 0.22,
+  "score_reserves": 0.219,
+  "score_debt_ratings": 0.191,
+  "score_catastrophe_weather": 0.186,
+  "score_pricing_underwriting": 0.141,
+  "score_m_a_international": 0.135,
+  "score_events_calls": 0.124
+ }
+}

@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 1
+Turn: 58 of 67
+Speaker: Mike Zaremski
+Role: Analyst
+Firm: Travelers
+
+---
+
+That's helpful. And my follow-up is pivoting to Commercial Lines loss cost trend. And if we look at your commentary about loss cost trend being mid-single digits-plus in the past. If you look at kind of your reserve releases and especially over the last year or more, it kind of implies that loss trend has been a bit below the historical stated trend. Would you agree with that? Or is loss trend maybe improving slightly versus your historical view? Thanks.

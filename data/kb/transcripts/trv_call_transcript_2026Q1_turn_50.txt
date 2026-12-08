@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 1
+Turn: 50 of 67
+Speaker: Dan Frey
+Role: Executive Vice President and Chief Financial Officer
+Firm: Travelers
+
+---
+
+Hi Tracy, it's Dan. So compared to what we saw in COVID, I would say COVID was probably as disrupted payout patterns as we saw. So, normalized relative to that, yes. But the trend in payout patterns in the Casualty lines, particularly the long tail Liability lines, has still been increased frequency of attorney reps, general lengthening of the tail. So the things that we talked about in the middle of 2024 when we made some adjustments to our loss picks for accident years ‘21 through ‘23 and then started to factor in that uncertainty provision, I talked about in a question earlier today, is still relevant because we have not seen attorney rep rate slow down. We have not seen severity increases slow down. We have not seen payout patterns return to their pre- COVID patterns. It's an extended payout pattern that has, if anything, continues to slightly extend.

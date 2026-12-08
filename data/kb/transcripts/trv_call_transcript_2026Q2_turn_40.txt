@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 2
+Turn: 40 of 61
+Speaker: Brian Meredith
+Role: Analyst
+Firm: Travelers
+
+---
+
+Makes sense. Thanks. The second one, I guess for Michael. Michael, I know there's a bunch of initiatives that you're implementing to try to get growth going in Personal Auto Insurance. But maybe I'm just curious, how reasonable is to think that growth is going to actually pick up there, given just the competitive dynamics? It seems like every company out there is looking to grow, and cutting prices.

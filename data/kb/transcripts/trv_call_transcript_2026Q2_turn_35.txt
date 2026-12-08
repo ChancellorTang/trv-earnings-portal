@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 2
+Turn: 35 of 61
+Speaker: David Motemaden
+Role: Analyst
+Firm: Travelers
+
+---
+
+Got it. No. That makes sense. And then one of the drivers Greg and Dan also mentioned just – you also just mentioned just on the investments that you've been making that are probably starting to have an impact within the underlying loss ratio in BI. I guess how should we think about that flowing through going forward? Or is that just a step change now that's embedded in the run rate? Or is that sort of an ongoing tailwind that will keep building as an offset that we should consider to some of the pricing dynamics.

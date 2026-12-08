@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 2
+Turn: 31 of 61
+Speaker: Mark Hughes
+Role: Analyst
+Firm: Travelers
+
+---
+
+I appreciate that. Then a quick follow-up on the Commercial Property in Business Insurance, the downdraft was less than it had been the last few quarters. Was that anything to do with mix in the quarter? Is the worst behind us in terms of your top line experience in Commercial Property?

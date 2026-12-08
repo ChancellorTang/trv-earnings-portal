@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 3
+Turn: 56 of 68
+Speaker: Josh Shanker
+Role: Analyst
+Firm: Travelers
+
+---
+
+If I look back at 3Q ‘24, is that a more – because now you have all that data, is that a more accurate representation of what you know to have happened over the past year?

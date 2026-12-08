@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 1
+Turn: 62 of 78
+Speaker: Cave Montazeri
+Role: Analyst
+Firm: Deutsche Bank
+
+---
+
+Thank you. A follow-up on Personal Insurance policies in force. Situation in California, I guess, a bit of a headwind when it comes to growth. Are you seeing any other geographies for the Homeowners that maybe could help you offset that, maybe a geography where you're not really big, thinking maybe we're seeing Florida is improving a bit, albeit from a low base. Are you seeing any offsets that could maybe allow you to grow PIF in Homeowners?

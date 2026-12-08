@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 3
+Turn: 59 of 68
+Speaker: Dan Frey
+Role: Executive Vice President and Chief Financial Officer
+Firm: Travelers
+
+---
+
+I think we're pretty confident in saying that retention has improved from where it was a year ago.

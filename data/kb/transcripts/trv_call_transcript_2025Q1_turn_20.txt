@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 1
+Turn: 20 of 78
+Speaker: Brian Meredith
+Role: Analyst
+Firm: UBS
+
+---
+
+Yes, thanks. A couple of them here quickly. Dan, I'm just curious, when we think about the deductible on your Cat program, is it fair to just assume whatever the Cat losses were in the quarter and the remainder of the $4 billion is kind of what you've got less in your deductible? Or should we think about it a different way?

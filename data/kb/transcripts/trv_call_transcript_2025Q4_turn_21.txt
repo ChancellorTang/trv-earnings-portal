@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 4
+Turn: 21 of 43
+Speaker: Dan Frey
+Role: Executive Vice President and Chief Financial Officer
+Firm: Travelers
+
+---
+
+Sure, David. Thanks for the question. So I guess I'll start with the second part of it and say we don't expect it to be much of a drag. In my prepared remarks, we talked about improvements in pricing in the reinsurance environment and a couple of other things we're doing around the edges that we don't think the year-over-year impact of ceded premium is going to be that big a deal in ‘26. Really importantly, though, what you were getting to in terms of CAT load on a percentage point basis and what that might translate into dollars, the thing you got to remember when you think about the attachment point of the treaty is the first $100 million of every event is ours. So you can't just say if we thought we were going to have $3.X billion of CAT losses next quarter, anything over $3 billion goes to the treaty. First $100 million of every event is ours. We said with this treaty, historically, this is really we're buying tail protection for the balance sheet. That's still true. Clearly, with a $3 billion retention compared to a $4 billion retention, we're a lot closer in on the tail of possibly being able to hit that book. But if we looked at – if you look, for example, at if we had that treaty in 2025, we would not have attached that treaty.

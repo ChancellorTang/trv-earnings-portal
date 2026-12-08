@@ -1,0 +1,41 @@
+{
+ "metadataAttributes": {
+  "doc_type": "press_release",
+  "doc_id": "pr-3920",
+  "title": "Travelers Advances AI Strategy with Award-Winning Insurance-Specific Large Language Model",
+  "date": "2026-06-30",
+  "year": 2026,
+  "url": "https://investor.travelers.com/newsroom/press-releases/news-details/2026/Travelers-Advances-AI-Strategy-with-Award-Winning-Insurance-Specific-Large-Language-Model/default.aspx",
+  "words": 333,
+  "tag_threshold": 0.7,
+  "tag_method": "laya:convaiinnovations/laya",
+  "tags": [
+   "Business Insurance",
+   "Technology & AI",
+   "Earnings & results",
+   "Travelers Institute & policy",
+   "Legal & regulatory"
+  ],
+  "tag_count": 5,
+  "score_business_insurance": 0.893,
+  "score_technology_ai": 0.893,
+  "score_earnings_results": 0.79,
+  "score_travelers_institute_policy": 0.772,
+  "score_legal_regulatory": 0.77,
+  "score_investments": 0.698,
+  "score_awards_recognition": 0.698,
+  "score_products_distribution": 0.696,
+  "score_leadership_governance": 0.552,
+  "score_pricing_underwriting": 0.503,
+  "score_personal_insurance": 0.485,
+  "score_statutory_filings": 0.405,
+  "score_community_philanthropy": 0.312,
+  "score_catastrophe_weather": 0.294,
+  "score_debt_ratings": 0.228,
+  "score_dividends_capital": 0.201,
+  "score_events_calls": 0.192,
+  "score_m_a_international": 0.182,
+  "score_reserves": 0.136,
+  "score_bond_specialty": 0.116
+ }
+}

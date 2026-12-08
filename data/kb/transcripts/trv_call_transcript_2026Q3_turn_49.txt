@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 3
+Turn: 49 of 71
+Speaker: Alan Schnitzer
+Role: Chairman and Chief Executive Officer
+Firm: Travelers
+
+---
+
+Andrew, good morning. We do have a link between our expectation for net investment income and our insurance pricing. It's, of course, part of the model. Just a couple of things to think about, though, the portfolio turns over relatively slowly. So it takes a while to earn in. And as the risk-free rate goes up, our hurdle returns go up. So you, sort of, have to put all that into the blender to figure out what the impact is.

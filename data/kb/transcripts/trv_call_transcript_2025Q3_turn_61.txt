@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 3
+Turn: 61 of 68
+Speaker: Alex Scott
+Role: Analyst
+Firm: Barclays
+
+---
+
+Hi, thanks. First one I have is on Commercial Auto and General Liability. Just noticing those are sort of the lines were net written premium is growing more. I was just interested in, if that's more a reflection of – the rate is obviously different there than maybe some of the other lines where there's pressure. But is there anything about the Commercial Auto product launch and some of the things you're doing that are actually causing you to lean into those businesses a little more?

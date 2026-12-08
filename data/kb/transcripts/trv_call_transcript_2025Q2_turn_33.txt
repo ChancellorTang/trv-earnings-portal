@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 2
+Turn: 33 of 61
+Speaker: Alex Scott
+Role: Analyst
+Firm: Barclays
+
+---
+
+Morning. First one I have is just on sort of Casualty versus Property and mix shift. I think for the whole industry, some of the growth in Property over the last couple of years has been pretty helpful for underlying margins, at least, maybe even overall margins. Would you expect over the next 12 months, just given what's going on with Property and that being a little bit more pressure in terms of price, would you expect any reversal on that? Any help you can provide us in just making sure we're capturing that dynamic over the next 12 months?

@@ -1,0 +1,40 @@
+{
+ "metadataAttributes": {
+  "doc_type": "press_release",
+  "doc_id": "pr-3871",
+  "title": "Travelers Announces 2026 Personal Insurance Agents of the Year",
+  "date": "2026-03-30",
+  "year": 2026,
+  "url": "https://investor.travelers.com/newsroom/press-releases/news-details/2026/Travelers-Announces-2026-Personal-Insurance-Agents-of-the-Year/default.aspx",
+  "words": 283,
+  "tag_threshold": 0.7,
+  "tag_method": "laya:convaiinnovations/laya",
+  "tags": [
+   "Awards & recognition",
+   "Personal Insurance",
+   "Statutory filings",
+   "Business Insurance"
+  ],
+  "tag_count": 4,
+  "score_awards_recognition": 0.952,
+  "score_personal_insurance": 0.852,
+  "score_statutory_filings": 0.835,
+  "score_business_insurance": 0.814,
+  "score_earnings_results": 0.693,
+  "score_products_distribution": 0.69,
+  "score_leadership_governance": 0.601,
+  "score_events_calls": 0.537,
+  "score_investments": 0.529,
+  "score_travelers_institute_policy": 0.505,
+  "score_legal_regulatory": 0.442,
+  "score_pricing_underwriting": 0.425,
+  "score_catastrophe_weather": 0.286,
+  "score_debt_ratings": 0.219,
+  "score_community_philanthropy": 0.185,
+  "score_dividends_capital": 0.166,
+  "score_reserves": 0.155,
+  "score_m_a_international": 0.15,
+  "score_bond_specialty": 0.144,
+  "score_technology_ai": 0.136
+ }
+}

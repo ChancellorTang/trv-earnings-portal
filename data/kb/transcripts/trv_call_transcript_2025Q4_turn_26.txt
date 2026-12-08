@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 4
+Turn: 26 of 43
+Speaker: Katie Sakys
+Role: Analyst
+Firm: Autonomous Research
+
+---
+
+Yeah, thank you. Good morning. Alan, you mentioned in your prepared remarks that the strength seen in underlying underwriting this quarter is a durable dynamic. I guess with pricing momentum seeming to continue to slow down here, can you map out for us what's driving your confidence that those underlying results hold in 2026?

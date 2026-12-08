@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 2
+Turn: 39 of 61
+Speaker: Alan Schnitzer
+Role: Chairman and Chief Executive Officer
+Firm: Travelers
+
+---
+
+But the other thing I would add, Brian, just as a sort of a general matter, is that is that we expect some changes in frequency and severity in Workers Comp as a function of economic activity. So that will impact the frequency at which workers go out and the length that they stay out. So we've got a view on whether improving or deteriorating economy is going to – to what degree is going to contribute to those. So we bake that into our assumptions.

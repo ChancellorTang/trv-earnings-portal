@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 3
+Turn: 59 of 71
+Speaker: Yaron Kinar
+Role: Analyst
+Firm: Travelers
+
+---
+
+Okay. And just to be clear, I did not mean noise, right? I meant puts and takes, to your point.

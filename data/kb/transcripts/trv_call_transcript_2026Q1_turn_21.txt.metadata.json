@@ -1,0 +1,43 @@
+{
+ "metadataAttributes": {
+  "doc_type": "call_transcript_turn",
+  "year": 2026,
+  "quarter": 1,
+  "quarter_label": "2026Q1",
+  "turn": 21,
+  "turn_count": 67,
+  "speaker": "Greg Toczydlowski",
+  "speaker_type": "management",
+  "role": "Executive Vice President and President of Business Insurance",
+  "firm": "Travelers",
+  "section": "Q&A",
+  "url": "https://s26.q4cdn.com/410417801/files/doc_financials/2026/q1/1Q26-TRV-Transcript-1.pdf",
+  "words": 43,
+  "tag_threshold": 0.7,
+  "tags": [
+   "Travelers Institute & policy",
+   "Pricing & underwriting"
+  ],
+  "tag_count": 2,
+  "score_travelers_institute_policy": 0.827,
+  "score_pricing_underwriting": 0.759,
+  "score_products_distribution": 0.661,
+  "score_earnings_results": 0.643,
+  "score_business_insurance": 0.616,
+  "score_dividends_capital": 0.444,
+  "score_legal_regulatory": 0.398,
+  "score_events_calls": 0.355,
+  "score_reserves": 0.353,
+  "score_personal_insurance": 0.353,
+  "score_catastrophe_weather": 0.345,
+  "score_debt_ratings": 0.308,
+  "score_statutory_filings": 0.269,
+  "score_investments": 0.249,
+  "score_leadership_governance": 0.233,
+  "score_m_a_international": 0.181,
+  "score_bond_specialty": 0.172,
+  "score_technology_ai": 0.164,
+  "score_community_philanthropy": 0.137,
+  "score_awards_recognition": 0.108
+ }
+}

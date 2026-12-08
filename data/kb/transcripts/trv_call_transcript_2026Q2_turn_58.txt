@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 2
+Turn: 58 of 61
+Speaker: Meyer Shields
+Role: Analyst
+Firm: Travelers
+
+---
+
+Okay. Understood. Then just a brief question on Surety, how should we think about the policy terms, especially for the larger projects and the data center stuff, does that extend the earnings period for the written premium?

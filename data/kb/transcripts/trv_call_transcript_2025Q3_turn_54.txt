@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 3
+Turn: 54 of 68
+Speaker: Josh Shanker
+Role: Analyst
+Firm: Bank of America
+
+---
+
+Yes, thank you very much for taking my question here at the end. I was trying to understand a little bit about your retention – effective retention numbers that you give in the back of the supplement about Auto and Home. Your retention bottomed, I guess about three quarters ago, and it's ticked up, but you're still losing more cars or more policies than you were before. Is that a projected retention based on where you're pricing the business today? Or have you already seen retention bottom and it's improving here?

@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 2
+Turn: 54 of 61
+Speaker: Cave Montazeri
+Role: Analyst
+Firm: Travelers
+
+---
+
+Okay. And then if I could pivot to Personal Lines. You did mention relaxing some restrictions on the Property side and you did say it's going to be – it's going to have an impact on rate and non-rate actions by year-end. But does that also include relaxing the ratio of how much business you write in Property versus Auto? I think you did mention in the past that you would like them to move in line just to keep a pretty good balance in your portfolio between the two. Is that changing as well? Would you be more likely to write more Auto, even if you can't write as much on the Property side? Or that's no change to that view?

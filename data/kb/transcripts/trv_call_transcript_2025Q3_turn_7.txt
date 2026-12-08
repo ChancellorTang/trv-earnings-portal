@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 3
+Turn: 7 of 68
+Speaker: Abbe Goldstein
+Role: Senior Vice President of Investor Relations
+Firm: Travelers
+
+---
+
+Thanks, Michael. With that, we're ready to open up for Q&A.

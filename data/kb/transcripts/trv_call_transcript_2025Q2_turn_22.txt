@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 2
+Turn: 22 of 61
+Speaker: Meyer Shields
+Role: Analyst
+Firm: KBW
+
+---
+
+Thanks. So two questions. First, Michael, if I can follow up on that. If you're growing an a new – well, let me ask you differently. How confident are you that there's no maybe telematics-related adverse selection if you're growing in new business but retention hasn't yet come back to where you expected?

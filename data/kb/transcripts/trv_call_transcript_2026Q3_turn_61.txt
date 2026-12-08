@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 3
+Turn: 61 of 71
+Speaker: Matthew Heimermann
+Role: Analyst
+Firm: 
+
+---
+
+Hi, good morning. I guess a question I had was just, we're seeing more, at an industry level, scrutiny of just claim settlement practices in general. There's some litigation in Oklahoma, California, obviously, has been active. I'm just – I know that your claims practices are unique to your company and the industry isn't necessarily representative of you. But I'm curious just how you would frame the risk from continued scrutiny on practices. Just from a regulatory perspective, I have diminution of value in the back of my head as – I don't know if it's the right analog, but something similar where claims practices were scrutinized and you saw some changes on the back of it, both in terms of coverage and how companies operated.

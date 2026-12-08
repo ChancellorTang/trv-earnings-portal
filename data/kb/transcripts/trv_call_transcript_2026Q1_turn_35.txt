@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 1
+Turn: 35 of 67
+Speaker: Josh Shanker
+Role: Analyst
+Firm: Travelers
+
+---
+
+And what are the qualitative features that make that business better? Is it bundled? Is it higher value homes? Is it more cars per home? Or what is the difference between those two cohorts?

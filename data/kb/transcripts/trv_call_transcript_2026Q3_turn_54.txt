@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 3
+Turn: 54 of 71
+Speaker: Jeff Klenk
+Role: Executive Vice President and President of Bond & Specialty Insurance
+Firm: Travelers
+
+---
+
+Good morning, Yaron, this is Jeff. You know, as consistently highlighted by the Travelers Business Risk Index, Cyber is one of the most important topics that our customers are facing. It's a dynamic exposure, and it has been, and there's no question that the advanced AI models are adding to that dynamic. I'd remind you when you think about our portfolio, it's heavily weighted toward the Middle Market main street businesses. We've always been focused on limits management. If you look inside our book of business, a substantial majority of our limits are at a million dollars or less. Those accounts that are above that are predominantly at five million or less, and that's before you take into account any reinsurance that we have in place, and Cyber's always been one of our most heavily reinsured lines of business. And then the last thing I'd share with you is that we've really invested heavily in risk control capabilities, including our acquisition of Corvus a few years ago that we've shared with you. We're not just assessing these accounts on the front end as we put them into the portfolio. We've got ongoing risk control capabilities to help them manage the risk, and so I think we are investing to address the exposure in partnership with our customers in many ways.

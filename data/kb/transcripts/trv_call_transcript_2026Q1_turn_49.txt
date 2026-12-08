@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 1
+Turn: 49 of 67
+Speaker: Tracy Benguigui
+Role: Analyst
+Firm: Travelers
+
+---
+
+Okay. I also have a big picture casualty reserving question. Are claim patterns normalizing, post-COVID catch-up period? And if so, does that inform your loss development factor selection?

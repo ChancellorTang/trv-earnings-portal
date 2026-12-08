@@ -1,0 +1,10 @@
+YEAR: 2026
+Quarter: 1
+Turn: 44 of 67
+Speaker: Greg Toczydlowski
+Role: Executive Vice President and President of Business Insurance
+Firm: Travelers
+
+---
+
+And one thing I would throw out in addition, we're really excited about the GenAI within the independent agent channel and particularly Select and in Middle Market. In Select, we've executed some GenAI that helps us process the business, endorsements and changes and just remove the friction and allow it to be much smoother for our independent agent channel. So I don't think it has all applicability of just changing distribution channels. We think it can be a great facilitator in having us be more efficient in our existing distribution channels.

@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 1
+Turn: 8 of 78
+Speaker: David Motemaden
+Role: Analyst
+Firm: Evercore
+
+---
+
+Thanks, good morning. Alan, you made some comments just on the macro environment at the end of your prepared remarks. I'm wondering if you could just talk about how you're thinking through the impacts of the tariffs across your businesses, both Personal and Commercial lines? And more importantly, how you're thinking about responding in the marketplace?

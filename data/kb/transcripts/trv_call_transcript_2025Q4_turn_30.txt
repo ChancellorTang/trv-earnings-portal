@@ -1,0 +1,10 @@
+YEAR: 2025
+Quarter: 4
+Turn: 30 of 43
+Speaker: Meyer Shields
+Role: Analyst
+Firm: KBW
+
+---
+
+Great, thank you so much and good morning. I think it is probably for Dan. I know you talked about not having much of an overall margin impact from lowering the catastrophe reinsurance attachment point. Should there be any impact on a seasonal basis? In other words, is there any pressure on first quarter combined ratio components?
