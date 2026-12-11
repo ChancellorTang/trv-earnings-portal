@@ -1,5 +1,5 @@
 version = 1
-revision = 5
+revision = 3
 requires-python = ">=3.11, <3.14"
 resolution-markers = [
     "python_full_version >= '3.13'",
@@ -1350,7 +1350,7 @@ wheels = [
 
 [[package]]
 name = "trv-earnings-portal"
-version = "1.0.0"
+version = "2.0.0"
 source = { editable = "." }
 dependencies = [
     { name = "fastembed" },
@@ -1367,7 +1367,7 @@ dependencies = [
 requires-dist = [
     { name = "fastembed", specifier = ">=0.4" },
     { name = "lancedb", specifier = ">=0.17" },
-    { name = "mcp", specifier = ">=1.9,<2" },
+    { name = "mcp", specifier = ">=1.26,<2" },
     { name = "numpy" },
     { name = "pyarrow", specifier = ">=15" },
     { name = "pymupdf", specifier = ">=1.24" },

@@ -33,11 +33,13 @@ import threading
 import time
 from functools import lru_cache
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
 from typing import Annotated
 from urllib.parse import parse_qs, quote, urlparse
 
 import pymupdf
 from mcp.server.fastmcp import FastMCP
+from mcp.types import CallToolResult, TextContent
 from pydantic import BaseModel, Field
 
 from ..config import DATA_DIR, log, norm_quarter
@@ -51,6 +53,15 @@ QRE = re.compile(r"\d{4}Q[1-4]")
 SET_RE = re.compile(r"[0-9a-f]{10}")
 
 
+VIEW_URI = "ui://trv-citations/viewer.html"
+APP_HTML = Path(__file__).with_name("citation_app.html")
+# How footnotes in Claude's answer text link to sources (the MCP App viewer shows them either way):
+#   ui   - ui://trv-citations/viewer.html?set=..&n=..  (experiment: does the host make ui:// links clickable?)
+#   none - plain [n] footnotes; the viewer above the answer is the only way in. Nothing to host.
+#   web  - the old hosted pages: http(s) links served on 127.0.0.1:8765 (+ a tunnel), as on main.
+LINK_MODE = (os.getenv("TRV_FOOTNOTE_LINKS") or "ui").strip().lower()
+
+
 def base_url() -> str:
     """Public base for links, read on every call so a new tunnel address only needs .env + restart."""
     return (os.getenv("TRV_CITATION_BASE_URL") or f"http://{HOST}:{PORT}").rstrip("/")
@@ -59,10 +70,10 @@ def base_url() -> str:
 mcp = FastMCP(
     "TRV Citation Viewer",
     instructions=(
-        "Clickable footnotes for Travelers earnings answers. After research, call cite_sources once with every "
+        "Clickable sources for Travelers earnings answers. After research, call cite_sources once with every "
         "source (call speaker turns from search_calls / get_transcript; earnings-release pages = the N in [p.N] "
-        "from get_earnings_release) in footnote order. Then write the answer as your final message and end each "
-        "supported sentence with its footnote as a markdown link, [[n]](URL), using the URLs it returns."
+        "from get_earnings_release) in footnote order. It opens the TRV citation viewer in the chat. Then write "
+        "the answer as your final message, with footnotes written exactly as cite_sources says."
     ),
 )
 
@@ -277,12 +288,16 @@ def load_set(sid: str) -> dict | None:
         return None
 
 
-def cite_url(sid: str, n: int) -> str:
-    return f"{base_url()}/c/{sid}/{n}"
+def cite_url(sid: str, n: int) -> str | None:
+    if LINK_MODE == "web":
+        return f"{base_url()}/c/{sid}/{n}"
+    if LINK_MODE == "none":
+        return None
+    return f"{VIEW_URI}?set={sid}&n={n}"
 
 
-def build_set(citations: list[Source], title: str | None = None) -> tuple[str | None, str]:
-    """Check the citations, save the set, and return (set id, text for Claude)."""
+def build_set(citations: list[Source], title: str | None = None) -> tuple[str | None, str, list[dict]]:
+    """Check the citations, save the set, and return (set id, text for Claude, items for the viewer)."""
     items, problems, notes, seen = [], [], [], {}
     for n, src in enumerate(citations, 1):
         if (src.turn is None) == (src.page is None):
@@ -293,32 +308,82 @@ def build_set(citations: list[Source], title: str | None = None) -> tuple[str | 
         if item:
             items.append(item)
     if not items:
-        return None, "No links made; no citation matched a source.\n- " + "\n- ".join(problems)
+        return None, "No links made; no citation matched a source.\n- " + "\n- ".join(problems), []
     lines = [i.pop("_line") for i in items]
     sid = save_set(title, items)
-    links = "\n".join(f"[{i['n']}] {cite_url(sid, i['n'])}\n    {line}" for i, line in zip(items, lines))
-    out = ("Footnote links. Write each footnote as [[n]](URL) after the final punctuation of the sentence it "
-           "supports, reusing the same link for every sentence from that source:\n" + links)
+    public = [{"n": i["n"], "kind": i["kind"], "quarter": i["quarter"], "turn": i.get("turn"), "page": i.get("page"),
+               "label": i.get("label"), "summary": line, "link": cite_url(sid, i["n"])} for i, line in zip(items, lines)]
+    if LINK_MODE == "none":
+        listing = "\n".join(f"[{p['n']}] {p['summary']}" for p in public)
+        out = ("Sources checked. They open in the TRV citation viewer shown with this tool call (tabs [1]..[N]). "
+               "Write each footnote as plain [n] after the final punctuation of the sentence it supports:\n" + listing)
+    else:
+        listing = "\n".join(f"[{p['n']}] {p['link']}\n    {p['summary']}" for p in public)
+        out = ("Footnote links. Write each footnote as [[n]](URL) after the final punctuation of the sentence it "
+               "supports, reusing the same link for every sentence from that source. The sources also open in the "
+               "TRV citation viewer shown with this tool call:\n" + listing)
     if problems:
         out += ("\n\nNo link made for these (re-check with get_transcript / get_earnings_release and call "
                 "cite_sources again so the footnote numbers stay 1..N):\n- " + "\n- ".join(problems))
     if notes:
         out += "\n\nTo fix (call cite_sources again with corrected highlight text):\n- " + "\n- ".join(notes)
-    return sid, out
+    return sid, out, public
 
 
-@mcp.tool()
+@mcp.tool(meta={"ui": {"resourceUri": VIEW_URI, "visibility": ["model", "app"]}, "ui/resourceUri": VIEW_URI})
 def cite_sources(
     citations: Annotated[list[Source], Field(min_length=1, max_length=15)],
     title: str | None = None,
-) -> str:
+) -> CallToolResult:
     """Call ONCE per answer, after research and BEFORE writing the answer. Pass every source in footnote
     order (citations[0] is [1]); each is a call turn {quarter, turn} or an earnings-release page
-    {quarter, page}, mixed freely. Returns one checked link per footnote. Then write the answer as your
-    final message and end each supported sentence with its footnote as a markdown link: [[1]](URL).
-    Clicking a footnote opens that source in Claude's browser pane, with tabs for every source, the
-    analyst question and full turn (or the actual PDF page), and your `highlight` text marked."""
-    return build_set(citations, title)[1]
+    {quarter, page}, mixed freely. Checks each source, opens the TRV citation viewer in the chat (tabs for
+    every source, the analyst question and full turn or the actual PDF page, your `highlight` text marked),
+    and returns how to write the footnotes. Then write the answer as your final message."""
+    sid, text, public = build_set(citations, title)
+    return CallToolResult(
+        content=[TextContent(type="text", text=text)],
+        structuredContent={"set_id": sid, "title": title or "Sources", "start": f"/c/{sid}/1" if sid else None,
+                           "items": public, "message": None if sid else text},
+        isError=sid is None,
+    )
+
+
+_IMG = re.compile(r"src='(/img/[^']+\.jpg)'")
+
+
+@mcp.tool(meta={"ui": {"resourceUri": VIEW_URI, "visibility": ["app"]}})
+def citation_view(path: Annotated[str, Field(max_length=200, description="Viewer path, e.g. /c/<set>/1, /t/2026Q3/12, /x/2026Q3/3, /p/2026Q3/2")]) -> CallToolResult:
+    """Used by the TRV citation viewer app to load a page (citation tab, transcript turn, Q&A exchange or
+    release page). Not for the model."""
+    u = urlparse(path if path.startswith("/") else "/" + path)
+    p, q = u.path, u.query
+    try:
+        for _ in range(3):  # follow internal redirects
+            status, body, _ = view(p, q)
+            if status != 302:
+                break
+            u = urlparse(body)
+            p, q = u.path, u.query
+    except ValueError as e:
+        status, body = 404, _page("Not found", f"<p class=err>{_e(e)}</p>")
+    if not isinstance(body, dict):
+        status, body = 404, _page("Not found", "<p class=err>Not a viewer page.</p>")
+
+    def inline(m: re.Match) -> str:
+        st, img, _ = view(m[1], "")
+        return f"src='data:image/jpeg;base64,{base64.b64encode(img).decode()}'" if st == 200 and isinstance(img, bytes) else m[0]
+
+    page = {"status": status, "path": p + (f"?{q}" if q else ""), "title": body["title"],
+            "bar": body["bar"], "body": _IMG.sub(inline, body["body"])}
+    return CallToolResult(content=[TextContent(type="text", text=f"{status} {body['title']}")], structuredContent=page)
+
+
+@mcp.resource(VIEW_URI, name="trv_citation_viewer", mime_type="text/html;profile=mcp-app",
+              description="TRV citation viewer (MCP App): tabs for every footnote, highlighted call turns and release pages.",
+              meta={"ui": {"prefersBorder": True}})
+def viewer_html() -> str:
+    return APP_HTML.read_text(encoding="utf-8").replace("/*__CSS__*/", CSS)
 
 
 # ---------------------------------------------------------------- web pages
@@ -376,7 +441,13 @@ def _e(s) -> str:
     return html.escape(str(s), quote=True)
 
 
-def _page(title: str, body: str, bar: str = "") -> str:
+def _page(title: str, body: str, bar: str = "") -> dict:
+    """Page parts. The web server wraps them with _html; the MCP App inserts them into its own shell."""
+    return {"title": title, "body": body, "bar": bar}
+
+
+def _html(parts: dict) -> str:
+    title, body, bar = parts["title"], parts["body"], parts["bar"]
     return ("<!doctype html><html lang=en><head><meta charset=utf-8>"
             "<meta name=viewport content='width=device-width,initial-scale=1'>"
             "<meta name=robots content='noindex,nofollow'>"
@@ -563,8 +634,8 @@ def render_index() -> tuple[int, str]:
     return 200, _page("TRV citations", body)
 
 
-def route(path: str, query: str) -> tuple[int, str | bytes, str]:
-    """(status, body, content type). For 302 the body is the Location."""
+def view(path: str, query: str) -> tuple[int, dict | str | bytes, str]:
+    """(status, body, content type). HTML bodies are page parts (dict); for 302 the body is the Location."""
     back = (parse_qs(query).get("back") or [""])[0]
     parts = [p for p in path.split("/") if p]
     html_t = "text/html; charset=utf-8"
@@ -592,16 +663,22 @@ def route(path: str, query: str) -> tuple[int, str | bytes, str]:
     return 404, _page("Not found", "<p class=err>Not found. <a href='/'>Recent citations</a></p>"), html_t
 
 
+def route(path: str, query: str) -> tuple[int, str | bytes, str]:
+    """view() with HTML parts wrapped into a full page, for the optional web server."""
+    status, body, ctype = view(path, query)
+    return status, (_html(body) if isinstance(body, dict) else body), ctype
+
+
 class _Handler(BaseHTTPRequestHandler):
     def do_GET(self):  # noqa: N802
         u = urlparse(self.path)
         try:
             status, body, ctype = route(u.path, u.query)
         except ValueError as e:  # unknown quarter, page out of range
-            status, body, ctype = 404, _page("Not found", f"<p class=err>{_e(e)}</p>"), "text/html; charset=utf-8"
+            status, body, ctype = 404, _html(_page("Not found", f"<p class=err>{_e(e)}</p>")), "text/html; charset=utf-8"
         except Exception as e:  # never take the MCP server down over a page
             log(f"citation page error {self.path}: {e!r}")
-            status, body, ctype = 500, _page("Error", "<p class=err>Could not render this source.</p>"), "text/html; charset=utf-8"
+            status, body, ctype = 500, _html(_page("Error", "<p class=err>Could not render this source.</p>")), "text/html; charset=utf-8"
         if status == 302:
             self.send_response(302)
             self.send_header("Location", body)
@@ -635,8 +712,9 @@ def start_web(port: int = PORT) -> ThreadingHTTPServer | None:
 
 
 def main():
-    log(f"TRV Citation Viewer: reading {DATA_DIR / 'kb'}; sets in {SETS}")
-    start_web()
+    log(f"TRV Citation Viewer (MCP App): reading {DATA_DIR / 'kb'}; sets in {SETS}; footnote links: {LINK_MODE}")
+    if LINK_MODE == "web":
+        start_web()
     mcp.run()
 
 

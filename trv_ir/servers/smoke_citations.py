@@ -45,28 +45,59 @@ def main() -> None:
     line = next(ln.strip() for ln in texts[0].splitlines()
                 if len(ln.split()) >= 5 and rp.check_excerpt(texts, 1, ln.strip()) is None)
 
-    out = cv.cite_sources([
+    sources = [
         cv.Source(quarter=q, turn=prep["turn"], label="Prepared remark", highlight=[sentence]),
         cv.Source(quarter=q, turn=mgmt["turn"], label="Q&A answer"),
         cv.Source(quarter=q, page=1, label="Release headline", highlight=[line]),
-    ], title="Smoke test")
-    urls = re.findall(r"http://127\.0\.0\.1:\d+/c/([0-9a-f]{10})/(\d+)", out)
-    check("cite_sources returns 3 local links", len(urls) == 3, out)
-    check("no problems reported", "No link made" not in out and "To fix" not in out, out)
-    sid = urls[0][0]
+    ]
 
+    # ---- MCP App mode (default): cite_sources returns structured content for the viewer
+    cv.LINK_MODE = "ui"
+    res = cv.cite_sources(sources, title="Smoke test")
+    sc, out = res.structuredContent, res.content[0].text
+    check("cite_sources returns a set + 3 items", bool(sc["set_id"]) and len(sc["items"]) == 3, out)
+    check("no problems reported", "No link made" not in out and "To fix" not in out, out)
+    check("ui:// footnote links", out.count(f"{cv.VIEW_URI}?set=") == 3, out)
+    sid = sc["set_id"]
+    meta = cv.mcp._tool_manager.get_tool("cite_sources").meta
+    check("cite_sources declares the viewer", meta["ui"]["resourceUri"] == cv.VIEW_URI)
+    check("citation_view is app-only", cv.mcp._tool_manager.get_tool("citation_view").meta["ui"]["visibility"] == ["app"])
+    html_app = cv.viewer_html()
+    check("viewer resource is self-contained HTML", "ui/initialize" in html_app and "/*__CSS__*/" not in html_app
+          and "<script src" not in html_app)
+    v = cv.citation_view(f"/c/{sid}/1").structuredContent
+    check("app: cited turn renders with tabs + highlight", v["status"] == 200 and v["bar"].count("<b>[") == 3 and "<mark>" in v["body"])
+    v = cv.citation_view(f"/c/{sid}/3").structuredContent
+    check("app: release page image inlined", "src='data:image/jpeg;base64," in v["body"] and "/img/" not in v["body"])
+    v = cv.citation_view(f"/c/{sid}").structuredContent
+    check("app: set path follows redirect to [1]", v["path"] == f"/c/{sid}/1")
+    check("app: browse turn", cv.citation_view(f"/t/{q}/{mgmt['turn']}?back={sid}/2").structuredContent["status"] == 200)
+    check("app: whole exchange", "Exchange 1 of" in cv.citation_view(f"/x/{q}/1").structuredContent["body"])
+    check("app: unknown quarter -> 404", cv.citation_view("/t/1999Q1/1").structuredContent["status"] == 404)
+    check("app: image path rejected", cv.citation_view(f"/img/p/{q}/1.jpg").structuredContent["status"] == 404)
+
+    cv.LINK_MODE = "none"
+    out_none = cv.build_set(sources[:1])[1]
+    check("none mode: plain [n] footnotes", "plain [n]" in out_none and "ui://" not in out_none, out_none)
+
+    # ---- web mode (the old hosted pages)
+    cv.LINK_MODE = "web"
+    out = cv.build_set(sources, title="Smoke test")[1]
+    urls = re.findall(r"http://127\.0\.0\.1:\d+/c/([0-9a-f]{10})/(\d+)", out)
+    check("web mode returns 3 local links", len(urls) == 3, out)
     os.environ["TRV_CITATION_BASE_URL"] = "https://example.trycloudflare.com/"
-    out2 = cv.cite_sources([cv.Source(quarter=q, turn=mgmt["turn"])])
+    out2 = cv.build_set([cv.Source(quarter=q, turn=mgmt["turn"])])[1]
     check("links use TRV_CITATION_BASE_URL", "https://example.trycloudflare.com/c/" in out2, out2)
     del os.environ["TRV_CITATION_BASE_URL"]
 
-    bad = cv.cite_sources([cv.Source(quarter=q, turn=9999), cv.Source(quarter=q, turn=prep["turn"]),
+    cite = lambda srcs: cv.build_set(srcs)[1]
+    bad = cite([cv.Source(quarter=q, turn=9999), cv.Source(quarter=q, turn=prep["turn"]),
                            cv.Source(quarter=q, turn=prep["turn"])])
     check("bad turn reported", "has no turn 9999" in bad)
     check("duplicate reported", "same turn as" in bad)
     check("missing highlight on prepared remarks flagged", "no highlight" in bad)
     check("wrong-page highlight flagged",
-          "highlight not drawn" in cv.cite_sources([cv.Source(quarter=q, page=2, highlight=[line])]))
+          "highlight not drawn" in cite([cv.Source(quarter=q, page=2, highlight=[line])]))
 
     srv = cv.start_web(PORT)
     check("web server started", srv is not None)

@@ -62,10 +62,10 @@ Depth by use case, still brief:
 ## 7. Order of every reply: links, then answer
 Desktop always shows Claude's final message, and text written before a tool call can be folded away. So:
 1. Research (no chat text).
-2. Call `cite_sources` **once** with every source in footnote order. It returns one checked link per footnote.
+2. Call `cite_sources` **once** with every source in footnote order. It checks them, opens the TRV citation viewer in the chat, and says how to write the footnotes.
 3. Write the answer as your **final message**, with each footnote as a markdown link. Nothing comes after it.
 
-**Footnotes.** Write `[[1]](URL)` after the final punctuation of the sentence it supports, using exactly the URL `cite_sources` returned for [1]; never build or edit a URL. Number sources in the order the answer first cites them, whatever their kind. Use one number per call speaker turn and one per release page, and reuse the same link for every sentence from that source. Use `[[1]](URL1)[[2]](URL2)` when two sources support a sentence. Clicking a footnote opens that source in Claude's browser pane, beside the answer, with tabs for every source in the answer.
+**Footnotes.** Write footnotes exactly as the `cite_sources` result says: `[[1]](URL)` with the URL it returned for [1] (never build or edit a URL), or plain `[1]` when it says so. Place each after the final punctuation of the sentence it supports. Number sources in the order the answer first cites them, whatever their kind. Use one number per call speaker turn and one per release page, and reuse the same link for every sentence from that source. Use `[[1]](URL1)[[2]](URL2)` when two sources support a sentence. The viewer shown with the `cite_sources` call has a tab for every footnote number.
 
 **Citations** (`cite_sources`): `citations[0]` is [1]; each source once. Each citation is either a call turn `{quarter, turn}` or a release page `{quarter, page}`; mix them freely.
 ```json
@@ -84,4 +84,4 @@ Desktop always shows Claude's final message, and text written before a tool call
 **Fixes and fallbacks.** If the result lists anything to fix (an unknown turn or page, or a highlight not found verbatim; "found on page N" means use that page), re-check and call `cite_sources` again before answering, and use only the links from the latest call. If `cite_sources` is unavailable or fails, use plain `[n]` footnotes, end the answer with a short Sources list (document, location, short excerpt) and don't claim links or highlights exist. When the user asks to show or open a specific turn or page, call `cite_sources` with just that source and reply in one line with its link.
 
 ## 8. Check before sending
-Each claim matches its source text and metadata. Each figure is exact, with period and basis. Each quote is verbatim and from the right speaker. No analyst premise is shown as management's view. Hedges are kept. Gaps and unavailable sources are named in one line. Every footnote is a link from the latest `cite_sources` call, numbered in order. The answer is the last thing in the reply, and it's short.
+Each claim matches its source text and metadata. Each figure is exact, with period and basis. Each quote is verbatim and from the right speaker. No analyst premise is shown as management's view. Hedges are kept. Gaps and unavailable sources are named in one line. Every footnote follows the latest `cite_sources` result, numbered in order. The answer is the last thing in the reply, and it's short.
