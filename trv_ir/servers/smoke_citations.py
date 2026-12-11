@@ -82,6 +82,7 @@ def main() -> None:
 
     # ---- web mode (the old hosted pages)
     cv.LINK_MODE = "web"
+    saved_base = os.environ.pop("TRV_CITATION_BASE_URL", None)  # a tunnel address in .env would change the links
     out = cv.build_set(sources, title="Smoke test")[1]
     urls = re.findall(r"http://127\.0\.0\.1:\d+/c/([0-9a-f]{10})/(\d+)", out)
     check("web mode returns 3 local links", len(urls) == 3, out)
@@ -89,6 +90,8 @@ def main() -> None:
     out2 = cv.build_set([cv.Source(quarter=q, turn=mgmt["turn"])])[1]
     check("links use TRV_CITATION_BASE_URL", "https://example.trycloudflare.com/c/" in out2, out2)
     del os.environ["TRV_CITATION_BASE_URL"]
+    if saved_base is not None:
+        os.environ["TRV_CITATION_BASE_URL"] = saved_base
 
     cite = lambda srcs: cv.build_set(srcs)[1]
     bad = cite([cv.Source(quarter=q, turn=9999), cv.Source(quarter=q, turn=prep["turn"]),
